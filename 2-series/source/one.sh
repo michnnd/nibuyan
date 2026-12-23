@@ -1,0 +1,1 @@
+n=$1; node eprender.cjs $n 0 0 ep/p$n.mp4 && ffmpeg -loglevel error -y -i ep/p$n.mp4 -i ep/mix$n.wav -af "loudnorm=I=-15:TP=-1.2:LRA=11,aresample=48000" -c:v copy -c:a aac -b:a 224k -shortest -movflags +faststart out/ep$n.mp4 && rm ep/p$n.mp4 && echo "ep$n $(ffprobe -v error -show_entries format=duration,size -of csv=p=0 out/ep$n.mp4) $(date +%T)"

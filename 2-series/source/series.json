@@ -1,0 +1,1143 @@
+[
+ {
+  "n": 1,
+  "title": "老師帶你飛",
+  "title_en": "Teacher Knows Best",
+  "victim": {
+   "name": "國雄伯",
+   "type": "uncle"
+  },
+  "set": "living",
+  "beats": [
+   {
+    "k": "backstage",
+    "zh": "老闆，十本劇本都收到了。今天演第一本，投資群組。",
+    "en": "Boss, got all ten scripts. Tonight: number one, the investment group."
+   },
+   {
+    "k": "step",
+    "zh": "利誘",
+    "en": "BAIT"
+   },
+   {
+    "k": "chat",
+    "title": "飆股貴賓群（99）",
+    "msgs": [
+     [
+      "them",
+      "今天又賺八萬！"
+     ],
+     [
+      "them",
+      "謝謝陳老師！"
+     ],
+     [
+      "them",
+      "老師我也賺了！"
+     ]
+    ],
+    "en": "A group chat where everyone thanks the teacher for their profits.",
+    "voice": "國雄大哥歡迎！群裡九十九個人都賺了，就等你。"
+   },
+   {
+    "k": "say",
+    "who": "mask",
+    "mask": "teacher",
+    "zh": "我是陳老師。跟著我買，保證獲利，一個月翻一倍。",
+    "en": "I'm Teacher Chen. Follow me: guaranteed profit, doubled in a month.",
+    "mood": "happy"
+   },
+   {
+    "k": "say",
+    "who": "victim",
+    "zh": "真的假的？我退休金不多，只是想多賺一點菜錢。",
+    "en": "Really? My pension is small. I just want grocery money.",
+    "mood": "surprised"
+   },
+   {
+    "k": "step",
+    "zh": "假帳",
+    "en": "FAKE"
+   },
+   {
+    "k": "say",
+    "who": "mask",
+    "mask": "teacher",
+    "zh": "先下載這個軟體，把三十萬匯進老師指定的帳戶。",
+    "en": "Download this app, then wire 300,000 to the account I name.",
+    "mood": "neutral"
+   },
+   {
+    "k": "say",
+    "who": "victim",
+    "zh": "群裡每個人都說賺到了……好，那我明天就去匯。",
+    "en": "Everyone in the group is winning... fine, I'll wire it tomorrow.",
+    "mood": "happy"
+   },
+   {
+    "k": "cut"
+   },
+   {
+    "k": "say",
+    "who": "granny",
+    "zh": "卡！保證獲利？九十九個人，聲音怎麼都同一個？",
+    "en": "Cut! Guaranteed? And why do all 99 members sound the same?",
+    "mood": "firm"
+   },
+   {
+    "k": "say",
+    "who": "victim",
+    "zh": "對齁。真的投資，哪有人敢保證？我不匯了，退群。",
+    "en": "True. No real investment is guaranteed. I'm out of the group.",
+    "mood": "firm"
+   },
+   {
+    "k": "fall"
+   },
+   {
+    "k": "say",
+    "who": "staff",
+    "zh": "等一下，後面還有九十八句感謝老師我還沒唸……",
+    "en": "Wait, I still have ninety-eight thank-you-teachers to read...",
+    "mood": "worried"
+   },
+   {
+    "k": "say",
+    "who": "granny",
+    "zh": "少年仔，一個人演九十九個角色，你也真辛苦。",
+    "en": "Young man, ninety-nine roles alone. That's hard work.",
+    "mood": "happy"
+   }
+  ],
+  "rule": "保證獲利的投資，一定是詐騙。",
+  "rule_en": "Guaranteed profit means guaranteed scam.",
+  "hook": "下一本劇本：你的包裹，卡在路上了。",
+  "hook_en": "Next script: your parcel is stuck on the way."
+ },
+ {
+  "n": 2,
+  "title": "包裹卡關",
+  "title_en": "The Stuck Parcel",
+  "victim": {
+   "name": "志豪",
+   "type": "office_man"
+  },
+  "set": "office",
+  "beats": [
+   {
+    "k": "step",
+    "zh": "釣魚",
+    "en": "PHISHING"
+   },
+   {
+    "k": "chat",
+    "title": "簡訊",
+    "msgs": [
+     [
+      "them",
+      "您的包裹地址不全"
+     ],
+     [
+      "them",
+      "請於今日內補填"
+     ],
+     [
+      "them",
+      "點此連結更新資料"
+     ]
+    ],
+    "en": "A text says his parcel's address is incomplete, with a link.",
+    "voice": "叮咚！您的包裹地址不完整，今天沒補就退回喔。"
+   },
+   {
+    "k": "say",
+    "who": "victim",
+    "zh": "咦，我上禮拜是有買一雙鞋。怎麼這麼剛好？",
+    "en": "Huh, I did order shoes last week. What timing.",
+    "mood": "surprised"
+   },
+   {
+    "k": "say",
+    "who": "mask",
+    "mask": "courier",
+    "zh": "請點簡訊裡的連結，補上地址，再付十二元重寄費。",
+    "en": "Tap the link, fix the address, and pay a twelve-dollar fee.",
+    "mood": "neutral"
+   },
+   {
+    "k": "say",
+    "who": "victim",
+    "zh": "才十二塊，小錢啦。我看看，要填卡號、有效期限……",
+    "en": "Only twelve dollars. Let's see: card number, expiry date...",
+    "mood": "neutral"
+   },
+   {
+    "k": "step",
+    "zh": "騙卡",
+    "en": "CARD"
+   },
+   {
+    "k": "say",
+    "who": "mask",
+    "mask": "courier",
+    "zh": "對對對，還有卡片背面三碼，跟手機收到的驗證碼。",
+    "en": "Yes, yes. Plus the three digits on the back and the code.",
+    "mood": "happy"
+   },
+   {
+    "k": "cut"
+   },
+   {
+    "k": "say",
+    "who": "granny",
+    "zh": "卡！貨運不會傳簡訊要卡號。你看那網址，怪怪的。",
+    "en": "Cut! Couriers never text for card numbers. Look at that odd link.",
+    "mood": "firm"
+   },
+   {
+    "k": "say",
+    "who": "victim",
+    "zh": "真的耶，網址一堆亂碼。我自己開官方程式查。",
+    "en": "You're right, the link is gibberish. I'll check the official app.",
+    "mood": "firm"
+   },
+   {
+    "k": "fall"
+   },
+   {
+    "k": "say",
+    "who": "victim",
+    "zh": "查到了。我的鞋明天才到，根本沒有卡關。",
+    "en": "Found it. My shoes arrive tomorrow. Nothing was ever stuck.",
+    "mood": "happy"
+   },
+   {
+    "k": "say",
+    "who": "staff",
+    "zh": "奇怪，劇本寫說，大家一看到包裹就會點啊……",
+    "en": "Strange. The script says everyone taps when they see 'parcel'...",
+    "mood": "worried"
+   },
+   {
+    "k": "backstage",
+    "zh": "老闆，這是今天第三場了。蛤？晚上還要再加兩場？",
+    "en": "Boss, that's my third show today. What? Two more tonight?"
+   }
+  ],
+  "rule": "簡訊連結不要點，自己開官網查。",
+  "rule_en": "Don't tap the link. Open the official site yourself.",
+  "hook": "下一本：你的訂單，被設成了十二期。",
+  "hook_en": "Next script: your order was set to twelve instalments."
+ },
+ {
+  "n": 3,
+  "title": "解除分期",
+  "title_en": "Cancel the Instalments",
+  "victim": {
+   "name": "阿哲",
+   "type": "student_boy"
+  },
+  "set": "dorm",
+  "beats": [
+   {
+    "k": "say",
+    "who": "mask",
+    "mask": "service",
+    "zh": "阿哲您好，我是購物網客服。您上週買了耳機對吧？",
+    "en": "Hello A-Zhe, online shop support. You bought earphones last week?",
+    "mood": "neutral"
+   },
+   {
+    "k": "say",
+    "who": "victim",
+    "zh": "對啊，一千二那副。你連訂單編號都知道喔？",
+    "en": "Yes, the 1,200 pair. You even know my order number?",
+    "mood": "surprised"
+   },
+   {
+    "k": "step",
+    "zh": "恐嚇",
+    "en": "SCARE"
+   },
+   {
+    "k": "say",
+    "who": "mask",
+    "mask": "service",
+    "zh": "系統出錯，設成十二期，今晚十二點起每月重複扣款。",
+    "en": "A system error set twelve instalments. Charges start at midnight.",
+    "mood": "worried"
+   },
+   {
+    "k": "say",
+    "who": "mask",
+    "mask": "service",
+    "zh": "別擔心，等一下銀行專員會打給您，教您解除。",
+    "en": "Don't worry. A bank officer will call to help you cancel.",
+    "mood": "neutral"
+   },
+   {
+    "k": "step",
+    "zh": "遙控",
+    "en": "REMOTE"
+   },
+   {
+    "k": "say",
+    "who": "mask",
+    "mask": "service",
+    "zh": "我是銀行專員。請帶提款卡到提款機，照我說的按。",
+    "en": "Bank officer speaking. Take your card to an ATM and follow me.",
+    "mood": "firm"
+   },
+   {
+    "k": "say",
+    "who": "victim",
+    "zh": "好，我拿提款卡，現在就下樓去找提款機……",
+    "en": "OK, I'll grab my card and go find an ATM right now...",
+    "mood": "worried"
+   },
+   {
+    "k": "cut"
+   },
+   {
+    "k": "say",
+    "who": "granny",
+    "zh": "卡！提款機只會把錢轉出去，哪有辦法解除分期？",
+    "en": "Cut! An ATM only sends money out. It can't cancel instalments.",
+    "mood": "firm"
+   },
+   {
+    "k": "say",
+    "who": "victim",
+    "zh": "對吼。我掛掉，自己打卡片背面的銀行電話問。",
+    "en": "Right. I'm hanging up and calling the number on my card.",
+    "mood": "firm"
+   },
+   {
+    "k": "fall"
+   },
+   {
+    "k": "say",
+    "who": "staff",
+    "zh": "喂？喂？同學？我一個人演兩個專員很累耶……",
+    "en": "Hello? Hello? Playing two officers alone is exhausting...",
+    "mood": "worried"
+   },
+   {
+    "k": "backstage",
+    "zh": "老闆，我喉嚨啞了，能休息一天嗎？好啦，我繼續。",
+    "en": "Boss, I've lost my voice. A day off? ...Fine, I'll go on."
+   }
+  ],
+  "rule": "提款機不能解除分期。",
+  "rule_en": "No ATM can cancel an instalment plan.",
+  "hook": "下一本：在家滑手機，日領三千。",
+  "hook_en": "Next script: scroll your phone at home, earn 3,000 a day."
+ },
+ {
+  "n": 4,
+  "title": "日領三千",
+  "title_en": "Three Thousand a Day",
+  "victim": {
+   "name": "怡君",
+   "type": "office_woman"
+  },
+  "set": "living",
+  "beats": [
+   {
+    "k": "chat",
+    "title": "輕鬆兼職",
+    "msgs": [
+     [
+      "them",
+      "在家按讚日領三千"
+     ],
+     [
+      "me",
+      "真的不用經驗？"
+     ],
+     [
+      "them",
+      "免經驗，先做先領"
+     ]
+    ],
+    "en": "A side-job chat promises 3,000 a day for tapping 'like'.",
+    "voice": "怡君妳好！按讚、追蹤就有錢領，一單五十，現領。"
+   },
+   {
+    "k": "step",
+    "zh": "甜頭",
+    "en": "SWEETENER"
+   },
+   {
+    "k": "say",
+    "who": "mask",
+    "mask": "recruiter",
+    "zh": "妳看，三單做完，一百五十元已經匯給妳了喔。",
+    "en": "See? Three tasks done, and 150 is already in your account.",
+    "mood": "happy"
+   },
+   {
+    "k": "say",
+    "who": "victim",
+    "zh": "真的入帳了耶！下班後多賺一點，好像不錯。",
+    "en": "It really arrived! A little extra after work sounds nice.",
+    "mood": "happy"
+   },
+   {
+    "k": "say",
+    "who": "mask",
+    "mask": "recruiter",
+    "zh": "接下來是進階任務……括號，語氣要更親切，括號完。",
+    "en": "Next, advanced tasks... bracket, sound friendlier, close bracket.",
+    "mood": "neutral"
+   },
+   {
+    "k": "step",
+    "zh": "墊款",
+    "en": "PREPAY"
+   },
+   {
+    "k": "say",
+    "who": "mask",
+    "mask": "recruiter",
+    "zh": "咳。進階任務要先儲值五千，做完連本帶利還妳。",
+    "en": "Ahem. Top up 5,000 first. You get it back with profit.",
+    "mood": "neutral"
+   },
+   {
+    "k": "say",
+    "who": "victim",
+    "zh": "先付五千，做完領六千五……這樣算起來是賺的？",
+    "en": "Pay 5,000, get 6,500 back... so I come out ahead?",
+    "mood": "worried"
+   },
+   {
+    "k": "cut"
+   },
+   {
+    "k": "say",
+    "who": "granny",
+    "zh": "卡！去上班是老闆付妳錢，哪有員工先付錢的？",
+    "en": "Cut! At a job the boss pays you. Who pays to work?",
+    "mood": "firm"
+   },
+   {
+    "k": "say",
+    "who": "victim",
+    "zh": "對耶，那一百五是餌。我不儲值，這份工我不做。",
+    "en": "Right, the 150 was bait. No top-up. I quit this job.",
+    "mood": "firm"
+   },
+   {
+    "k": "fall"
+   },
+   {
+    "k": "say",
+    "who": "staff",
+    "zh": "不做了？可是妳那一百五十塊，是扣我薪水的……",
+    "en": "You quit? But that 150 came out of my pay...",
+    "mood": "worried"
+   },
+   {
+    "k": "backstage",
+    "zh": "老闆，我剛剛把括號唸出來了。對不起，我太睏了。",
+    "en": "Boss, I read the brackets out loud. Sorry. I'm so sleepy."
+   }
+  ],
+  "rule": "要你先付錢的工作，不要做。",
+  "rule_en": "A job that asks you to pay first is no job.",
+  "hook": "下一本：演唱會門票，只剩最後兩張。",
+  "hook_en": "Next script: concert tickets, only two left."
+ },
+ {
+  "n": 5,
+  "title": "最後兩張",
+  "title_en": "The Last Two Tickets",
+  "victim": {
+   "name": "小晴",
+   "type": "student_girl"
+  },
+  "set": "bus_stop",
+  "beats": [
+   {
+    "k": "say",
+    "who": "mask",
+    "mask": "courier",
+    "zh": "妳好，我是賣票的……啊，面具拿錯了，等我一下。",
+    "en": "Hi, I'm the ticket seller... oops, wrong mask. One second.",
+    "mood": "surprised"
+   },
+   {
+    "k": "chat",
+    "title": "求票社團",
+    "msgs": [
+     [
+      "me",
+      "還有票嗎？"
+     ],
+     [
+      "them",
+      "剩兩張，原價讓"
+     ],
+     [
+      "them",
+      "很多人在問喔"
+     ]
+    ],
+    "en": "In a fan group, a seller offers his last two tickets at face value.",
+    "voice": "搖滾區連號兩張，原價讓。我臨時要加班去不了。"
+   },
+   {
+    "k": "say",
+    "who": "victim",
+    "zh": "太好了！我搶了三次都沒搶到。可以面交嗎？",
+    "en": "Yes! I tried three times and failed. Can we meet in person?",
+    "mood": "happy"
+   },
+   {
+    "k": "step",
+    "zh": "催促",
+    "en": "HURRY"
+   },
+   {
+    "k": "say",
+    "who": "mask",
+    "mask": "seller",
+    "zh": "我人在外地耶。還有五個人在排，妳要就快決定。",
+    "en": "I'm out of town. Five others are waiting, so decide fast.",
+    "mood": "neutral"
+   },
+   {
+    "k": "step",
+    "zh": "訂金",
+    "en": "DEPOSIT"
+   },
+   {
+    "k": "say",
+    "who": "mask",
+    "mask": "seller",
+    "zh": "加我的賴，先轉三千訂金，我馬上把票寄給妳。",
+    "en": "Add me on LINE, send a 3,000 deposit, and I'll mail them.",
+    "mood": "neutral"
+   },
+   {
+    "k": "say",
+    "who": "victim",
+    "zh": "只剩兩張……他還傳了票的照片，應該是真的吧？",
+    "en": "Only two left... and he sent a photo. It must be real?",
+    "mood": "worried"
+   },
+   {
+    "k": "cut"
+   },
+   {
+    "k": "say",
+    "who": "granny",
+    "zh": "卡！不能面交、一直催、要妳先轉帳，三樣全中！",
+    "en": "Cut! Won't meet, keeps rushing, wants money first. All three!",
+    "mood": "firm"
+   },
+   {
+    "k": "say",
+    "who": "victim",
+    "zh": "照片誰都能截圖。不能面交驗票，我就不匯錢。",
+    "en": "Anyone can screenshot a photo. No meeting, no money.",
+    "mood": "firm"
+   },
+   {
+    "k": "fall"
+   },
+   {
+    "k": "say",
+    "who": "staff",
+    "zh": "同學等等！後面那五個排隊的，其實也都是我……",
+    "en": "Wait! Those five people in the queue... were all me too.",
+    "mood": "worried"
+   },
+   {
+    "k": "backstage",
+    "zh": "老闆，我昨晚作夢，那個阿嬤連在夢裡都對我喊卡。",
+    "en": "Boss, I dreamt of that granny. Even there she yelled cut."
+   }
+  ],
+  "rule": "不能面交又催你匯款，別買。",
+  "rule_en": "Can't meet but rushes your payment? Don't buy.",
+  "hook": "下一本：捷運三分鐘，月租只要八千。",
+  "hook_en": "Next script: three minutes from the metro, only 8,000 a month."
+ },
+ {
+  "n": 6,
+  "title": "夢幻套房",
+  "title_en": "The Dream Flat",
+  "victim": {
+   "name": "佩珊",
+   "type": "office_woman"
+  },
+  "set": "office",
+  "beats": [
+   {
+    "k": "chat",
+    "title": "租屋網",
+    "msgs": [
+     [
+      "them",
+      "近捷運套房八千"
+     ],
+     [
+      "them",
+      "全新裝潢可養貓"
+     ],
+     [
+      "me",
+      "可以看房嗎？"
+     ]
+    ],
+    "en": "A rental listing: new studio by the metro, cats allowed, very cheap.",
+    "voice": "佩珊小姐眼光真好，這間昨天才上架，超搶手。"
+   },
+   {
+    "k": "say",
+    "who": "victim",
+    "zh": "捷運三分鐘、可養貓，才八千？我今天下班去看。",
+    "en": "Near the metro, cats OK, just 8,000? I'll visit after work.",
+    "mood": "happy"
+   },
+   {
+    "k": "step",
+    "zh": "推託",
+    "en": "EXCUSE"
+   },
+   {
+    "k": "say",
+    "who": "mask",
+    "mask": "landlord",
+    "zh": "不巧我人在國外出差，鑰匙要用寄的給妳看房。",
+    "en": "Sadly I'm abroad on business. I'll mail you the key.",
+    "mood": "neutral"
+   },
+   {
+    "k": "step",
+    "zh": "卡位",
+    "en": "RESERVE"
+   },
+   {
+    "k": "say",
+    "who": "mask",
+    "mask": "landlord",
+    "zh": "今天有三組人要訂。妳先匯兩個月押金，我幫妳保留。",
+    "en": "Three others want it today. Wire two months' deposit to hold it.",
+    "mood": "neutral"
+   },
+   {
+    "k": "say",
+    "who": "victim",
+    "zh": "一萬六……還沒看過房就要付，可是真的好便宜喔。",
+    "en": "16,000... before even seeing it. But it's so cheap.",
+    "mood": "worried"
+   },
+   {
+    "k": "cut"
+   },
+   {
+    "k": "say",
+    "who": "granny",
+    "zh": "卡！沒看到房、沒見到人，押金一毛都不能付！",
+    "en": "Cut! No viewing, no landlord in person, not one cent!",
+    "mood": "firm"
+   },
+   {
+    "k": "say",
+    "who": "victim",
+    "zh": "對。請你給我看權狀跟證件，當面簽約我才付。",
+    "en": "Right. Show me the deed and your ID. I pay at signing.",
+    "mood": "firm"
+   },
+   {
+    "k": "fall"
+   },
+   {
+    "k": "say",
+    "who": "staff",
+    "zh": "權狀？呃……劇本裡只有幾張照片，沒有這種道具。",
+    "en": "A deed? Um... the script only has photos. No such prop.",
+    "mood": "worried"
+   },
+   {
+    "k": "say",
+    "who": "granny",
+    "zh": "少年仔，換作你自己要租房子，你敢這樣付錢嗎？",
+    "en": "Young man, would you pay like this for your own flat?",
+    "mood": "neutral"
+   },
+   {
+    "k": "backstage",
+    "zh": "老闆，阿嬤剛剛問我的那一句……我真的答不出來。",
+    "en": "Boss, what the granny just asked me... I had no answer."
+   }
+  ],
+  "rule": "沒看房、沒簽約，不付押金。",
+  "rule_en": "No viewing, no contract, no deposit.",
+  "hook": "下一本：他說，他在海上想妳。",
+  "hook_en": "Next script: he says he misses you, out at sea."
+ },
+ {
+  "n": 7,
+  "title": "海上的他",
+  "title_en": "The Man at Sea",
+  "victim": {
+   "name": "阿蘭姨",
+   "type": "vendor"
+  },
+  "set": "stall",
+  "beats": [
+   {
+    "k": "step",
+    "zh": "談情",
+    "en": "ROMANCE"
+   },
+   {
+    "k": "chat",
+    "title": "海上的阿傑",
+    "msgs": [
+     [
+      "them",
+      "早安，吃飽了嗎"
+     ],
+     [
+      "me",
+      "剛收攤，你呢"
+     ],
+     [
+      "them",
+      "想妳，想吃妳的豆花"
+     ]
+    ],
+    "en": "Sweet daily messages from a man she has never met.",
+    "voice": "阿蘭，三個月了，每天跟妳說早安，是我最開心的事。"
+   },
+   {
+    "k": "say",
+    "who": "victim",
+    "zh": "你這個人喔，嘴巴比我煮的黑糖水還要甜。",
+    "en": "Oh you. Your mouth is sweeter than my brown sugar syrup.",
+    "mood": "happy"
+   },
+   {
+    "k": "say",
+    "who": "mask",
+    "mask": "lover",
+    "zh": "我在船上當工程師，下個月合約結束就去找妳。",
+    "en": "I'm a ship engineer. Next month my contract ends, then I'll come.",
+    "mood": "happy"
+   },
+   {
+    "k": "say",
+    "who": "victim",
+    "zh": "那你什麼時候開視訊？三個月了，都沒看過你。",
+    "en": "When do we video call? Three months and I've never seen you.",
+    "mood": "neutral"
+   },
+   {
+    "k": "say",
+    "who": "mask",
+    "mask": "lover",
+    "zh": "船上訊號不好啦。對了，我的行李卡在海關……",
+    "en": "Bad signal at sea. By the way, customs has my luggage...",
+    "mood": "worried"
+   },
+   {
+    "k": "step",
+    "zh": "借錢",
+    "en": "BORROW"
+   },
+   {
+    "k": "say",
+    "who": "mask",
+    "mask": "lover",
+    "zh": "要先繳八萬保證金。妳先幫我墊，見面加倍還妳。",
+    "en": "They want an 80,000 bond. Cover it; I'll repay double.",
+    "mood": "sad"
+   },
+   {
+    "k": "cut"
+   },
+   {
+    "k": "say",
+    "who": "granny",
+    "zh": "卡！三個月沒見過面、不肯視訊，一開口就借錢？",
+    "en": "Cut! Never met, won't video call, and now he wants money?",
+    "mood": "firm"
+   },
+   {
+    "k": "say",
+    "who": "victim",
+    "zh": "阿傑，豆花我請你吃。錢，等你站到我攤子前再說。",
+    "en": "A-Jie, dessert's on me. Money? Stand at my stall first.",
+    "mood": "firm"
+   },
+   {
+    "k": "fall"
+   },
+   {
+    "k": "say",
+    "who": "victim",
+    "zh": "原來是你喔。少年仔，講了三個月，你到底吃飽沒？",
+    "en": "So it was you. Three months, young man. Have you eaten?",
+    "mood": "happy"
+   },
+   {
+    "k": "backstage",
+    "zh": "老闆，她端了一碗豆花給我。劇本沒寫我該怎麼回。",
+    "en": "Boss, she gave me tofu pudding. That's not in the script."
+   }
+  ],
+  "rule": "沒見過面的人，不借錢。",
+  "rule_en": "Never lend money to someone you've never met.",
+  "hook": "下一本：媽，我換號碼了。",
+  "hook_en": "Next script: Mum, I changed my number."
+ },
+ {
+  "n": 8,
+  "title": "媽，是我",
+  "title_en": "Mum, It's Me",
+  "victim": {
+   "name": "美惠",
+   "type": "mother"
+  },
+  "set": "kitchen",
+  "beats": [
+   {
+    "k": "step",
+    "zh": "裝熟",
+    "en": "FAMILIAR"
+   },
+   {
+    "k": "chat",
+    "title": "陌生號碼",
+    "msgs": [
+     [
+      "them",
+      "媽，我換號碼了"
+     ],
+     [
+      "them",
+      "舊的手機掉進水裡"
+     ],
+     [
+      "them",
+      "這支妳先存起來"
+     ]
+    ],
+    "en": "An unknown number claims to be her son with a new phone.",
+    "voice": "媽，是我啦。手機泡水了，這是新號碼，舊的刪掉。"
+   },
+   {
+    "k": "say",
+    "who": "victim",
+    "zh": "唉唷，怎麼這麼不小心。你感冒了嗎？聲音怪怪的。",
+    "en": "Oh dear, so careless. Have you got a cold? You sound odd.",
+    "mood": "worried"
+   },
+   {
+    "k": "say",
+    "who": "mask",
+    "mask": "relative",
+    "zh": "對啊鼻塞。媽，我有一件很急的事要拜託妳……",
+    "en": "Yeah, blocked nose. Mum, I need an urgent favour...",
+    "mood": "worried"
+   },
+   {
+    "k": "backstage",
+    "zh": "老闆，下一句我唸不出口。……什麼？改用機器唸？",
+    "en": "Boss, I can't say the next line. ...What? The machine will?"
+   },
+   {
+    "k": "step",
+    "zh": "仿聲",
+    "en": "CLONE"
+   },
+   {
+    "k": "say",
+    "who": "mask",
+    "mask": "relative",
+    "zh": "媽，我欠朋友十五萬今天要還。妳先匯，別跟爸說。",
+    "en": "Mum, I owe a friend 150,000 today. Wire it. Don't tell Dad.",
+    "mood": "sad"
+   },
+   {
+    "k": "say",
+    "who": "victim",
+    "zh": "這聲音……真的是他沒錯。十五萬，媽媽現在就去匯。",
+    "en": "That voice... it really is him. Mum will wire it right now.",
+    "mood": "worried"
+   },
+   {
+    "k": "cut"
+   },
+   {
+    "k": "say",
+    "who": "granny",
+    "zh": "卡！聲音會騙人。妳打他的舊號碼，問一句就知道。",
+    "en": "Cut! Voices can be faked. Call his old number and ask.",
+    "mood": "firm"
+   },
+   {
+    "k": "say",
+    "who": "victim",
+    "zh": "喂？兒子？你在上課，手機好好的？好，媽知道了。",
+    "en": "Hello, son? You're in class, phone's fine? OK. Mum understands.",
+    "mood": "surprised"
+   },
+   {
+    "k": "fall"
+   },
+   {
+    "k": "say",
+    "who": "victim",
+    "zh": "以後我們家約一個暗號，答不出來的都不算。",
+    "en": "From now on, a family password. No password, no deal.",
+    "mood": "firm"
+   },
+   {
+    "k": "say",
+    "who": "staff",
+    "zh": "喂，媽？我沒事啦。我、我在劇場上班，一切都很好。",
+    "en": "Hi, Mum? I'm fine. I... work at a theatre. All good.",
+    "mood": "sad"
+   }
+  ],
+  "rule": "換號碼借錢，先打舊號碼。",
+  "rule_en": "New number asking for money? Call the old one.",
+  "hook": "下一本：帳戶借我用，一個月三萬。",
+  "hook_en": "Next script: lend me your bank account, 30,000 a month."
+ },
+ {
+  "n": 9,
+  "title": "租你的帳戶",
+  "title_en": "Account for Rent",
+  "victim": {
+   "name": "阿哲",
+   "type": "student_boy"
+  },
+  "set": "dorm",
+  "beats": [
+   {
+    "k": "step",
+    "zh": "租借",
+    "en": "RENT"
+   },
+   {
+    "k": "chat",
+    "title": "高薪打工",
+    "msgs": [
+     [
+      "them",
+      "免出門月領三萬"
+     ],
+     [
+      "me",
+      "要做什麼？"
+     ],
+     [
+      "them",
+      "帳戶借公司就好"
+     ]
+    ],
+    "en": "A job ad: earn 30,000 a month just by lending your bank account.",
+    "voice": "阿哲同學，我們公司節稅，要租帳戶，一本月付三萬。"
+   },
+   {
+    "k": "say",
+    "who": "victim",
+    "zh": "上次差點被騙去提款機。這次什麼都不用做就三萬？",
+    "en": "Last time it was the ATM trick. Now 30,000 for doing nothing?",
+    "mood": "surprised"
+   },
+   {
+    "k": "step",
+    "zh": "交卡",
+    "en": "HANDOVER"
+   },
+   {
+    "k": "say",
+    "who": "mask",
+    "mask": "boss_lady",
+    "zh": "存摺、提款卡和密碼，拿去超商寄給我們就好。",
+    "en": "Just mail us your passbook, card and PIN from a convenience store.",
+    "mood": "happy"
+   },
+   {
+    "k": "say",
+    "who": "victim",
+    "zh": "聽起來很簡單……我要繳學貸，戶頭又只剩兩百塊。",
+    "en": "Sounds easy... I have student loans, and only 200 in there.",
+    "mood": "worried"
+   },
+   {
+    "k": "say",
+    "who": "staff",
+    "zh": "下一頁……咦？名單第一個帳戶，怎麼是我的名字？",
+    "en": "Next page... huh? Why is the first account on the list mine?",
+    "mood": "surprised"
+   },
+   {
+    "k": "cut"
+   },
+   {
+    "k": "say",
+    "who": "granny",
+    "zh": "卡！帳戶交出去，贓款走你名下，吃官司的是你。",
+    "en": "Cut! Stolen money runs through your name. You face the charges.",
+    "mood": "firm"
+   },
+   {
+    "k": "say",
+    "who": "victim",
+    "zh": "三萬換一條前科？不租。我的帳戶只給我自己用。",
+    "en": "A criminal record for 30,000? No. My account stays mine.",
+    "mood": "firm"
+   },
+   {
+    "k": "fall"
+   },
+   {
+    "k": "say",
+    "who": "granny",
+    "zh": "少年仔，你呢？你的存摺，是不是也交給老闆了？",
+    "en": "And you, young man? Did you hand your passbook to the boss?",
+    "mood": "neutral"
+   },
+   {
+    "k": "say",
+    "who": "staff",
+    "zh": "徵人啟事寫的是劇場助理……報到那天就收走了。",
+    "en": "The ad said 'theatre assistant'. They took it on day one.",
+    "mood": "sad"
+   },
+   {
+    "k": "backstage",
+    "zh": "老闆，我的帳戶還我。……喂？老闆？他掛我電話。",
+    "en": "Boss, give my account back. ...Hello? Boss? He hung up."
+   }
+  ],
+  "rule": "帳戶不借不賣，小心吃官司。",
+  "rule_en": "Never lend or sell your account. It can be a crime.",
+  "hook": "最後一本。老闆說，演完就把帳戶還他。",
+  "hook_en": "The last script. The boss says: perform it, and you get your account back."
+ },
+ {
+  "n": 10,
+  "title": "幫你追回來",
+  "title_en": "We'll Get It Back",
+  "victim": {
+   "name": "阿水伯",
+   "type": "uncle"
+  },
+  "set": "living",
+  "beats": [
+   {
+    "k": "step",
+    "zh": "希望",
+    "en": "HOPE"
+   },
+   {
+    "k": "chat",
+    "title": "法律諮詢",
+    "msgs": [
+     [
+      "them",
+      "被詐騙？錢追得回"
+     ],
+     [
+      "them",
+      "成功率九成九"
+     ],
+     [
+      "me",
+      "我被騙五十萬"
+     ]
+    ],
+    "en": "An ad promises to recover scammed money, 99% success.",
+    "voice": "阿水伯好，我是追款中心的律師，包您把錢拿回來。"
+   },
+   {
+    "k": "say",
+    "who": "victim",
+    "zh": "真的嗎？去年被騙走五十萬，我到現在都睡不好。",
+    "en": "Really? I lost 500,000 last year. I still can't sleep.",
+    "mood": "sad"
+   },
+   {
+    "k": "say",
+    "who": "mask",
+    "mask": "lawyer",
+    "zh": "我們和警方有合作，三天內全額追回，絕對保證。",
+    "en": "We work with the police. Everything back in three days, guaranteed.",
+    "mood": "firm"
+   },
+   {
+    "k": "step",
+    "zh": "先收",
+    "en": "FEE"
+   },
+   {
+    "k": "say",
+    "who": "mask",
+    "mask": "lawyer",
+    "zh": "只要先匯三萬手續費，我們馬上……馬上幫您……",
+    "en": "Just wire a 30,000 fee first, and we'll... we'll...",
+    "mood": "worried"
+   },
+   {
+    "k": "backstage",
+    "zh": "這個聲音……去年騙他五十萬的那齣，也是我唸的。",
+    "en": "That voice... last year's play that took his 500,000. I read it."
+   },
+   {
+    "k": "cut"
+   },
+   {
+    "k": "say",
+    "who": "granny",
+    "zh": "卡！……咦？我都還沒喊完，他自己把劇本放下了。",
+    "en": "Cut! ...Oh? Before I finished, he put the script down himself.",
+    "mood": "surprised"
+   },
+   {
+    "k": "say",
+    "who": "staff",
+    "zh": "阿伯，別匯。被騙的錢，不會因為再付一筆就回來。",
+    "en": "Uncle, don't. Paying again never brings lost money back.",
+    "mood": "firm"
+   },
+   {
+    "k": "say",
+    "who": "victim",
+    "zh": "懂了。要追錢，只找警察和一六五，一毛都不先付。",
+    "en": "I see. Only the police and 165. Not one cent up front.",
+    "mood": "firm"
+   },
+   {
+    "k": "fall"
+   },
+   {
+    "k": "say",
+    "who": "staff",
+    "zh": "喂，一六五嗎？我要檢舉一個劇團。……我也在裡面。",
+    "en": "Hello, 165? I want to report a theatre troupe. ...I'm in it.",
+    "mood": "firm"
+   },
+   {
+    "k": "say",
+    "who": "granny",
+    "zh": "走，阿嬤陪你去派出所。這齣戲，今天正式下檔。",
+    "en": "Come, Granny will walk you to the station. This show is closed.",
+    "mood": "happy"
+   }
+  ],
+  "rule": "先收費的追款，是第二次詐騙。",
+  "rule_en": "Pay-first 'recovery' is just the second scam.",
+  "hook": "劇本還會再來。你不演，戲就演不下去。",
+  "hook_en": "New scripts will come. Refuse the part, and the show can't go on."
+ }
+]
