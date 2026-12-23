@@ -1,0 +1,923 @@
+{
+ "n": 4,
+ "title": "出不去的後台",
+ "title_en": "No Way Out Backstage",
+ "scenes": [
+  {
+   "set": "backstage",
+   "light": "night",
+   "music": "sneaky",
+   "cast": {
+    "kai": {
+     "x": 3
+    },
+    "hao": {
+     "x": 4
+    }
+   },
+   "beats": [
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "我寫了辭職信。你幫我看有沒有錯字。",
+     "en": "I've written a resignation letter. Check it for typos?",
+     "mood": "neutral",
+     "g": "open"
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "用寫的？他最喜歡人家寫字。",
+     "en": "In writing? He loves it when people put things in writing.",
+     "mood": "surprised"
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "寫下來的東西，都是他的。",
+     "en": "Anything written down belongs to him.",
+     "mood": "neutral"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "那我用講的。他會不會生氣？",
+     "en": "Then I'll say it. Will he be angry?",
+     "mood": "worried"
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "不會。他會問你便當的事。",
+     "en": "No. He'll ask you about the dinners.",
+     "mood": "neutral"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "便當？",
+     "en": "The dinners?",
+     "mood": "surprised"
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "我辭過三次。每次出來，多欠二十萬。",
+     "en": "I've resigned three times. Came out each time owing 200,000 more.",
+     "mood": "neutral",
+     "look": "down"
+    },
+    {
+     "k": "beat",
+     "d": 1.5,
+     "mood": {
+      "kai": "worried"
+     }
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "那是你。我沒有欠他錢。",
+     "en": "That's you. I don't owe him anything.",
+     "mood": "firm"
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "進去吧。出來我煮麵給你。",
+     "en": "Go on in. I'll have noodles ready when you come out.",
+     "mood": "sad"
+    },
+    {
+     "k": "exit",
+     "who": "kai",
+     "to": "left"
+    },
+    {
+     "k": "beat",
+     "d": 1.5,
+     "mood": {
+      "hao": "sad"
+     }
+    }
+   ]
+  },
+  {
+   "set": "control",
+   "light": "red",
+   "music": "tense",
+   "cast": {
+    "kai": {
+     "x": 3
+    }
+   },
+   "beats": [
+    {
+     "k": "beat",
+     "d": 1.5,
+     "mood": {
+      "kai": "worried"
+     }
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "導演。我想辭職。",
+     "en": "Director. I want to resign.",
+     "mood": "firm",
+     "look": "front"
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "陳老師，請坐。",
+     "en": "Teacher Chen. Please, sit.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "喔，不好意思，這裡沒有椅子。",
+     "en": "Oh, I do apologise. There's no chair in there.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "我不做了。那筆獎金我也不要。",
+     "en": "I'm done. And I don't want the bonus.",
+     "mood": "firm"
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "是便當不合胃口嗎？我請他們換一家。",
+     "en": "Was the dinner not to your taste? I'll have them change caterers.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "不是便當的問題！",
+     "en": "It's not about the dinner!",
+     "mood": "firm",
+     "g": "open"
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "不急。我們一起看一下合約，好嗎？",
+     "en": "No hurry. Shall we look at the contract together?",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "insert",
+     "type": "paper",
+     "title": "演出合約",
+     "lines": [
+      "第七條　提前離團",
+      "賠償訓練費及道具費",
+      "新臺幣一百二十萬元",
+      "立約人　陳凱"
+     ],
+     "who": "director",
+     "zh": "第七條。提前離團，一百二十萬。",
+     "en": "Clause seven. Early departure: 1.2 million.",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "你說那一條是防君子的。",
+     "en": "You said that clause was only there for gentlemen.",
+     "mood": "worried"
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "對呀。你現在要走，就不是君子了。",
+     "en": "Quite. And if you leave now, you aren't one.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "beat",
+     "d": 1.5,
+     "mood": {
+      "kai": "worried"
+     }
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "那我去報警。",
+     "en": "Then I'll go to the police.",
+     "mood": "firm"
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "可以啊。電話就在你右手邊。",
+     "en": "Of course. The phone is just by your right hand.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "beat",
+     "d": 2.5,
+     "mood": {
+      "kai": "surprised"
+     }
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "不過報警之前，先看一下你的存摺。",
+     "en": "Before you call, though, do look at your passbook.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "insert",
+     "type": "passbook",
+     "title": "陳凱　活期存款",
+     "lines": [
+      "存入　四十八萬",
+      "轉出　四十八萬",
+      "存入　五十萬",
+      "轉出　五十萬"
+     ],
+     "who": "director",
+     "zh": "這一個月，每筆錢都先經過你的戶頭。",
+     "en": "This past month, every payment went through your account first.",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "那些都不是我轉的！",
+     "en": "I didn't make any of those transfers!",
+     "mood": "surprised"
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "我知道。可是存摺上是你的名字。",
+     "en": "I know. But it's your name on the passbook.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "密碼是你自己交的。電話裡也是你的聲音。",
+     "en": "You handed over the PIN yourself. And that's your voice on the calls.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "在紙上，這個劇團只有一個人。",
+     "en": "On paper, this troupe has exactly one member.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "就是你。",
+     "en": "You.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "beat",
+     "d": 3,
+     "mood": {
+      "kai": "sad"
+     }
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "我沒有生氣喔。年輕人都會想家。",
+     "en": "I'm not angry, you know. Young people get homesick.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "你媽媽的裁縫店，在市場後面那條巷子吧？",
+     "en": "Your mother's tailor shop. The lane behind the market, isn't it?",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "beat",
+     "d": 2,
+     "mood": {
+      "kai": "surprised"
+     }
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "身分證影本上有地址。很好找。",
+     "en": "The address is on your ID copy. Easy to find.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "明天七點，一樣。辛苦了，加油喔。",
+     "en": "Seven tomorrow, as usual. Well done. Keep it up.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "beat",
+     "d": 2.5,
+     "mood": {
+      "kai": "sad"
+     }
+    },
+    {
+     "k": "insert",
+     "type": "button",
+     "title": "第二顆",
+     "lines": [
+      "還在"
+     ],
+     "who": "kai",
+     "zh": "他從頭到尾，沒有大聲過一句。",
+     "en": "From start to finish he never once raised his voice.",
+     "off": true
+    }
+   ]
+  },
+  {
+   "set": "dorm",
+   "light": "night",
+   "music": "sad",
+   "cast": {
+    "yun": {
+     "x": 2,
+     "pose": "desk"
+    }
+   },
+   "beats": [
+    {
+     "k": "enter",
+     "who": "kai",
+     "x": 4,
+     "from": "right"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "小芸，我們走。現在就走。",
+     "en": "Yun, we're leaving. Right now.",
+     "mood": "firm"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "我看過了，門根本沒有鎖。",
+     "en": "I checked. The door isn't even locked.",
+     "mood": "firm",
+     "g": "point"
+    },
+    {
+     "k": "say",
+     "who": "yun",
+     "zh": "對啊。門是沒有鎖。",
+     "en": "That's right. It isn't.",
+     "mood": "neutral",
+     "look": "down"
+    },
+    {
+     "k": "beat",
+     "d": 2,
+     "mood": {
+      "kai": "surprised"
+     }
+    },
+    {
+     "k": "say",
+     "who": "yun",
+     "zh": "凱哥，你知道海外舞台在哪裡嗎？",
+     "en": "Kai. Do you know where the overseas stage is?",
+     "mood": "neutral"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "不是出國巡演嗎？",
+     "en": "Isn't it a tour abroad?",
+     "mood": "worried"
+    },
+    {
+     "k": "say",
+     "who": "yun",
+     "zh": "是一棟樓。有圍牆，窗戶打不開。",
+     "en": "It's a building. With a wall. The windows don't open.",
+     "mood": "neutral"
+    },
+    {
+     "k": "say",
+     "who": "yun",
+     "zh": "上一個去的女生，傳過一張照片給我。",
+     "en": "The last girl who went sent me one photo.",
+     "mood": "neutral"
+    },
+    {
+     "k": "say",
+     "who": "yun",
+     "zh": "後來她的帳號，就換別人在回了。",
+     "en": "After that, somebody else was answering from her account.",
+     "mood": "sad"
+    },
+    {
+     "k": "beat",
+     "d": 2,
+     "mood": {
+      "kai": "sad"
+     }
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "妳早就知道了？",
+     "en": "You've known all along?",
+     "mood": "surprised"
+    },
+    {
+     "k": "say",
+     "who": "yun",
+     "zh": "第二個月就知道了。",
+     "en": "Since my second month.",
+     "mood": "neutral"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "那妳還每天說下個月要出國？",
+     "en": "And you still say every day you're going abroad next month?",
+     "mood": "surprised"
+    },
+    {
+     "k": "say",
+     "who": "yun",
+     "zh": "我說快了快了，他們就覺得我很乖。",
+     "en": "I say soon, soon, and they think I'm a good girl.",
+     "mood": "neutral"
+    },
+    {
+     "k": "say",
+     "who": "yun",
+     "zh": "乖的人，會排在比較後面。",
+     "en": "Good girls get put further back in the queue.",
+     "mood": "sad",
+     "look": "down"
+    },
+    {
+     "k": "beat",
+     "d": 2.5,
+     "mood": {
+      "kai": "sad"
+     }
+    },
+    {
+     "k": "say",
+     "who": "yun",
+     "zh": "我應徵的是海外劇場工作，包吃住。",
+     "en": "The ad I answered said: theatre work abroad, room and board.",
+     "mood": "neutral"
+    },
+    {
+     "k": "say",
+     "who": "yun",
+     "zh": "跟你那張，應該是同一個人寫的。",
+     "en": "Same writer as yours, I'd say.",
+     "mood": "neutral"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "妳的護照呢？",
+     "en": "And your passport?",
+     "mood": "worried"
+    },
+    {
+     "k": "say",
+     "who": "yun",
+     "zh": "導演的抽屜，第二層。我看過一次。",
+     "en": "Director's drawer. Second one down. I saw it once.",
+     "mood": "neutral"
+    },
+    {
+     "k": "move",
+     "who": "kai",
+     "x": 3
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "我們去報警。兩個人一起講。",
+     "en": "We go to the police. Both of us, together.",
+     "mood": "firm"
+    },
+    {
+     "k": "say",
+     "who": "yun",
+     "zh": "你戶頭裡有贓款，我連護照都沒有。",
+     "en": "You've got stolen money in your account. I haven't even got a passport.",
+     "mood": "worried"
+    },
+    {
+     "k": "say",
+     "who": "yun",
+     "zh": "誰會先相信我們？",
+     "en": "Who's going to believe us?",
+     "mood": "sad"
+    },
+    {
+     "k": "beat",
+     "d": 2
+    },
+    {
+     "k": "enter",
+     "who": "hao",
+     "x": 5,
+     "from": "right"
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "小聲一點。牆很薄，導演的耳機更薄。",
+     "en": "Keep it down. Thin walls. And the director's headset is thinner.",
+     "mood": "neutral"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "阿豪，你都沒想過要走嗎？",
+     "en": "Hao. Have you never thought of leaving?",
+     "mood": "worried"
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "想了兩年。越想，債越多。",
+     "en": "For two years. The more I think, the bigger the debt.",
+     "mood": "neutral"
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "我現在的計畫，就是不要有計畫。",
+     "en": "My plan now is not to have a plan.",
+     "mood": "neutral",
+     "g": "open"
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "吃麵。今天沒有蛋。",
+     "en": "Eat. No eggs today.",
+     "mood": "sad",
+     "look": "down"
+    },
+    {
+     "k": "beat",
+     "d": 1.5
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "誰會相信我們。這一句，也是他們教的。",
+     "en": "'Who'd believe us.' That line was one of theirs too.",
+     "mood": "neutral",
+     "look": "front"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "我是很後來才知道的。",
+     "en": "I only found that out much later.",
+     "mood": "sad",
+     "look": "front"
+    }
+   ]
+  },
+  {
+   "set": "street",
+   "light": "night",
+   "music": "sad",
+   "cast": {
+    "kai": {
+     "x": 3
+    }
+   },
+   "beats": [
+    {
+     "k": "insert",
+     "type": "phone",
+     "title": "巷口的公共電話",
+     "lines": [
+      "投幣",
+      "十元　三枚"
+     ],
+     "who": "kai",
+     "zh": "手機在籃子裡。我身上只有三十塊。",
+     "en": "My phone was in the basket. I had thirty dollars in coins.",
+     "off": true
+    },
+    {
+     "k": "split",
+     "other": "tailor",
+     "who2": "mom"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "喂，媽。還沒睡喔？",
+     "en": "Hi, Mum. Still up?",
+     "mood": "happy",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "在改一條褲子。客人胖了，不肯承認。",
+     "en": "Letting out some trousers. The customer got fat and won't admit it.",
+     "mood": "neutral",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "哈。……我這邊一切都很好。",
+     "en": "Ha. ...Everything's fine here.",
+     "mood": "happy",
+     "phone": true
+    },
+    {
+     "k": "beat",
+     "d": 2,
+     "mood": {
+      "mom": "worried"
+     }
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "這不是你的號碼。",
+     "en": "This isn't your number.",
+     "mood": "neutral",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "手機沒電。我用公共電話打的。",
+     "en": "Phone's dead. I'm on a payphone.",
+     "mood": "worried",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "吃飯了沒？",
+     "en": "Have you eaten?",
+     "mood": "neutral",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "吃了。今天有雞腿便當。",
+     "en": "Yes. Chicken-leg dinner today.",
+     "mood": "neutral",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "好吃嗎？",
+     "en": "Was it good?",
+     "mood": "neutral",
+     "phone": true
+    },
+    {
+     "k": "beat",
+     "d": 1.5,
+     "mood": {
+      "kai": "sad"
+     }
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "……好吃。",
+     "en": "...It was good.",
+     "mood": "sad",
+     "phone": true,
+     "look": "down"
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "桶子滿了。我自己倒了。",
+     "en": "The bucket filled up. I emptied it myself.",
+     "mood": "neutral",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "我這個禮拜就回去修屋頂。",
+     "en": "I'll come home this week and fix the roof.",
+     "mood": "worried",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "不用。我是說，我自己倒得動。",
+     "en": "No need. What I'm saying is, I can carry it myself.",
+     "mood": "firm",
+     "phone": true
+    },
+    {
+     "k": "beat",
+     "d": 2,
+     "mood": {
+      "kai": "sad"
+     }
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "阿凱。八萬如果太重，就放下來。",
+     "en": "Kai. If eighty thousand is too heavy, put it down.",
+     "mood": "neutral",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "不重啦。",
+     "en": "It's not heavy.",
+     "mood": "happy",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "你小時候說不痛，也是這個聲音。",
+     "en": "That's the voice you used as a boy to say 'it doesn't hurt.'",
+     "mood": "neutral",
+     "phone": true
+    },
+    {
+     "k": "beat",
+     "d": 2.5,
+     "mood": {
+      "kai": "sad"
+     }
+    },
+    {
+     "k": "insert",
+     "type": "phone",
+     "title": "公共電話",
+     "lines": [
+      "剩餘　十元"
+     ]
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "你那邊什麼聲音？一直嗶嗶叫。",
+     "en": "What's that noise at your end? Something keeps beeping.",
+     "mood": "neutral",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "錢快用完了。我是說，電話的錢。",
+     "en": "The money's running out. The phone money, I mean.",
+     "mood": "worried",
+     "phone": true
+    },
+    {
+     "k": "beat",
+     "d": 1.2,
+     "mood": {
+      "mom": "worried"
+     }
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "媽。扣子還在。",
+     "en": "Mum. The button's still on.",
+     "mood": "neutral",
+     "phone": true,
+     "g": "chest"
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "我縫的，當然在。",
+     "en": "I sewed it. Of course it is.",
+     "mood": "firm",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "你說一切都很好的時候，都不太好。",
+     "en": "Whenever you say everything's fine, it isn't.",
+     "mood": "neutral",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "我不問。你要講的時候，店都開著。",
+     "en": "I won't ask. When you want to talk, the shop's open.",
+     "mood": "neutral",
+     "phone": true
+    },
+    {
+     "k": "beat",
+     "d": 2,
+     "mood": {
+      "kai": "sad"
+     }
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "……嗯。妳早點睡。",
+     "en": "...Mm. Don't stay up.",
+     "mood": "sad",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "褲子改完就睡。還要再放兩吋。",
+     "en": "Once these trousers are done. Two more inches to go.",
+     "mood": "neutral",
+     "phone": true
+    },
+    {
+     "k": "unsplit"
+    },
+    {
+     "k": "beat",
+     "d": 2.5,
+     "mood": {
+      "kai": "sad"
+     }
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "我摸了一下第二顆扣子。",
+     "en": "I touched the second button.",
+     "mood": "neutral",
+     "look": "front",
+     "g": "chest"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "然後走回去上班。",
+     "en": "Then I walked back to work.",
+     "mood": "sad",
+     "look": "down"
+    },
+    {
+     "k": "exit",
+     "who": "kai",
+     "to": "left"
+    },
+    {
+     "k": "beat",
+     "d": 1.5
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,954 @@
+{
+ "n": 1,
+ "title": "徵人啟事",
+ "title_en": "The Job Ad",
+ "scenes": [
+  {
+   "set": "tailor",
+   "light": "warm",
+   "music": "warm",
+   "cast": {
+    "mom": {
+     "x": 2,
+     "pose": "desk"
+    },
+    "kai": {
+     "x": 4
+    }
+   },
+   "beats": [
+    {
+     "k": "insert",
+     "type": "bucket",
+     "title": "裁縫店的屋頂",
+     "lines": [
+      "滴。",
+      "滴。"
+     ],
+     "who": "kai",
+     "zh": "我家的屋頂會漏水。漏了三年。",
+     "en": "Our roof leaks. It's been leaking for three years.",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "水桶挪左邊一點。它今天換地方滴。",
+     "en": "Bucket a bit to the left. It's dripping somewhere new today.",
+     "mood": "neutral",
+     "look": "down"
+    },
+    {
+     "k": "move",
+     "who": "kai",
+     "x": 3
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "媽，屋頂我下個月找人來修。",
+     "en": "Mum, I'll get someone to fix the roof next month.",
+     "mood": "neutral"
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "你上個月也說下個月。",
+     "en": "Last month you also said next month.",
+     "mood": "neutral"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "上個月劇團還沒倒啊。",
+     "en": "Last month the troupe hadn't gone bust yet.",
+     "mood": "worried"
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "倒了就倒了。你人沒倒就好。",
+     "en": "So it went bust. You didn't. That's what matters.",
+     "mood": "firm"
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "你們最後那齣戲，來了幾個觀眾？",
+     "en": "Your last show. How many came?",
+     "mood": "neutral"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "七個。其中四個是演員的媽媽。",
+     "en": "Seven. Four of them were the actors' mothers.",
+     "mood": "neutral"
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "我也有去。我算哪一邊的？",
+     "en": "I was there too. Which side do I count on?",
+     "mood": "neutral"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "妳算工作人員的媽媽。最稀有的那種。",
+     "en": "Mother of crew. The rarest kind.",
+     "mood": "happy"
+    },
+    {
+     "k": "beat",
+     "d": 1,
+     "mood": {
+      "mom": "happy"
+     }
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "最後一個月的薪水，他們給你什麼？",
+     "en": "And your last month's pay? What did they give you?",
+     "mood": "neutral"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "……兩箱泡麵。還有這件工作服。",
+     "en": "...Two boxes of instant noodles. And this crew shirt.",
+     "mood": "sad",
+     "g": "chest"
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "泡麵不算一餐。衣服脫下來給我。",
+     "en": "Instant noodles aren't a meal. Give me the shirt.",
+     "mood": "firm",
+     "g": "open"
+    },
+    {
+     "k": "move",
+     "who": "kai",
+     "x": 4
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "它又沒有破，妳要幹嘛？",
+     "en": "It isn't torn. What do you want it for?",
+     "mood": "surprised"
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "全黑的。站在後台，誰看得到你？",
+     "en": "All black. Backstage, who can even see you?",
+     "mood": "neutral"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "工作人員就是不能被看到啊。",
+     "en": "Crew aren't supposed to be seen. That's the job.",
+     "mood": "neutral"
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "看不到的人，也是要吃飯。",
+     "en": "People nobody sees still have to eat.",
+     "mood": "neutral",
+     "look": "down"
+    },
+    {
+     "k": "insert",
+     "type": "button",
+     "title": "第二顆",
+     "lines": [
+      "小三",
+      "團體照前一晚"
+     ],
+     "who": "mom",
+     "zh": "你小三拍團體照，我白扣子剛好用完。",
+     "en": "Third grade, class photo. I'd just run out of white buttons."
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "妳就縫一顆紅的。全班叫我紅綠燈。",
+     "en": "So you sewed on a red one. The whole class called me Traffic Light.",
+     "mood": "neutral"
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "你哭著回來，隔天又自己穿去。",
+     "en": "You came home crying. Next day you wore it again.",
+     "mood": "happy"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "因為我跟他們說，那是限量版。",
+     "en": "Because I told them it was a limited edition.",
+     "mood": "happy"
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "我沒有縫錯喔。是白的用完了。",
+     "en": "I didn't sew it wrong, mind. I was out of white.",
+     "mood": "firm",
+     "g": "point"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "好啦，妳沒縫錯，是白的用完了。",
+     "en": "Fine, fine. You didn't sew it wrong. You were out of white.",
+     "mood": "happy"
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "那不是縫錯，是記號。",
+     "en": "It's not a mistake. It's a mark.",
+     "mood": "neutral",
+     "look": "down"
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "走丟了，我認得出來。",
+     "en": "If you got lost, I'd know you by it.",
+     "mood": "neutral"
+    },
+    {
+     "k": "beat",
+     "d": 1.5,
+     "mood": {
+      "kai": "neutral"
+     }
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "黑衣服外面不能有紅的。我縫裡面。",
+     "en": "Black shirt, no red on the outside. I'll sew it inside.",
+     "mood": "neutral"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "縫在裡面，誰看得到？",
+     "en": "Inside? Who's going to see it there?",
+     "mood": "surprised"
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "你自己知道就好。",
+     "en": "You'll know. That's enough.",
+     "mood": "neutral"
+    },
+    {
+     "k": "beat",
+     "d": 1.5
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "幫我穿個線。這根針的洞越來越小。",
+     "en": "Thread this for me. The eye on this needle keeps shrinking.",
+     "mood": "neutral",
+     "g": "open"
+    },
+    {
+     "k": "move",
+     "who": "kai",
+     "x": 3
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "針沒變，媽。是妳該去看眼睛了。",
+     "en": "The needle's the same, Mum. You need your eyes checked.",
+     "mood": "worried"
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "看眼睛要錢。針，我可以換大支的。",
+     "en": "Eye doctors cost money. Needles I can buy bigger.",
+     "mood": "neutral"
+    },
+    {
+     "k": "insert",
+     "type": "paper",
+     "title": "布料底下的紙條",
+     "lines": [
+      "房東通知",
+      "下月起租金調整",
+      "一萬八 → 二萬二"
+     ],
+     "who": "kai",
+     "zh": "房租漲四千。這張她藏在布料底下。",
+     "en": "Rent up four thousand. She'd hidden the note under the cloth.",
+     "off": true
+    },
+    {
+     "k": "beat",
+     "d": 1.5,
+     "mood": {
+      "kai": "worried"
+     }
+    }
+   ]
+  },
+  {
+   "set": "street",
+   "light": "night",
+   "music": "sneaky",
+   "cast": {
+    "kai": {
+     "x": 3
+    }
+   },
+   "beats": [
+    {
+     "k": "insert",
+     "type": "phone",
+     "title": "徵人啟事",
+     "lines": [
+      "劇場助理",
+      "月薪八萬，免經驗",
+      "當天面試，當天上工"
+     ],
+     "who": "kai",
+     "zh": "劇場助理，月薪八萬，免經驗。",
+     "en": "Theatre assistant. Eighty thousand a month. No experience needed."
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "八萬？我以前的團長都沒領過八萬。",
+     "en": "Eighty? My old boss never made eighty himself.",
+     "mood": "surprised",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "免經驗……可是我有經驗耶。",
+     "en": "No experience needed... but I have experience.",
+     "mood": "neutral",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "有經驗，應該更好吧？",
+     "en": "Having some should be even better. Right?",
+     "mood": "happy",
+     "phone": true,
+     "look": "front"
+    },
+    {
+     "k": "chat",
+     "title": "月光劇團　人資",
+     "msgs": [
+      [
+       "me",
+       "您好，我想應徵劇場助理"
+      ],
+      [
+       "them",
+       "陳先生您好！今晚方便面試嗎？"
+      ],
+      [
+       "me",
+       "今晚？現在九點了耶"
+      ],
+      [
+       "them",
+       "劇場人都是晚上工作的呀"
+      ]
+     ],
+     "who": "kai",
+     "zh": "他說劇場人都晚上工作。這句是真的。",
+     "en": "He said theatre people work nights. That part was true."
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "後來我才懂，謊話裡最好用的是真話。",
+     "en": "I learned later: the most useful part of a lie is the true part.",
+     "mood": "neutral",
+     "look": "front"
+    },
+    {
+     "k": "exit",
+     "who": "kai",
+     "to": "right"
+    }
+   ]
+  },
+  {
+   "set": "interview",
+   "light": "cold",
+   "music": "sneaky",
+   "cast": {
+    "kai": {
+     "x": 3
+    }
+   },
+   "beats": [
+    {
+     "k": "enter",
+     "who": "hao",
+     "x": 4,
+     "from": "right"
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "陳老師好！我們這裡都互稱老師。",
+     "en": "Welcome, Teacher Chen! We all call each other Teacher here.",
+     "mood": "happy",
+     "mask": "recruiter"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "我不是老師啦，我是拉布幕的。",
+     "en": "I'm no teacher. I pull the curtain.",
+     "mood": "neutral"
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "拉布幕最重要。幕不開，誰都別想演。",
+     "en": "Most important job. No curtain, no show.",
+     "mood": "happy",
+     "mask": "recruiter",
+     "g": "open"
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "陳老師，不好意思，讓你晚上跑一趟。",
+     "en": "Teacher Chen. So sorry to bring you out at night.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "請問……這個聲音是從哪裡來的？",
+     "en": "Sorry... where is that voice coming from?",
+     "mood": "surprised",
+     "look": "front"
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "導演。他都用講的，很少露面。",
+     "en": "The director. He talks. He doesn't do faces.",
+     "mood": "neutral",
+     "mask": "recruiter"
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "我怕生。你慢慢來，不急。",
+     "en": "I'm shy. Take your time, no hurry.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "你以前的劇團，欠你三個月薪水吧？",
+     "en": "Your old troupe owes you three months' pay, doesn't it?",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "你怎麼知道？",
+     "en": "How do you know that?",
+     "mood": "surprised"
+    },
+    {
+     "k": "beat",
+     "d": 1
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "都是做劇場的。誰沒有被欠過。",
+     "en": "We're all theatre people. Who hasn't been owed?",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "在我這裡，每個月五號，一毛不少。",
+     "en": "Here it's the fifth of every month. Every last coin.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "請問，我們演的是哪一種戲？",
+     "en": "May I ask what kind of theatre we do?",
+     "mood": "neutral"
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "互動劇場。觀眾在電話的那一頭。",
+     "en": "Interactive theatre. The audience is on the other end of a phone.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "觀眾知道自己在看戲嗎？",
+     "en": "Does the audience know it's watching a play?",
+     "mood": "worried"
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "好的戲，觀眾都會忘記自己在看戲。",
+     "en": "In a good play, the audience always forgets it's watching one.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "beat",
+     "d": 1.2,
+     "mood": {
+      "kai": "worried"
+     }
+    },
+    {
+     "k": "insert",
+     "type": "paper",
+     "title": "演出合約",
+     "lines": [
+      "第七條　提前離團",
+      "賠償訓練費及道具費",
+      "新臺幣一百二十萬元"
+     ],
+     "who": "kai",
+     "zh": "第七條。提前離團，賠一百二十萬？",
+     "en": "Clause seven. Leave early and pay... 1.2 million?"
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "那一條是防君子的。",
+     "en": "That clause is only there for gentlemen.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "陳老師，你會戲演到一半走掉嗎？",
+     "en": "Teacher Chen, would you walk out halfway through a show?",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "不會。我這輩子沒有中途離場過。",
+     "en": "No. I've never left a show halfway in my life.",
+     "mood": "firm"
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "我就知道。簽名在右下角。",
+     "en": "I knew it. Signature, bottom right.",
+     "mood": "happy",
+     "off": true
+    },
+    {
+     "k": "beat",
+     "d": 1.5,
+     "mood": {
+      "kai": "worried"
+     }
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "再來，存摺、提款卡、密碼、身分證。",
+     "en": "Next: passbook, bank card, PIN, ID.",
+     "mood": "neutral",
+     "mask": "recruiter",
+     "g": "open"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "連密碼都要？",
+     "en": "Even the PIN?",
+     "mood": "surprised"
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "發薪水用的。會計很懶，不想問兩次。",
+     "en": "For payroll. The accountant's lazy. Hates asking twice.",
+     "mood": "happy",
+     "mask": "recruiter"
+    },
+    {
+     "k": "beat",
+     "d": 1.5,
+     "mood": {
+      "kai": "worried"
+     }
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "陳老師，不放心的話，可以不要簽。",
+     "en": "Teacher Chen, if you're uneasy, you needn't sign.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "外面還有三位在等。慢慢來，不急。",
+     "en": "There are three more waiting outside. No hurry at all.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "beat",
+     "d": 2,
+     "mood": {
+      "kai": "worried"
+     }
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "他說可以不要簽。所以我就簽了。",
+     "en": "He said I didn't have to sign. So I signed.",
+     "mood": "sad",
+     "look": "front"
+    },
+    {
+     "k": "insert",
+     "type": "passbook",
+     "title": "喜餅盒",
+     "lines": [
+      "存摺",
+      "提款卡",
+      "密碼",
+      "身分證影本"
+     ],
+     "who": "kai",
+     "zh": "四樣東西，我放進一個喜餅盒裡。",
+     "en": "Four things. I put them in an old wedding-cake tin.",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "歡迎加入！今晚有宵夜，可以加蛋。",
+     "en": "Welcome aboard! Supper tonight. You may add an egg.",
+     "mood": "happy",
+     "mask": "recruiter"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "宵夜吃什麼？",
+     "en": "What's for supper?",
+     "mood": "neutral"
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "泡麵。肉燥的。",
+     "en": "Instant noodles. Minced pork flavour.",
+     "mood": "happy"
+    },
+    {
+     "k": "beat",
+     "d": 1.2,
+     "mood": {
+      "kai": "sad"
+     }
+    }
+   ]
+  },
+  {
+   "set": "tailor",
+   "light": "warm",
+   "music": "warm",
+   "cast": {
+    "mom": {
+     "x": 2,
+     "pose": "desk"
+    }
+   },
+   "beats": [
+    {
+     "k": "enter",
+     "who": "kai",
+     "x": 4,
+     "from": "right"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "媽！我找到工作了。劇場助理，八萬！",
+     "en": "Mum! I got a job. Theatre assistant, eighty thousand!",
+     "mood": "happy",
+     "g": "open"
+    },
+    {
+     "k": "beat",
+     "d": 1.5,
+     "mood": {
+      "mom": "neutral"
+     }
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "八萬。拉布幕？",
+     "en": "Eighty thousand. For pulling a curtain?",
+     "mood": "neutral",
+     "look": "down"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "還要配音。很多種聲音的那種。",
+     "en": "And voice work. Lots of different voices.",
+     "mood": "happy"
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "誰付你薪水？",
+     "en": "Who pays your salary?",
+     "mood": "neutral"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "劇團啊。有一個導演，人很客氣。",
+     "en": "The troupe. There's a director. Very polite man.",
+     "mood": "neutral"
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "你看過他的臉嗎？",
+     "en": "Have you seen his face?",
+     "mood": "neutral"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "……他怕生。",
+     "en": "...He's shy.",
+     "mood": "worried"
+    },
+    {
+     "k": "beat",
+     "d": 1.2,
+     "mood": {
+      "mom": "neutral"
+     }
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "在哪裡上班？",
+     "en": "Where is the job?",
+     "mood": "neutral"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "一間老戲院的後台。他們有車來接。",
+     "en": "Backstage at an old theatre. They send a car.",
+     "mood": "worried"
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "發薪水，為什麼要你的密碼？",
+     "en": "To pay you, why do they need your PIN?",
+     "mood": "firm"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "會計很懶。",
+     "en": "The accountant's lazy.",
+     "mood": "worried",
+     "look": "down"
+    },
+    {
+     "k": "beat",
+     "d": 2,
+     "mood": {
+      "mom": "worried"
+     }
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "這一句是你想的，還是他們教的？",
+     "en": "Is that your line, or one they gave you?",
+     "mood": "neutral"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "媽，妳不要每件事都像在量腰圍。",
+     "en": "Mum, not everything is a waist to be measured.",
+     "mood": "worried"
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "腰圍不會騙人。少一吋就是少一吋。",
+     "en": "Waists don't lie. An inch short is an inch short.",
+     "mood": "firm"
+    },
+    {
+     "k": "beat",
+     "d": 1.5
+    },
+    {
+     "k": "move",
+     "who": "kai",
+     "x": 3
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "房租的紙條，我看到了。",
+     "en": "I saw the note about the rent.",
+     "mood": "neutral"
+    },
+    {
+     "k": "beat",
+     "d": 2,
+     "mood": {
+      "mom": "sad"
+     }
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "……那一張，我本來要跟你講的。",
+     "en": "...I was going to tell you about that.",
+     "mood": "sad",
+     "look": "down"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "第一個月薪水，先修屋頂，再看眼睛。",
+     "en": "First pay cheque: the roof, then your eyes.",
+     "mood": "happy"
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "先吃飯。屋頂排第二。",
+     "en": "First, eat. The roof comes second.",
+     "mood": "neutral"
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "衣服拿去。扣子在裡面，第二顆。",
+     "en": "Take your shirt. Button's inside. Second from the top.",
+     "mood": "neutral",
+     "g": "open"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "摸到了。縫這麼緊？",
+     "en": "Got it. Why so tight?",
+     "mood": "happy",
+     "g": "chest"
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "我縫的。你要拆，得用剪刀。",
+     "en": "I sewed it. You'd need scissors to get it off.",
+     "mood": "firm"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "我走了。晚上不用等門。",
+     "en": "I'm off. Don't wait up.",
+     "mood": "happy"
+    },
+    {
+     "k": "exit",
+     "who": "kai",
+     "to": "right"
+    },
+    {
+     "k": "beat",
+     "d": 2,
+     "mood": {
+      "mom": "worried"
+     }
+    },
+    {
+     "k": "insert",
+     "type": "bucket",
+     "title": "水桶",
+     "lines": [
+      "滴。"
+     ],
+     "who": "mom",
+     "zh": "八萬。屋頂漏水，天上倒是掉錢了。",
+     "en": "Eighty thousand. The roof drips water, and now the sky drops money."
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "她問了三個問題。我一個都沒答。",
+     "en": "She asked three questions. I didn't answer one.",
+     "mood": "sad",
+     "off": true
+    },
+    {
+     "k": "beat",
+     "d": 1.5
+    }
+   ]
+  }
+ ]
+}

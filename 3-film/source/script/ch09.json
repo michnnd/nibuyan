@@ -1,0 +1,1198 @@
+{
+ "n": 9,
+ "title": "最後一場",
+ "title_en": "The Last Performance",
+ "scenes": [
+  {
+   "set": "auditorium",
+   "light": "night",
+   "music": "sneaky",
+   "cast": {
+    "granny": {
+     "x": 1
+    },
+    "shui": {
+     "x": 2
+    },
+    "shen": {
+     "x": 3
+    },
+    "kai": {
+     "x": 4
+    }
+   },
+   "beats": [
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "警方的行動排在禮拜四。地點，觀眾席。",
+     "en": "The police operation was set for Thursday. Location: the stalls.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "shen",
+     "zh": "先講清楚。今天是警方辦案，有搜索票。",
+     "en": "Let me be clear. Today is a police operation, with a warrant.",
+     "mood": "firm"
+    },
+    {
+     "k": "say",
+     "who": "shen",
+     "zh": "一般人接到詐騙，掛掉，打一六五。",
+     "en": "Anyone else who gets a scam call: hang up and dial 165.",
+     "mood": "firm"
+    },
+    {
+     "k": "say",
+     "who": "shen",
+     "zh": "千萬不要自己去釣他們。會出事的。",
+     "en": "Never try to bait them yourselves. People get hurt.",
+     "mood": "firm",
+     "g": "point"
+    },
+    {
+     "k": "say",
+     "who": "guo",
+     "zh": "那我們今天來幹嘛？",
+     "en": "Then what are we here for today?",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "shen",
+     "zh": "當證人。各位只有一個工作：坐著。",
+     "en": "To be witnesses. You have exactly one job: sitting.",
+     "mood": "neutral",
+     "look": "front"
+    },
+    {
+     "k": "say",
+     "who": "guo",
+     "zh": "坐著我會。我退休了。",
+     "en": "Sitting I can do. I'm retired.",
+     "mood": "happy",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "lan",
+     "zh": "阿嬤，有沒有茶？",
+     "en": "Granny, is there any tea?",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "move",
+     "who": "granny",
+     "x": 1
+    },
+    {
+     "k": "say",
+     "who": "granny",
+     "zh": "開演以後不能走動。忍一下。",
+     "en": "No moving about once the show starts. Hold on.",
+     "mood": "firm",
+     "look": "front"
+    },
+    {
+     "k": "move",
+     "who": "shen",
+     "x": 5
+    },
+    {
+     "k": "say",
+     "who": "shen",
+     "zh": "阿水伯，電話響了你接。開擴音，少講。",
+     "en": "Mr Shui, when it rings you answer. Speaker on. Say little.",
+     "mood": "neutral"
+    },
+    {
+     "k": "say",
+     "who": "shen",
+     "zh": "拖住三分鐘，後門的同事就到位了。",
+     "en": "Keep them three minutes and my team is in place at the back door.",
+     "mood": "neutral"
+    },
+    {
+     "k": "say",
+     "who": "shui",
+     "zh": "三分鐘。我上次跟他講了四十分鐘。",
+     "en": "Three minutes. Last time I gave him forty.",
+     "mood": "neutral"
+    },
+    {
+     "k": "beat",
+     "d": 1.5,
+     "mood": {
+      "kai": "sad"
+     }
+    },
+    {
+     "k": "say",
+     "who": "shen",
+     "zh": "陳凱，你告訴我下一句。小聲。",
+     "en": "Chen Kai, you tell me the next line. Quietly.",
+     "mood": "neutral"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "第十本的第一句是：恭喜您。",
+     "en": "Script ten opens with: 'Congratulations.'",
+     "mood": "neutral"
+    },
+    {
+     "k": "say",
+     "who": "granny",
+     "zh": "恭喜？騙第二次，還跟人家恭喜？",
+     "en": "Congratulations? Cheating a man twice, and congratulating him?",
+     "mood": "surprised"
+    },
+    {
+     "k": "say",
+     "who": "granny",
+     "zh": "這裡演過最爛的戲，都比他們有良心。",
+     "en": "The worst show this house ever staged had more conscience.",
+     "mood": "firm"
+    },
+    {
+     "k": "insert",
+     "type": "phone",
+     "title": "來電",
+     "lines": [
+      "追款法律中心",
+      "未顯示號碼"
+     ]
+    },
+    {
+     "k": "say",
+     "who": "shen",
+     "zh": "接。",
+     "en": "Answer it.",
+     "mood": "firm"
+    },
+    {
+     "k": "split",
+     "other": "control",
+     "who2": "hao"
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "恭喜您，李先生！您的五十萬找到了。",
+     "en": "Congratulations, Mr Li! Your half million has been found.",
+     "mood": "happy",
+     "mask": "lawyer",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "shui",
+     "zh": "喔。你好。你吃飽沒？",
+     "en": "Oh. Hello. Have you eaten?",
+     "mood": "neutral",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "吃……吃麵。李先生，這裡是追款中心。",
+     "en": "I... noodles. Mr Li, this is the Recovery Centre.",
+     "mood": "surprised",
+     "mask": "lawyer",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "您被騙的錢，我們有辦法——",
+     "en": "The money you were cheated of, we have a way to—",
+     "mood": "neutral",
+     "mask": "lawyer",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "guo",
+     "zh": "保證追回。",
+     "en": "Guaranteed recovery.",
+     "mood": "happy",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "——保證追回。",
+     "en": "—guaranteed recovery.",
+     "mood": "neutral",
+     "mask": "lawyer",
+     "phone": true
+    },
+    {
+     "k": "beat",
+     "d": 1.2,
+     "mood": {
+      "hao": "surprised",
+      "shen": "worried"
+     }
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "李先生，剛剛是誰在講話？",
+     "en": "Mr Li, who was that speaking just now?",
+     "mood": "worried",
+     "mask": "lawyer",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "shui",
+     "zh": "電視啦。",
+     "en": "The television.",
+     "mood": "neutral",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "shen",
+     "zh": "各位！坐著，不是叫你們接台詞。",
+     "en": "Everyone! I said sit. I did not say feed him lines.",
+     "mood": "firm",
+     "look": "front"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "警官，他還在線上。他沒有掛。",
+     "en": "Officer, he's still on the line. He hasn't hung up.",
+     "mood": "surprised"
+    },
+    {
+     "k": "say",
+     "who": "shen",
+     "zh": "……小聲一點。繼續。",
+     "en": "...Keep it down. Carry on.",
+     "mood": "neutral"
+    },
+    {
+     "k": "insert",
+     "type": "phone",
+     "title": "擴音中",
+     "lines": [
+      "通話　一分四十秒",
+      "後門　兩人到位"
+     ]
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "為了您的安全，請先不要掛電話。",
+     "en": "For your own safety, please do not hang up.",
+     "mood": "neutral",
+     "mask": "lawyer",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "pei",
+     "zh": "也不要去問銀行，不要打一六五。",
+     "en": "And don't ask your bank, and don't dial 165.",
+     "mood": "happy",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "也不要打一六——欸？這句我不能唸。",
+     "en": "And don't dial one-six... hey. I'm not allowed to say that one.",
+     "mood": "surprised",
+     "mask": "lawyer",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "只要先付三萬元的手續費——",
+     "en": "You need only pay a fee of thirty thousand first—",
+     "mood": "neutral",
+     "mask": "lawyer",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "lan",
+     "zh": "名額有限，今天是最後一天。",
+     "en": "Places are limited and today is the last day.",
+     "mood": "happy",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "名額有限，今天是最……",
+     "en": "Places are limited and today is the la...",
+     "mood": "worried",
+     "mask": "lawyer",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "zhe",
+     "zh": "這件事請您務必保密。",
+     "en": "Please keep this strictly confidential.",
+     "mood": "happy",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "pei",
+     "zh": "連家人都不能講。",
+     "en": "Not even your family may know.",
+     "mood": "happy",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "……對。連家人都不能講。",
+     "en": "...Yes. Not even your family.",
+     "mood": "sad",
+     "mask": "lawyer",
+     "phone": true
+    },
+    {
+     "k": "move",
+     "who": "granny",
+     "x": 1
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "李先生，你家電視怎麼都搶我的詞？",
+     "en": "Mr Li, why does your television keep stealing my lines?",
+     "mood": "worried",
+     "mask": "lawyer",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "shui",
+     "zh": "這一齣我看過。演很多次了。",
+     "en": "I've seen this one. It's been on many times.",
+     "mood": "neutral",
+     "phone": true
+    },
+    {
+     "k": "insert",
+     "type": "paper",
+     "title": "第十本　第三頁",
+     "lines": [
+      "（語氣要誠懇）",
+      "（對方猶豫就催）",
+      "（不可讓他問別人）"
+     ],
+     "who": "kai",
+     "zh": "他們唸的，比我當初背的還熟。",
+     "en": "They knew it better than I ever did when I had to learn it.",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "zhihao",
+     "zh": "先收錢才幫你追的，就是第二次。",
+     "en": "Anyone who charges first to get it back is round two.",
+     "mood": "firm",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "那……款項請您匯到我們的——",
+     "en": "Then... please wire the amount to our—",
+     "mood": "worried",
+     "mask": "lawyer",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "zhihao",
+     "zh": "監管帳戶。",
+     "en": "Supervised account.",
+     "mood": "firm",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "meihui",
+     "zh": "監管帳戶！",
+     "en": "Supervised account!",
+     "mood": "happy",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "granny",
+     "zh": "監管帳戶啦，換一個詞好不好？",
+     "en": "'Supervised account' again. Can't you get a new phrase?",
+     "mood": "happy",
+     "look": "front"
+    },
+    {
+     "k": "beat",
+     "d": 1.5,
+     "mood": {
+      "hao": "sad",
+      "shui": "happy"
+     }
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "導演，觀眾會背。全部都會背。",
+     "en": "Director, the audience knows the lines. Every single one.",
+     "mood": "sad",
+     "look": "front"
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "阿豪老師，不好意思，請繼續。",
+     "en": "Teacher Hao, I'm sorry, do go on.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "我第一次遇到會背的觀眾。有點感動。",
+     "en": "First audience I've met who knows it by heart. I'm a bit moved.",
+     "mood": "happy"
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "……阿豪老師休息。換機器上。",
+     "en": "...Rest, Teacher Hao. Put the machine on.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "unsplit"
+    },
+    {
+     "k": "beat",
+     "d": 1.5,
+     "mood": {
+      "kai": "worried",
+      "shen": "firm"
+     }
+    },
+    {
+     "k": "say",
+     "who": "machine",
+     "zh": "李先生，是我。王檢察官。",
+     "en": "Mr Li, it's me. Prosecutor Wang.",
+     "mood": "happy",
+     "off": true,
+     "phone": true
+    },
+    {
+     "k": "beat",
+     "d": 2.5,
+     "mood": {
+      "shui": "surprised",
+      "kai": "sad"
+     }
+    },
+    {
+     "k": "move",
+     "who": "kai",
+     "x": 3
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "不是我。我在這裡，我沒有開口。",
+     "en": "That isn't me. I'm here. My mouth is shut.",
+     "mood": "sad"
+    },
+    {
+     "k": "say",
+     "who": "shui",
+     "zh": "我知道。你在我旁邊，嘴巴閉著。",
+     "en": "I know. You're next to me with your mouth shut.",
+     "mood": "neutral"
+    },
+    {
+     "k": "say",
+     "who": "shui",
+     "zh": "王檢察官，你吃飽沒？",
+     "en": "Prosecutor Wang, have you eaten?",
+     "mood": "neutral",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "machine",
+     "zh": "吃飽了，李先生。我們時間不多了。",
+     "en": "I have, Mr Li. We don't have much time.",
+     "mood": "happy",
+     "off": true,
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "shui",
+     "zh": "真的那個，會停一下才回答。",
+     "en": "The real one stopped for a second before he answered.",
+     "mood": "firm"
+    },
+    {
+     "k": "beat",
+     "d": 2.0,
+     "mood": {
+      "kai": "sad"
+     }
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "阿水伯，幫我問它，扣子是哪一顆。",
+     "en": "Mr Shui, ask it for me: which button was it?",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "shui",
+     "zh": "檢察官，有人問你扣子是哪一顆。",
+     "en": "Prosecutor, someone here is asking which button.",
+     "mood": "neutral",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "machine",
+     "zh": "……袖口那一顆。",
+     "en": "...The one on the cuff.",
+     "mood": "neutral",
+     "off": true,
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "還是沒學會。",
+     "en": "Still hasn't learned.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "shen",
+     "zh": "三分鐘到了。阿嬤，麻煩妳，鈴。",
+     "en": "That's three minutes. Granny, if you would. The bell.",
+     "mood": "firm"
+    },
+    {
+     "k": "exit",
+     "who": "shen",
+     "to": "right"
+    },
+    {
+     "k": "insert",
+     "type": "bell",
+     "title": "月光戲院　開演鈴",
+     "lines": [
+      "噹",
+      "噹",
+      "叩"
+     ],
+     "who": "granny",
+     "zh": "四十年，第一次搖給警察聽。",
+     "en": "Forty years, and the first time I've rung it for the police."
+    }
+   ]
+  },
+  {
+   "set": "control",
+   "light": "red",
+   "music": "tense",
+   "cast": {
+    "hao": {
+     "x": 2
+    },
+    "yun": {
+     "x": 4
+    }
+   },
+   "beats": [
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "誰搖的鈴？今天沒有人入帳。",
+     "en": "Who rang the bell? No money has come in today.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "兩位老師，東西收一收，我們換場地。",
+     "en": "Teachers, pack your things. We are changing venue.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "move",
+     "who": "yun",
+     "x": 5
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "小芸，妳翻他抽屜幹嘛？",
+     "en": "Xiao-Yun, what are you doing in his drawer?",
+     "mood": "surprised"
+    },
+    {
+     "k": "say",
+     "who": "yun",
+     "zh": "第二層。",
+     "en": "Second drawer.",
+     "mood": "firm"
+    },
+    {
+     "k": "insert",
+     "type": "paper",
+     "title": "抽屜　第二層",
+     "lines": [
+      "護照　十一本",
+      "喜餅盒　一個",
+      "最上面那本：小芸"
+     ]
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "妳不是說，誰會先相信我們？",
+     "en": "Weren't you the one who said: who would believe us first?",
+     "mood": "worried"
+    },
+    {
+     "k": "say",
+     "who": "yun",
+     "zh": "你聽，外面在笑。",
+     "en": "Listen. They're laughing out there.",
+     "mood": "neutral"
+    },
+    {
+     "k": "say",
+     "who": "yun",
+     "zh": "我怕了一年的人，被阿伯問吃飽沒。",
+     "en": "A year I've feared him. And an old man asks if he's had his dinner.",
+     "mood": "happy"
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "小芸老師，不好意思，那不是妳的東西。",
+     "en": "Teacher Yun, I'm sorry, but that does not belong to you.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "yun",
+     "zh": "上面是我的名字，我的臉。",
+     "en": "It has my name on it. And my face.",
+     "mood": "firm",
+     "look": "front"
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "門今天不開，他說的。",
+     "en": "The door isn't opening today. He said so.",
+     "mood": "worried"
+    },
+    {
+     "k": "say",
+     "who": "yun",
+     "zh": "門從來沒有鎖。是我一直在等。",
+     "en": "The door was never locked. I was the one who kept waiting.",
+     "mood": "sad"
+    },
+    {
+     "k": "say",
+     "who": "yun",
+     "zh": "快了快了——不對。現在。",
+     "en": "Soon, soon... no. Now.",
+     "mood": "firm"
+    },
+    {
+     "k": "beat",
+     "d": 1.5,
+     "mood": {
+      "hao": "surprised"
+     }
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "我沒有計畫。",
+     "en": "I haven't got a plan.",
+     "mood": "worried"
+    },
+    {
+     "k": "say",
+     "who": "yun",
+     "zh": "我有。你跟著走就好。",
+     "en": "I have. Just follow me.",
+     "mood": "firm"
+    },
+    {
+     "k": "exit",
+     "who": "yun",
+     "to": "right"
+    },
+    {
+     "k": "beat",
+     "d": 1.2,
+     "mood": {
+      "hao": "worried"
+     }
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "……麵還沒吃完。算了。",
+     "en": "...I haven't finished my noodles. Never mind.",
+     "mood": "neutral"
+    },
+    {
+     "k": "exit",
+     "who": "hao",
+     "to": "right"
+    }
+   ]
+  },
+  {
+   "set": "street",
+   "light": "night",
+   "music": "hope",
+   "cast": {
+    "shen": {
+     "x": 2
+    }
+   },
+   "beats": [
+    {
+     "k": "enter",
+     "who": "yun",
+     "x": 4,
+     "from": "right"
+    },
+    {
+     "k": "say",
+     "who": "yun",
+     "zh": "警官，我沒有別的證件，只有這本。",
+     "en": "Officer, I have no other papers. Only this.",
+     "mood": "worried"
+    },
+    {
+     "k": "say",
+     "who": "yun",
+     "zh": "我講的話，妳可能不會——",
+     "en": "What I'm going to tell you, you may not—",
+     "mood": "worried"
+    },
+    {
+     "k": "say",
+     "who": "shen",
+     "zh": "我相信。妳的事，他講了四個小時。",
+     "en": "I believe you. He spent four hours telling me about you.",
+     "mood": "neutral"
+    },
+    {
+     "k": "beat",
+     "d": 2.0,
+     "mood": {
+      "yun": "sad"
+     }
+    },
+    {
+     "k": "enter",
+     "who": "hao",
+     "x": 5,
+     "from": "right"
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "我自首。請問，裡面有東西吃嗎？",
+     "en": "I'm turning myself in. Excuse me, is there food in there?",
+     "mood": "neutral",
+     "g": "open"
+    },
+    {
+     "k": "say",
+     "who": "shen",
+     "zh": "有便當。",
+     "en": "There are lunchboxes.",
+     "mood": "neutral"
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "雞腿的嗎？",
+     "en": "Chicken leg?",
+     "mood": "happy"
+    },
+    {
+     "k": "say",
+     "who": "shen",
+     "zh": "排骨。",
+     "en": "Pork chop.",
+     "mood": "neutral"
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "也可以。我兩年沒吃到不是麵的東西。",
+     "en": "That'll do. Two years since I ate anything that wasn't noodles.",
+     "mood": "sad"
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "我還欠導演錢。這個要不要先報告？",
+     "en": "I still owe the director money. Should I declare that first?",
+     "mood": "worried"
+    },
+    {
+     "k": "say",
+     "who": "shen",
+     "zh": "那不叫債。筆錄的時候慢慢講。",
+     "en": "That isn't a debt. You can explain it in your statement.",
+     "mood": "firm"
+    },
+    {
+     "k": "say",
+     "who": "shen",
+     "zh": "裡面還有誰？",
+     "en": "Who else is inside?",
+     "mood": "firm"
+    },
+    {
+     "k": "say",
+     "who": "yun",
+     "zh": "只剩他一個。跟一台一直喊媽的機器。",
+     "en": "Only him. And a machine that keeps calling for its mum.",
+     "mood": "neutral"
+    }
+   ]
+  },
+  {
+   "set": "stage",
+   "light": "spot",
+   "music": "none",
+   "cast": {},
+   "beats": [
+    {
+     "k": "enter",
+     "who": "director",
+     "x": 3,
+     "from": "left"
+    },
+    {
+     "k": "say",
+     "who": "machine",
+     "zh": "媽，是我。媽，是我。",
+     "en": "Mum, it's me. Mum, it's me.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "阿豪老師？小芸老師？",
+     "en": "Teacher Hao? Teacher Yun?",
+     "mood": "neutral",
+     "mask": "blank"
+    },
+    {
+     "k": "beat",
+     "d": 2.0
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "陳老師？……喔。不好意思。",
+     "en": "Teacher Chen? ...Oh. I beg your pardon.",
+     "mood": "neutral",
+     "mask": "blank"
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "沒關係。這一句，我自己來。",
+     "en": "Never mind. I'll take this line myself.",
+     "mood": "neutral",
+     "mask": "blank"
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "李先生，不好意思，剛剛線路不穩——",
+     "en": "Mr Li, I do apologise, the line was unstable just now—",
+     "mood": "happy",
+     "mask": "blank",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "shui",
+     "zh": "卡。",
+     "en": "Cut.",
+     "mood": "firm",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "guo",
+     "zh": "卡！",
+     "en": "Cut!",
+     "mood": "firm",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "卡。",
+     "en": "Cut.",
+     "mood": "firm",
+     "off": true
+    },
+    {
+     "k": "cut"
+    },
+    {
+     "k": "beat",
+     "d": 2.0
+    },
+    {
+     "k": "say",
+     "who": "shui",
+     "zh": "喂？掛了。我還沒問他吃飽沒。",
+     "en": "Hello? Gone. I never got to ask if he'd eaten.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "……誰喊的？這裡只有我能喊。",
+     "en": "...Who said that? Only I say that here.",
+     "mood": "worried"
+    },
+    {
+     "k": "enter",
+     "who": "granny",
+     "x": 1,
+     "from": "left"
+    },
+    {
+     "k": "say",
+     "who": "granny",
+     "zh": "我啦。這間戲院，喊卡的一直是我。",
+     "en": "Me. In this theatre, the one who shouts 'Cut' has always been me.",
+     "mood": "firm"
+    },
+    {
+     "k": "enter",
+     "who": "shen",
+     "x": 5,
+     "from": "right"
+    },
+    {
+     "k": "enter",
+     "who": "kai",
+     "x": 4,
+     "from": "right"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "面具掉了我才看到。他比我爸還矮。",
+     "en": "Only when the mask dropped did I see. He was shorter than my dad.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "insert",
+     "type": "paper",
+     "title": "導演的行李箱",
+     "lines": [
+      "面具　十張",
+      "換洗衣服兩件",
+      "胃藥",
+      "媽媽的照片"
+     ],
+     "who": "kai",
+     "zh": "一個普通人。行李箱收到一半。",
+     "en": "An ordinary man. A suitcase, half packed.",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "警官，我只是寫劇本的。我沒有唸。",
+     "en": "Officer, I only wrote the scripts. I never read a line.",
+     "mood": "neutral"
+    },
+    {
+     "k": "say",
+     "who": "shen",
+     "zh": "我知道。現在也沒有人幫你唸了。",
+     "en": "I know. And now there's nobody left to read for you.",
+     "mood": "firm"
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "陳老師。在紙上，這個劇團只有你。",
+     "en": "Teacher Chen. On paper, this troupe is only you.",
+     "mood": "neutral"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "所以我把紙都交出去了。每一頁。",
+     "en": "Which is why I handed over the paper. Every page of it.",
+     "mood": "firm"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "我的那幾頁，也在裡面。",
+     "en": "My own pages are in there too.",
+     "mood": "sad"
+    },
+    {
+     "k": "beat",
+     "d": 1.8
+    },
+    {
+     "k": "say",
+     "who": "shen",
+     "zh": "走吧。慢慢來，不急。",
+     "en": "Let's go. Take your time. No hurry.",
+     "mood": "neutral"
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "……這句是我的。",
+     "en": "...That line is mine.",
+     "mood": "sad"
+    },
+    {
+     "k": "say",
+     "who": "shen",
+     "zh": "借用一下。辛苦了。",
+     "en": "Just borrowing it. Thank you for your hard work.",
+     "mood": "neutral"
+    },
+    {
+     "k": "exit",
+     "who": "director",
+     "to": "right"
+    },
+    {
+     "k": "exit",
+     "who": "shen",
+     "to": "right"
+    },
+    {
+     "k": "say",
+     "who": "granny",
+     "zh": "連謝幕都不會。",
+     "en": "Can't even take a bow.",
+     "mood": "neutral"
+    },
+    {
+     "k": "beat",
+     "d": 1.2
+    },
+    {
+     "k": "say",
+     "who": "granny",
+     "zh": "劇本我掃到十本。你手上那本呢？",
+     "en": "I swept up ten scripts. And the one in your hand?",
+     "mood": "neutral"
+    },
+    {
+     "k": "insert",
+     "type": "script",
+     "title": "第十一本",
+     "lines": [
+      "寫我媽的那三頁",
+      "撕掉了",
+      "剩下的都是空白"
+     ],
+     "who": "kai",
+     "zh": "第十一本。我把寫我媽的那幾頁撕了。",
+     "en": "The eleventh. I tore out the pages about my mother."
+    },
+    {
+     "k": "say",
+     "who": "machine",
+     "zh": "媽，是我。",
+     "en": "Mum, it's me.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "阿嬤，它的插頭在哪裡？",
+     "en": "Granny, where's its plug?",
+     "mood": "neutral"
+    },
+    {
+     "k": "say",
+     "who": "granny",
+     "zh": "左邊牆角。四十年都是我在關燈。",
+     "en": "Left corner, by the wall. Forty years I've turned off the lights.",
+     "mood": "happy",
+     "g": "point"
+    },
+    {
+     "k": "move",
+     "who": "kai",
+     "x": 2
+    },
+    {
+     "k": "beat",
+     "d": 2.5,
+     "mood": {
+      "kai": "firm"
+     }
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "那天的鈴是阿嬤搖的。沒有人的錢不見。",
+     "en": "Granny rang the bell that day. Nobody's money went missing.",
+     "mood": "neutral",
+     "off": true
+    }
+   ]
+  }
+ ]
+}

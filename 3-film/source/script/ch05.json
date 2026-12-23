@@ -1,0 +1,1096 @@
+{
+ "n": 5,
+ "title": "卡！",
+ "title_en": "Cut!",
+ "scenes": [
+  {
+   "set": "booths",
+   "light": "red",
+   "music": "sneaky",
+   "cast": {
+    "kai": {
+     "x": 3
+    },
+    "hao": {
+     "x": 4
+    }
+   },
+   "beats": [
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "又過了兩個禮拜。我沒有走。",
+     "en": "Two more weeks went by. I didn't leave.",
+     "mood": "sad",
+     "look": "front"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "我變得很會唸。這個我也要講。",
+     "en": "I got very good at reading. I have to tell you that too.",
+     "mood": "sad",
+     "look": "front"
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "今天第八本。『阿嬤，是我』。",
+     "en": "Script eight today. 'Grandma, it's me.'",
+     "mood": "neutral"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "我不想哭。這本每一場都要哭。",
+     "en": "I don't want to cry. That one's a cry every single show.",
+     "mood": "worried"
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "假哭就好。你把泡麵湯想成眼淚。",
+     "en": "Fake it. Pretend the noodle soup is tears.",
+     "mood": "neutral"
+    },
+    {
+     "k": "insert",
+     "type": "paper",
+     "title": "今晚的名單　第三號",
+     "lines": [
+      "林女士　七十二歲",
+      "退休　獨居",
+      "定存　有"
+     ],
+     "who": "hao",
+     "zh": "七十二歲，退休，一個人住。穩的。",
+     "en": "Seventy-two, retired, lives alone. Easy."
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "你上次說穩的，那個人是退休刑警。",
+     "en": "Last time you said easy, he was a retired detective.",
+     "mood": "neutral"
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "這次是阿嬤啦。阿嬤最疼孫子。",
+     "en": "This one's a granny. Grannies adore their grandsons.",
+     "mood": "happy"
+    },
+    {
+     "k": "split",
+     "other": "living",
+     "who2": "granny"
+    },
+    {
+     "k": "say",
+     "who": "granny",
+     "zh": "喂～哪一位？",
+     "en": "Hellooo. Who's this?",
+     "mood": "neutral",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "阿嬤，是我啦……妳猜我是誰？",
+     "en": "Grandma, it's me... guess who?",
+     "mood": "happy",
+     "mask": "relative",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "granny",
+     "zh": "唉唷！這個聲音……是阿明喔？",
+     "en": "Oh my! That voice... is that A-Ming?",
+     "mood": "surprised",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "對對對，阿嬤，我阿明啦！",
+     "en": "Yes, yes, Grandma! It's A-Ming!",
+     "mood": "happy",
+     "mask": "relative",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "看吧。穩的。",
+     "en": "See? Easy.",
+     "mood": "happy"
+    },
+    {
+     "k": "say",
+     "who": "granny",
+     "zh": "阿明！你不是去當兵了嗎？",
+     "en": "A-Ming! Weren't you away doing your military service?",
+     "mood": "surprised",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "對啊……我今天放假。",
+     "en": "Right... I'm on leave today.",
+     "mood": "neutral",
+     "mask": "relative",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "granny",
+     "zh": "海軍陸戰隊喔？還是那麼操嗎？",
+     "en": "The marines, wasn't it? Still as tough as ever?",
+     "mood": "neutral",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "超操的，阿嬤。每天跑五千。",
+     "en": "So tough, Grandma. Five kilometres every day.",
+     "mood": "neutral",
+     "mask": "relative",
+     "phone": true
+    },
+    {
+     "k": "beat",
+     "d": 1.2,
+     "mood": {
+      "granny": "neutral"
+     }
+    },
+    {
+     "k": "say",
+     "who": "granny",
+     "zh": "奇怪。我記得阿明是女生。",
+     "en": "Funny. I remember A-Ming being a girl.",
+     "mood": "neutral",
+     "phone": true
+    },
+    {
+     "k": "beat",
+     "d": 2,
+     "mood": {
+      "kai": "surprised",
+      "hao": "surprised"
+     }
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "……女生也可以當兵啊。",
+     "en": "...Girls can serve too.",
+     "mood": "worried",
+     "mask": "relative",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "granny",
+     "zh": "也對。時代不一樣了。",
+     "en": "True. Times have changed.",
+     "mood": "neutral",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "她自己幫你圓回來了！快，第二頁！",
+     "en": "She patched it up for you herself! Quick, page two!",
+     "mood": "happy",
+     "g": "point"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "阿嬤，我出事了。我騎車撞到人……",
+     "en": "Grandma, something's happened. I hit someone with my scooter...",
+     "mood": "sad",
+     "mask": "relative",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "granny",
+     "zh": "等一下。你這一句哭太早了。",
+     "en": "Hold on. You cried too early on that line.",
+     "mood": "firm",
+     "phone": true
+    },
+    {
+     "k": "beat",
+     "d": 1.5,
+     "mood": {
+      "kai": "surprised"
+     }
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "……什麼？",
+     "en": "...Sorry?",
+     "mood": "surprised",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "granny",
+     "zh": "先喘，再講，最後才哭。",
+     "en": "Breathe first. Then speak. Cry last.",
+     "mood": "firm",
+     "phone": true,
+     "g": "point"
+    },
+    {
+     "k": "say",
+     "who": "granny",
+     "zh": "眼淚要用忍的，觀眾才會跟著哭。",
+     "en": "Hold the tears back. That's when the audience cries.",
+     "mood": "neutral",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "阿嬤……我、我撞到人了。",
+     "en": "Grandma... I... I hit someone.",
+     "mood": "sad",
+     "mask": "relative",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "granny",
+     "zh": "有，這次有進步。再來呢？",
+     "en": "There, that's better. And then?",
+     "mood": "happy",
+     "phone": true
+    },
+    {
+     "k": "move",
+     "who": "hao",
+     "x": 5
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "她是在幫你排戲嗎？",
+     "en": "Is she... directing you?",
+     "mood": "surprised"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "對方要三十萬和解，不然要告我。",
+     "en": "They want 300,000 to settle or they'll press charges.",
+     "mood": "worried",
+     "mask": "relative",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "granny",
+     "zh": "撞到人，你叫救護車了沒有？",
+     "en": "You hit someone. Did you call an ambulance?",
+     "mood": "firm",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "劇本……呃，沒有。沒有救護車。",
+     "en": "The script... uh. No. There's no ambulance.",
+     "mood": "worried",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "granny",
+     "zh": "撞到人不叫救護車，先打給阿嬤要錢？",
+     "en": "You hit someone, skip the ambulance, and ring Grandma for money?",
+     "mood": "firm",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "granny",
+     "zh": "這個孫子我要重新教。",
+     "en": "This grandchild needs raising all over again.",
+     "mood": "neutral",
+     "phone": true
+    },
+    {
+     "k": "beat",
+     "d": 1.2,
+     "mood": {
+      "kai": "worried"
+     }
+    },
+    {
+     "k": "say",
+     "who": "granny",
+     "zh": "好啦，三十萬。阿嬤去找存摺。",
+     "en": "All right. Three hundred thousand. Grandma will find her passbook.",
+     "mood": "neutral",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "有了有了有了！",
+     "en": "Here we go, here we go!",
+     "mood": "happy",
+     "g": "open"
+    },
+    {
+     "k": "say",
+     "who": "granny",
+     "zh": "存摺在餅乾盒……不對，餅乾盒裝針線。",
+     "en": "Passbook's in the biscuit tin... no, the biscuit tin has the sewing things.",
+     "mood": "neutral",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "granny",
+     "zh": "針線盒裝的才是餅乾。你要不要吃？",
+     "en": "The biscuits are in the sewing box. Want one?",
+     "mood": "happy",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "阿嬤，電話裡吃不到啦。",
+     "en": "Grandma, I can't eat it through the phone.",
+     "mood": "happy",
+     "phone": true
+    },
+    {
+     "k": "beat",
+     "d": 1,
+     "mood": {
+      "hao": "worried"
+     }
+    },
+    {
+     "k": "say",
+     "who": "granny",
+     "zh": "也對。那你到底吃飯了沒？",
+     "en": "True. So have you eaten or not?",
+     "mood": "neutral",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "還沒。我在吃泡麵。",
+     "en": "Not yet. I'm having instant noodles.",
+     "mood": "neutral",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "你幹嘛跟她講實話！",
+     "en": "Why are you telling her the truth!",
+     "mood": "surprised"
+    },
+    {
+     "k": "say",
+     "who": "granny",
+     "zh": "泡麵不算一餐！",
+     "en": "Instant noodles aren't a meal!",
+     "mood": "firm",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "我媽也都這樣講。",
+     "en": "That's what my mum always says.",
+     "mood": "happy",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "granny",
+     "zh": "你媽？你是說我女兒喔？",
+     "en": "Your mum? You mean my daughter?",
+     "mood": "neutral",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "對……妳女兒。",
+     "en": "Yes... your daughter.",
+     "mood": "worried",
+     "mask": "relative",
+     "phone": true
+    },
+    {
+     "k": "beat",
+     "d": 1.5,
+     "mood": {
+      "granny": "neutral"
+     }
+    },
+    {
+     "k": "say",
+     "who": "granny",
+     "zh": "我沒有女兒。",
+     "en": "I don't have a daughter.",
+     "mood": "neutral",
+     "phone": true
+    },
+    {
+     "k": "beat",
+     "d": 2,
+     "mood": {
+      "kai": "surprised",
+      "hao": "worried"
+     }
+    },
+    {
+     "k": "say",
+     "who": "granny",
+     "zh": "我也沒有孫子。",
+     "en": "I don't have a grandson either.",
+     "mood": "neutral",
+     "phone": true
+    },
+    {
+     "k": "insert",
+     "type": "phone",
+     "title": "阿明",
+     "lines": [
+      "橘色　母的",
+      "五公斤",
+      "去年結紮"
+     ],
+     "who": "granny",
+     "zh": "我只有一隻貓。牠叫阿明。",
+     "en": "What I have is a cat. Her name is A-Ming."
+    },
+    {
+     "k": "beat",
+     "d": 2,
+     "mood": {
+      "kai": "surprised",
+      "hao": "surprised"
+     }
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "那妳剛剛說，阿明去當兵……",
+     "en": "But you said A-Ming was doing military service...",
+     "mood": "surprised",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "granny",
+     "zh": "牠去年結紮。我跟鄰居說牠去當兵。",
+     "en": "She got spayed last year. I told the neighbours she'd enlisted.",
+     "mood": "happy",
+     "phone": true
+    },
+    {
+     "k": "cut"
+    },
+    {
+     "k": "say",
+     "who": "granny",
+     "zh": "卡！",
+     "en": "Cut!",
+     "mood": "firm",
+     "phone": true,
+     "g": "point"
+    },
+    {
+     "k": "say",
+     "who": "granny",
+     "zh": "少年仔，戲演到這裡就好。",
+     "en": "Young man, that's enough play for today.",
+     "mood": "firm",
+     "phone": true
+    },
+    {
+     "k": "beat",
+     "d": 1.5,
+     "mood": {
+      "kai": "sad"
+     }
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "妳……一開始就知道了？",
+     "en": "You... knew from the start?",
+     "mood": "surprised",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "granny",
+     "zh": "我在戲院收了四十年的票。",
+     "en": "I tore tickets in a theatre for forty years.",
+     "mood": "neutral",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "granny",
+     "zh": "真哭假哭，我站最後一排都聽得出來。",
+     "en": "Real tears or fake, I can tell from the back row.",
+     "mood": "firm",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "掛掉！快點掛掉！",
+     "en": "Hang up! Hang up now!",
+     "mood": "worried",
+     "g": "point"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "等一下。",
+     "en": "Wait.",
+     "mood": "firm"
+    },
+    {
+     "k": "move",
+     "who": "kai",
+     "x": 2
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "阿嬤，妳不生氣嗎？",
+     "en": "Grandma. Aren't you angry?",
+     "mood": "worried",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "granny",
+     "zh": "生氣啊。我氣你演得不夠好。",
+     "en": "Furious. You weren't good enough.",
+     "mood": "firm",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "granny",
+     "zh": "我給你六十分。哭的那一段扣十分。",
+     "en": "Sixty out of a hundred. Minus ten for the crying.",
+     "mood": "neutral",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "那不就不及格？",
+     "en": "Doesn't that make it a fail?",
+     "mood": "surprised",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "granny",
+     "zh": "騙人的戲，本來就不該及格。",
+     "en": "A play that cheats people shouldn't pass to begin with.",
+     "mood": "firm",
+     "phone": true
+    },
+    {
+     "k": "beat",
+     "d": 1.5,
+     "mood": {
+      "kai": "sad"
+     }
+    },
+    {
+     "k": "say",
+     "who": "granny",
+     "zh": "我教你，這種電話我都怎麼接。",
+     "en": "Let me teach you how I take a call like yours.",
+     "mood": "neutral",
+     "phone": true
+    },
+    {
+     "k": "insert",
+     "type": "paper",
+     "title": "阿嬤的三步",
+     "lines": [
+      "停",
+      "查",
+      "問"
+     ],
+     "who": "granny",
+     "zh": "第一步，停。人不要動，錢也不要動。",
+     "en": "Step one: stop. Don't move yourself. Don't move your money."
+    },
+    {
+     "k": "say",
+     "who": "granny",
+     "zh": "第二步，查。號碼我自己查，不用你給的。",
+     "en": "Step two: check. I look the number up myself. Not the one you give me.",
+     "mood": "firm",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "granny",
+     "zh": "你說是我孫子，我就打孫子本來的電話。",
+     "en": "You say you're my grandson, I ring my grandson's own number.",
+     "mood": "neutral",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "可是妳沒有孫子。",
+     "en": "But you don't have a grandson.",
+     "mood": "neutral",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "granny",
+     "zh": "所以我查得特別快。",
+     "en": "Which is why checking was so quick.",
+     "mood": "happy",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "granny",
+     "zh": "第三步，問。問家人，問鄰居，問一六五。",
+     "en": "Step three: ask. Family, a neighbour, or one-six-five.",
+     "mood": "firm",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "一六五會陪妳聊這麼久嗎？",
+     "en": "Does 165 chat with you this long?",
+     "mood": "neutral",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "granny",
+     "zh": "他們講重點。比你有禮貌，也比你快。",
+     "en": "They get to the point. Politer than you, and faster.",
+     "mood": "happy",
+     "phone": true
+    },
+    {
+     "k": "beat",
+     "d": 1.5,
+     "mood": {
+      "kai": "happy"
+     }
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "每個人都像妳這樣，我們就沒戲唱了。",
+     "en": "If everyone were like you, we'd have no show.",
+     "mood": "neutral",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "granny",
+     "zh": "對啊。你們的戲，要我照著演才演得完。",
+     "en": "Exactly. Your play only works if I act my part.",
+     "mood": "neutral",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "granny",
+     "zh": "我不演，你一個人在台上能幹嘛？",
+     "en": "If I won't play, what can you do up there on your own?",
+     "mood": "firm",
+     "phone": true
+    },
+    {
+     "k": "insert",
+     "type": "bell",
+     "title": "隔壁的電話亭",
+     "lines": [
+      "噹、噹、叩",
+      "（罐頭掌聲）"
+     ]
+    },
+    {
+     "k": "say",
+     "who": "granny",
+     "zh": "等一下。你那邊那是什麼聲音？",
+     "en": "Wait. What was that sound at your end?",
+     "mood": "surprised",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "沒有啦，隔壁在……搖鈴。",
+     "en": "Nothing. Next door is... ringing a bell.",
+     "mood": "worried",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "granny",
+     "zh": "噹、噹、叩。第三下是啞的。",
+     "en": "Dong, dong, clunk. The third stroke is dead.",
+     "mood": "neutral",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "granny",
+     "zh": "那顆鈴，是我民國七十三年摔的。",
+     "en": "I dropped that bell myself. In 1984.",
+     "mood": "neutral",
+     "phone": true
+    },
+    {
+     "k": "beat",
+     "d": 2.5,
+     "mood": {
+      "kai": "surprised",
+      "hao": "surprised"
+     }
+    },
+    {
+     "k": "say",
+     "who": "granny",
+     "zh": "少年仔。你人在月光戲院的後台。",
+     "en": "Young man. You are backstage at the Moonlight Theatre.",
+     "mood": "firm",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "granny",
+     "zh": "開演搖三下。我在那裡搖了四十年。",
+     "en": "Three rings before curtain. I rang it there for forty years.",
+     "mood": "neutral",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "granny",
+     "zh": "現在是誰在搖？搖來做什麼？",
+     "en": "Who rings it now? And what for?",
+     "mood": "firm",
+     "phone": true
+    },
+    {
+     "k": "beat",
+     "d": 2,
+     "mood": {
+      "kai": "sad"
+     }
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "……有人把錢匯進來的時候。",
+     "en": "...When somebody's money comes in.",
+     "mood": "sad",
+     "phone": true,
+     "look": "down"
+    },
+    {
+     "k": "beat",
+     "d": 3,
+     "mood": {
+      "granny": "sad"
+     }
+    },
+    {
+     "k": "say",
+     "who": "granny",
+     "zh": "那顆鈴，是叫人進來看戲的。",
+     "en": "That bell was for calling people in to see a show.",
+     "mood": "sad",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "granny",
+     "zh": "不是拿來幫人數錢的。",
+     "en": "Not for counting other people's money.",
+     "mood": "sad",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "導演在看這條線了！掛掉！",
+     "en": "The director's watching this line! Hang up!",
+     "mood": "worried"
+    },
+    {
+     "k": "say",
+     "who": "granny",
+     "zh": "你叫什麼名字？真的那一個。",
+     "en": "What's your name? The real one.",
+     "mood": "neutral",
+     "phone": true
+    },
+    {
+     "k": "beat",
+     "d": 2,
+     "mood": {
+      "kai": "worried"
+     }
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "……我不能講。",
+     "en": "...I can't say.",
+     "mood": "sad",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "granny",
+     "zh": "好。那我就叫你阿明。",
+     "en": "Fine. Then I'll call you A-Ming.",
+     "mood": "neutral",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "granny",
+     "zh": "阿明，後門的鎖，往上提一下就開了。",
+     "en": "A-Ming: the back-door lock. Lift it a little and it opens.",
+     "mood": "neutral",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "granny",
+     "zh": "四十年都沒修。我下午都在門口掃地。",
+     "en": "Forty years and never fixed. Afternoons, I sweep by that door.",
+     "mood": "neutral",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "granny",
+     "zh": "記得吃飯。泡麵不算。",
+     "en": "Eat properly. Noodles don't count.",
+     "mood": "firm",
+     "phone": true
+    },
+    {
+     "k": "unsplit"
+    },
+    {
+     "k": "beat",
+     "d": 3,
+     "mood": {
+      "kai": "neutral",
+      "hao": "worried"
+     }
+    },
+    {
+     "k": "move",
+     "who": "hao",
+     "x": 4
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "你完了。你跟名單聊了八分鐘。",
+     "en": "You're finished. You chatted with the list for eight minutes.",
+     "mood": "worried"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "她的貓叫阿明。",
+     "en": "Her cat's called A-Ming.",
+     "mood": "neutral"
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "什麼？",
+     "en": "What?",
+     "mood": "surprised"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "我剛剛當了八分鐘的貓。",
+     "en": "I've just spent eight minutes as a cat.",
+     "mood": "happy"
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "……母的？",
+     "en": "...A female one?",
+     "mood": "neutral"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "母的。當過兵。",
+     "en": "Female. Ex-military.",
+     "mood": "happy"
+    },
+    {
+     "k": "beat",
+     "d": 2,
+     "mood": {
+      "kai": "happy",
+      "hao": "happy"
+     }
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "進劇團以後，那是我第一次笑。",
+     "en": "It was the first time I'd laughed since I joined.",
+     "mood": "neutral",
+     "look": "front"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "也是第一次，有人叫我停。",
+     "en": "And the first time anyone told me to stop.",
+     "mood": "neutral",
+     "look": "front"
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "陳老師，剛剛那一通，怎麼講那麼久？",
+     "en": "Teacher Chen. That last call. Why so long?",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "beat",
+     "d": 1.5,
+     "mood": {
+      "kai": "worried",
+      "hao": "worried"
+     }
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "報告導演，她……重聽。",
+     "en": "Sorry, Director. She's... hard of hearing.",
+     "mood": "worried",
+     "look": "front"
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "喔。辛苦了。",
+     "en": "Ah. Well done, then.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "明天有新機器要來。你會輕鬆很多。",
+     "en": "A new machine arrives tomorrow. Things will be much easier for you.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "beat",
+     "d": 2.5,
+     "mood": {
+      "kai": "worried"
+     }
+    }
+   ]
+  },
+  {
+   "set": "living",
+   "light": "warm",
+   "music": "hope",
+   "cast": {
+    "granny": {
+     "x": 2,
+     "pose": "chair"
+    }
+   },
+   "beats": [
+    {
+     "k": "beat",
+     "d": 2
+    },
+    {
+     "k": "say",
+     "who": "granny",
+     "zh": "阿明，過來。不是叫你，叫貓。",
+     "en": "A-Ming, come here. Not you. The cat.",
+     "mood": "neutral",
+     "look": "down"
+    },
+    {
+     "k": "say",
+     "who": "granny",
+     "zh": "今天有一個跟妳同名的打來。",
+     "en": "Someone with your name rang today.",
+     "mood": "neutral",
+     "look": "down"
+    },
+    {
+     "k": "say",
+     "who": "granny",
+     "zh": "聲音很好，膽子很小。跟妳一樣。",
+     "en": "Lovely voice. No courage at all. Just like you.",
+     "mood": "happy"
+    },
+    {
+     "k": "beat",
+     "d": 1.5
+    },
+    {
+     "k": "say",
+     "who": "granny",
+     "zh": "明天下午，我們去掃後門。",
+     "en": "Tomorrow afternoon, we're going to sweep the back door.",
+     "mood": "firm",
+     "look": "front"
+    },
+    {
+     "k": "beat",
+     "d": 2
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1015 @@
+{
+ "n": 2,
+ "title": "五顆按鈕",
+ "title_en": "Five Buttons",
+ "scenes": [
+  {
+   "set": "backstage",
+   "light": "night",
+   "music": "sneaky",
+   "cast": {
+    "kai": {
+     "x": 3
+    }
+   },
+   "beats": [
+    {
+     "k": "insert",
+     "type": "paper",
+     "title": "後台規矩",
+     "lines": [
+      "上工前",
+      "手機放籃子",
+      "下班領回"
+     ],
+     "who": "kai",
+     "zh": "第一個晚上。手機要先放進籃子。",
+     "en": "First night. Phones go in the basket at the door.",
+     "off": true
+    },
+    {
+     "k": "enter",
+     "who": "hao",
+     "x": 4,
+     "from": "right"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "咦？你不是昨天的人資嗎？",
+     "en": "Wait. Aren't you yesterday's HR man?",
+     "mood": "surprised",
+     "g": "point"
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "我也是快遞。",
+     "en": "I'm also the courier.",
+     "mood": "happy",
+     "mask": "courier"
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "禮拜二是房東。",
+     "en": "Tuesdays, the landlord.",
+     "mood": "happy",
+     "mask": "landlord"
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "今天心情好，當律師。",
+     "en": "Feeling good today, so: lawyer.",
+     "mood": "happy",
+     "mask": "lawyer"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "你們劇團的演員，就你一個？",
+     "en": "So the troupe's whole cast is... you?",
+     "mood": "surprised"
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "我們不叫演員，叫讀本的。",
+     "en": "We're not called actors. We're readers.",
+     "mood": "neutral"
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "演員要露臉。我們不用，也不想。",
+     "en": "Actors show their faces. We don't have to. Or want to.",
+     "mood": "neutral"
+    },
+    {
+     "k": "beat",
+     "d": 1
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "我阿豪。來這裡之前，欠人家一點錢。",
+     "en": "I'm Hao. Before I came here, I owed some money.",
+     "mood": "neutral",
+     "g": "chest"
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "現在還是欠。但是有泡麵吃。",
+     "en": "Still do. But now there are noodles.",
+     "mood": "happy"
+    },
+    {
+     "k": "insert",
+     "type": "script",
+     "title": "十本劇本",
+     "lines": [
+      "投資　包裹　分期",
+      "兼職　門票　租屋",
+      "戀愛　親情　帳戶",
+      "追回"
+     ],
+     "who": "hao",
+     "zh": "十本，輪著演。觀眾在電話那一頭。",
+     "en": "Ten scripts, in rotation. Audience on the other end of a phone."
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "觀眾……要買票嗎？",
+     "en": "Does the audience... buy tickets?",
+     "mood": "worried"
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "買。都是最後才買，而且買得很貴。",
+     "en": "Oh yes. Right at the end. Very expensive ones.",
+     "mood": "neutral"
+    },
+    {
+     "k": "beat",
+     "d": 2,
+     "mood": {
+      "kai": "worried"
+     }
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "阿豪。這個，是在騙人吧。",
+     "en": "Hao. This is... cheating people. Isn't it.",
+     "mood": "worried"
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "你昨天簽名的時候，不就知道了？",
+     "en": "Didn't you know that yesterday, when you signed?",
+     "mood": "neutral"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "我以為是那種……電話推銷。",
+     "en": "I thought it was more like... telemarketing.",
+     "mood": "worried",
+     "look": "down"
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "喜餅盒都交出去了，還推銷咧。",
+     "en": "You handed over the cake tin. Telemarketing, he says.",
+     "mood": "neutral"
+    },
+    {
+     "k": "beat",
+     "d": 1.5,
+     "mood": {
+      "kai": "worried"
+     }
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "陳老師，第一天不上線，只練習。",
+     "en": "Teacher Chen, no live calls on your first day. Only practice.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "就當作玩聲音。不急。",
+     "en": "Just play with the voices. No hurry.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "只是練習的話……應該還好吧。",
+     "en": "If it's only practice... that's all right, I suppose.",
+     "mood": "neutral",
+     "look": "front"
+    }
+   ]
+  },
+  {
+   "set": "booths",
+   "light": "red",
+   "music": "comic",
+   "cast": {
+    "hao": {
+     "x": 4
+    },
+    "kai": {
+     "x": 2
+    }
+   },
+   "beats": [
+    {
+     "k": "insert",
+     "type": "paper",
+     "title": "五顆按鈕",
+     "lines": [
+      "貪",
+      "怕",
+      "急",
+      "愛",
+      "孤單"
+     ],
+     "who": "hao",
+     "zh": "十本劇本，按的都是這五顆按鈕。",
+     "en": "Ten scripts. They all press these same five buttons."
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "第一顆，貪。聽我示範。",
+     "en": "Button one: greed. Listen and learn.",
+     "mood": "neutral",
+     "g": "point"
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "跟著老師買，保證獲利，一個月翻倍！",
+     "en": "Buy what Teacher buys! Guaranteed profit, doubled in a month!",
+     "mood": "happy",
+     "mask": "teacher",
+     "g": "open"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "保證獲利。括號，語氣誠懇，括號完。",
+     "en": "Guaranteed profit. Bracket, sincere tone, close bracket.",
+     "mood": "neutral",
+     "mask": "teacher"
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "括號裡面的不要唸出來！",
+     "en": "You don't read the brackets out loud!",
+     "mood": "surprised"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "對不起。我以前只負責遞劇本。",
+     "en": "Sorry. I used to just hand the scripts out.",
+     "mood": "worried"
+    },
+    {
+     "k": "move",
+     "who": "kai",
+     "x": 3
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "第二顆，怕。聲音要往下沉。",
+     "en": "Button two: fear. Drop the voice.",
+     "mood": "neutral",
+     "g": "point"
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "你的帳戶涉及洗錢，今天就要處理。",
+     "en": "Your account is tied to money laundering. Deal with it today.",
+     "mood": "firm",
+     "mask": "lawyer"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "你的帳戶，涉及一件洗錢案。",
+     "en": "Your account is connected to a money-laundering case.",
+     "mood": "firm",
+     "mask": "lawyer"
+    },
+    {
+     "k": "beat",
+     "d": 1.5,
+     "mood": {
+      "hao": "surprised"
+     }
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "欸。你聲音怎麼突然老了二十歲？",
+     "en": "Whoa. How did your voice just age twenty years?",
+     "mood": "surprised"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "我在側台聽了六年。每個角色都會一點。",
+     "en": "Six years in the wings, listening. I know a bit of every part.",
+     "mood": "happy"
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "第三顆，急。只剩兩張，五個人在排。",
+     "en": "Button three: hurry. Two tickets left, five people in line.",
+     "mood": "neutral",
+     "mask": "seller"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "那五個排隊的，也是我們唸嗎？",
+     "en": "Those five in line. Do we read them too?",
+     "mood": "neutral"
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "你一個人唸。恭喜，你現在是一條隊伍。",
+     "en": "You read them all. Congratulations, you're a queue.",
+     "mood": "happy"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "我要！我也要！欸不要插隊！",
+     "en": "Mine! I want one too! Hey, no cutting in!",
+     "mood": "happy",
+     "mask": "seller",
+     "g": "open"
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "最後那個插隊的，很有層次。",
+     "en": "The queue-jumper at the end. Nice layering.",
+     "mood": "happy"
+    },
+    {
+     "k": "move",
+     "who": "hao",
+     "x": 5
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "第四顆，愛。這顆我最不會。",
+     "en": "Button four: love. My worst one.",
+     "mood": "neutral",
+     "g": "point"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "妳今天有沒有吃飽？船上風好大。",
+     "en": "Did you eat enough today? It's so windy out here on the ship.",
+     "mood": "happy",
+     "mask": "lover"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "我一看到海，就想到妳煮的湯。",
+     "en": "Every time I see the sea, I think of your soup.",
+     "mood": "happy",
+     "mask": "lover",
+     "g": "chest"
+    },
+    {
+     "k": "beat",
+     "d": 1.5,
+     "mood": {
+      "hao": "surprised"
+     }
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "……欸，我差點想匯錢給你。",
+     "en": "...Hey. I nearly wired you money just now.",
+     "mood": "surprised"
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "陳老師。很好。",
+     "en": "Teacher Chen. Very good.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "你有一副讓人放心的嗓子。",
+     "en": "You have a voice people feel safe with.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "謝謝導演！第一次有人稱讚我的聲音。",
+     "en": "Thank you, Director! Nobody's ever praised my voice before.",
+     "mood": "happy",
+     "look": "front"
+    },
+    {
+     "k": "beat",
+     "d": 1.2
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "六年了，我都站在布幕後面。",
+     "en": "For six years I'd stood behind the curtain.",
+     "mood": "neutral",
+     "look": "front"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "那天晚上，有人說我可以演。",
+     "en": "That night, somebody told me I could act.",
+     "mood": "sad",
+     "look": "front"
+    },
+    {
+     "k": "insert",
+     "type": "bell",
+     "title": "開演鈴",
+     "lines": [
+      "噹、噹、叩"
+     ],
+     "who": "hao",
+     "zh": "錢進來就搖這個。戲院留下來的鈴。",
+     "en": "When money lands, ring this. The theatre's old bell."
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "第三下怎麼是啞的？",
+     "en": "Why is the third stroke dead?",
+     "mood": "neutral"
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "不知道，以前有人摔過吧。",
+     "en": "No idea. Somebody dropped it once, I guess.",
+     "mood": "neutral"
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "還有罐頭掌聲。導演說要有儀式感。",
+     "en": "And canned applause. The director likes a sense of occasion.",
+     "mood": "neutral"
+    },
+    {
+     "k": "move",
+     "who": "hao",
+     "x": 4
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "第五顆呢？孤單要怎麼演？",
+     "en": "And button five? How do you play loneliness?",
+     "mood": "neutral"
+    },
+    {
+     "k": "beat",
+     "d": 1.5,
+     "mood": {
+      "hao": "neutral"
+     }
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "這顆不用演。打過去，聽他講話就好。",
+     "en": "You don't play it. You call, and you let them talk.",
+     "mood": "neutral",
+     "look": "down"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "聽他講話就好？",
+     "en": "Just let them talk?",
+     "mood": "surprised"
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "很多人一整天，只有我們打給他。",
+     "en": "For a lot of people, we're the only call all day.",
+     "mood": "neutral"
+    },
+    {
+     "k": "beat",
+     "d": 2,
+     "mood": {
+      "kai": "worried"
+     }
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "所以這顆最好按。也最……算了，吃麵。",
+     "en": "So it's the easiest button. And the most... forget it. Noodles.",
+     "mood": "sad"
+    }
+   ]
+  },
+  {
+   "set": "stage",
+   "light": "spot",
+   "music": "comic",
+   "cast": {
+    "kai": {
+     "x": 2
+    },
+    "hao": {
+     "x": 4
+    }
+   },
+   "beats": [
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "彩排。我當觀眾，你打給我。",
+     "en": "Rehearsal. I'm the audience. You call me.",
+     "mood": "neutral",
+     "g": "point"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "您好，這裡是貨運。您的包裹卡關了。",
+     "en": "Hello, delivery service. Your parcel is held up.",
+     "mood": "neutral",
+     "mask": "courier",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "蛤？我沒有買東西啊。",
+     "en": "Eh? But I didn't buy anything.",
+     "mood": "neutral",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "喔。那不好意思，打擾了，再見。",
+     "en": "Oh. Then I'm sorry to bother you. Goodbye.",
+     "mood": "neutral",
+     "mask": "courier",
+     "phone": true
+    },
+    {
+     "k": "beat",
+     "d": 1.5,
+     "mood": {
+      "hao": "surprised"
+     }
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "人家說沒有，你就掛電話？",
+     "en": "She says no, and you hang up?",
+     "mood": "surprised"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "她說沒買啊。我不想吵她。",
+     "en": "She said she didn't buy anything. I didn't want to bother her.",
+     "mood": "worried"
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "你這種人，以前都是怎麼活的？",
+     "en": "How has a person like you survived this long?",
+     "mood": "surprised"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "靠劇團發的泡麵。",
+     "en": "On the noodles the troupe paid me in.",
+     "mood": "neutral"
+    },
+    {
+     "k": "move",
+     "who": "hao",
+     "x": 3
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "再來。她說沒買，你就說是別人送的。",
+     "en": "Again. She says she didn't buy it, you say it's a gift.",
+     "mood": "neutral"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "誰送的？",
+     "en": "A gift from who?",
+     "mood": "surprised"
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "不用講。她會自己想一個人出來。",
+     "en": "Don't say. She'll think of someone herself.",
+     "mood": "neutral"
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "每個人心裡，都有一個可能送他東西的人。",
+     "en": "Everyone has somebody who just might have sent them something.",
+     "mood": "neutral",
+     "look": "front"
+    },
+    {
+     "k": "beat",
+     "d": 2,
+     "mood": {
+      "kai": "worried"
+     }
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "……這一句好可怕。",
+     "en": "...That's a frightening sentence.",
+     "mood": "worried"
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "導演寫的。他很會寫人。",
+     "en": "The director wrote it. He's good at people.",
+     "mood": "neutral"
+    },
+    {
+     "k": "chat",
+     "title": "練習：海上的阿傑",
+     "msgs": [
+      [
+       "them",
+       "阿傑，你今天吃飽沒？"
+      ],
+      [
+       "me",
+       "有，我吃泡麵"
+      ],
+      [
+       "them",
+       "船上工程師吃泡麵？"
+      ],
+      [
+       "me",
+       "……海鮮口味的"
+      ]
+     ],
+     "who": "hao",
+     "zh": "談戀愛那本，不准回『我吃泡麵』！",
+     "en": "In the romance script you may not answer 'I had instant noodles'!"
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "陳老師，你太有禮貌了。",
+     "en": "Teacher Chen, you are far too polite.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "對不起，我會改。",
+     "en": "I'm sorry. I'll fix it.",
+     "mood": "worried",
+     "look": "front"
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "不用改。有禮貌的人，觀眾最相信。",
+     "en": "Don't. The polite ones are who an audience trusts most.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "我幫你想了一個角色。王檢察官。",
+     "en": "I have a part in mind for you. Prosecutor Wang.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "檢察官？我連停車費都不敢跟人吵。",
+     "en": "A prosecutor? I can't even argue over a parking fee.",
+     "mood": "surprised"
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "所以你演的檢察官，會很溫柔。",
+     "en": "Which is why your prosecutor will be gentle.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "beat",
+     "d": 2,
+     "mood": {
+      "kai": "neutral",
+      "hao": "sad"
+     }
+    }
+   ]
+  },
+  {
+   "set": "dorm",
+   "light": "night",
+   "music": "warm",
+   "cast": {
+    "yun": {
+     "x": 2,
+     "pose": "desk"
+    }
+   },
+   "beats": [
+    {
+     "k": "enter",
+     "who": "hao",
+     "x": 5,
+     "from": "right"
+    },
+    {
+     "k": "enter",
+     "who": "kai",
+     "x": 4,
+     "from": "right"
+    },
+    {
+     "k": "say",
+     "who": "yun",
+     "zh": "你是新來的？我小芸，下個月要出國！",
+     "en": "You're the new one? I'm Yun. I go abroad next month!",
+     "mood": "happy",
+     "g": "open"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "出國？這個團有這麼大喔？",
+     "en": "Abroad? The troupe's that big?",
+     "mood": "surprised"
+    },
+    {
+     "k": "say",
+     "who": "yun",
+     "zh": "海外舞台。導演說那邊很缺人。",
+     "en": "The overseas stage. The director says they're short of people.",
+     "mood": "happy"
+    },
+    {
+     "k": "say",
+     "who": "yun",
+     "zh": "我行李都收好了。收了四個月。",
+     "en": "My bag's all packed. Has been for four months.",
+     "mood": "happy"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "四個月？不是下個月出發嗎？",
+     "en": "Four months? I thought you leave next month.",
+     "mood": "surprised"
+    },
+    {
+     "k": "say",
+     "who": "yun",
+     "zh": "每個月都是下個月呀。快了快了。",
+     "en": "Every month it's next month. Soon, soon.",
+     "mood": "happy"
+    },
+    {
+     "k": "beat",
+     "d": 1.2,
+     "mood": {
+      "kai": "worried"
+     }
+    },
+    {
+     "k": "say",
+     "who": "yun",
+     "zh": "阿豪說你聲音很好聽。你以前是演員？",
+     "en": "Hao says you've got a lovely voice. Were you an actor?",
+     "mood": "happy"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "我是拉布幕的。",
+     "en": "I pulled the curtain.",
+     "mood": "neutral"
+    },
+    {
+     "k": "say",
+     "who": "yun",
+     "zh": "那你現在升官了耶！恭喜！",
+     "en": "Then you've been promoted! Congratulations!",
+     "mood": "happy",
+     "g": "open"
+    },
+    {
+     "k": "beat",
+     "d": 1,
+     "mood": {
+      "kai": "happy"
+     }
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "那妳的護照……",
+     "en": "And your passport...?",
+     "mood": "worried"
+    },
+    {
+     "k": "say",
+     "who": "yun",
+     "zh": "導演幫我保管，說辦簽證要用。",
+     "en": "The director's keeping it for me. For the visa.",
+     "mood": "happy"
+    },
+    {
+     "k": "say",
+     "who": "yun",
+     "zh": "很貼心吧？我這個人很會掉東西。",
+     "en": "Thoughtful, right? I lose everything.",
+     "mood": "happy"
+    },
+    {
+     "k": "beat",
+     "d": 2,
+     "mood": {
+      "kai": "worried",
+      "hao": "sad"
+     }
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "小芸，麵要爛了。",
+     "en": "Yun. The noodles are going soft.",
+     "mood": "neutral",
+     "look": "down"
+    },
+    {
+     "k": "say",
+     "who": "yun",
+     "zh": "我的要加蛋！出國前要吃飽一點。",
+     "en": "Egg in mine! Got to eat well before a trip.",
+     "mood": "happy"
+    },
+    {
+     "k": "insert",
+     "type": "noodles",
+     "title": "宵夜",
+     "lines": [
+      "肉燥泡麵　三碗",
+      "蛋　一顆"
+     ],
+     "who": "kai",
+     "zh": "三碗泡麵，一顆蛋。阿豪把蛋給了她。",
+     "en": "Three bowls, one egg. Hao gave his to her.",
+     "off": true
+    },
+    {
+     "k": "exit",
+     "who": "yun",
+     "to": "left"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "阿豪，她的護照……",
+     "en": "Hao. Her passport...",
+     "mood": "worried"
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "吃麵。",
+     "en": "Eat.",
+     "mood": "neutral",
+     "look": "down"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "都四個月了，哪有簽證辦這麼久？",
+     "en": "Four months? What visa takes four months?",
+     "mood": "worried"
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "我說，吃麵。",
+     "en": "I said: eat.",
+     "mood": "firm"
+    },
+    {
+     "k": "beat",
+     "d": 2,
+     "mood": {
+      "kai": "worried"
+     }
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "這裡有些事，問了你也不能怎樣。",
+     "en": "Some things here, asking gets you nowhere.",
+     "mood": "sad",
+     "look": "down"
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "各位老師辛苦了。明天七點。加油喔。",
+     "en": "Well done, teachers. Seven tomorrow. Keep it up.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "beat",
+     "d": 1.5
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "導演說，他不騙人。",
+     "en": "The director said he doesn't cheat anyone.",
+     "mood": "neutral",
+     "look": "front"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "他只是寫好一個角色，等人自己來演。",
+     "en": "He just writes a part, and waits for someone to come and play it.",
+     "mood": "neutral",
+     "look": "front"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "那天晚上我很開心。",
+     "en": "I was happy that night.",
+     "mood": "sad",
+     "look": "front"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "這一句，我到現在還是很難講出口。",
+     "en": "That's the sentence I still find hardest to say.",
+     "mood": "sad",
+     "look": "down"
+    },
+    {
+     "k": "beat",
+     "d": 3.5
+    }
+   ]
+  }
+ ]
+}

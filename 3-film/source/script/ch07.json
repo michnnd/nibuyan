@@ -1,0 +1,1311 @@
+{
+ "n": 7,
+ "title": "第十一本",
+ "title_en": "The Eleventh Script",
+ "scenes": [
+  {
+   "set": "booths",
+   "light": "cold",
+   "music": "sneaky",
+   "cast": {
+    "kai": {
+     "x": 2
+    },
+    "hao": {
+     "x": 4
+    }
+   },
+   "beats": [
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "隔天進後台，我的耳機一點聲音都沒有。",
+     "en": "Next day backstage, my headset was completely dead.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "不用試了，全部的線都停了。",
+     "en": "Don't bother. Every line is shut off.",
+     "mood": "neutral"
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "今天機器值班。導演請大家吃泡麵。",
+     "en": "The machine's on shift today. Director's treating us to noodles.",
+     "mood": "neutral"
+    },
+    {
+     "k": "insert",
+     "type": "noodles",
+     "title": "導演請客",
+     "lines": [
+      "泡麵一碗",
+      "加蛋",
+      "加兩顆"
+     ],
+     "who": "hao",
+     "zh": "加蛋耶。他從來不加蛋的。",
+     "en": "With egg. He never adds an egg."
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "加蛋不好嗎？",
+     "en": "Isn't an egg a good thing?",
+     "mood": "neutral"
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "上次加蛋，隔天有三個人去了海外。",
+     "en": "Last time there was egg, three people went overseas the next day.",
+     "mood": "worried"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "我的手機呢？昨天還在籃子裡。",
+     "en": "Where's my phone? It was in the basket yesterday.",
+     "mood": "worried"
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "導演收走了，說是幫你保管。吃麵。",
+     "en": "The director took it. For safekeeping. Eat your noodles.",
+     "mood": "neutral"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "我去問他。",
+     "en": "I'm going to ask him.",
+     "mood": "firm"
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "凱，不要有計畫。有計畫的人都——",
+     "en": "Kai, don't have a plan. People with plans always...",
+     "mood": "worried"
+    },
+    {
+     "k": "exit",
+     "who": "kai",
+     "to": "right"
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "……都沒吃到蛋。",
+     "en": "...never get to eat the egg.",
+     "mood": "sad"
+    }
+   ]
+  },
+  {
+   "set": "control",
+   "light": "red",
+   "music": "tense",
+   "cast": {},
+   "beats": [
+    {
+     "k": "enter",
+     "who": "kai",
+     "x": 4,
+     "from": "left"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "導演？陳老師來報到了。導演？",
+     "en": "Director? Teacher Chen reporting. Director?",
+     "mood": "worried"
+    },
+    {
+     "k": "beat",
+     "d": 1.5,
+     "mood": {
+      "kai": "worried"
+     }
+    },
+    {
+     "k": "insert",
+     "type": "script",
+     "title": "第十一本",
+     "lines": [
+      "觀眾：陳秀琴",
+      "職業：裁縫",
+      "按鈕：愛",
+      "主演：機器",
+      "飾演：陳凱"
+     ],
+     "who": "kai",
+     "zh": "陳秀琴。這是我媽的名字。",
+     "en": "Chen Xiu-Qin. That's my mother's name.",
+     "off": true
+    },
+    {
+     "k": "beat",
+     "d": 2.0,
+     "mood": {
+      "kai": "surprised"
+     }
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "導演！這一本是什麼意思？",
+     "en": "Director! What is this script supposed to mean?",
+     "mood": "firm"
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "陳老師，不好意思，還沒排到你看。",
+     "en": "Teacher Chen, I'm sorry. You weren't scheduled to see that yet.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "她沒有錢！她改一條褲管才收一百五！",
+     "en": "She has no money! She charges 150 to hem a pair of trousers!",
+     "mood": "worried"
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "每個媽媽都有一本，捨不得用的存摺。",
+     "en": "Every mother has one passbook she can't bear to spend.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "為什麼是她？",
+     "en": "Why her?",
+     "mood": "sad"
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "你昨天喊了卡。",
+     "en": "Yesterday you said 'Cut'.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "這個劇團裡，能喊卡的只有我。",
+     "en": "In this troupe, only I say 'Cut'.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "beat",
+     "d": 1.5,
+     "mood": {
+      "kai": "worried"
+     }
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "一百二十萬我賠，我慢慢還。不要打給她。",
+     "en": "I'll pay the 1.2 million, bit by bit. Just don't call her.",
+     "mood": "worried",
+     "g": "open"
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "你還不起的。但是媽媽可以幫你還一點。",
+     "en": "You can't afford it. But a mother can help pay a little.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "move",
+     "who": "kai",
+     "x": 5
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "門打不開！",
+     "en": "The door won't open!",
+     "mood": "worried"
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "門沒有壞。只是今天不開。",
+     "en": "The door isn't broken. It simply isn't opening today.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "enter",
+     "who": "hao",
+     "x": 2,
+     "from": "left"
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "導演叫我來陪你。",
+     "en": "The director sent me to keep you company.",
+     "mood": "sad"
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "我只負責看著你。對不起。",
+     "en": "My only job is to watch you. I'm sorry.",
+     "mood": "sad",
+     "look": "down"
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "兩位老師請坐。要開演了。",
+     "en": "Please sit, both of you. The show is about to start.",
+     "mood": "neutral",
+     "off": true
+    }
+   ]
+  },
+  {
+   "set": "tailor",
+   "light": "warm",
+   "music": "none",
+   "cast": {
+    "mom": {
+     "x": 2,
+     "pose": "desk"
+    }
+   },
+   "beats": [
+    {
+     "k": "insert",
+     "type": "bucket",
+     "title": "裁縫店的水桶",
+     "lines": [
+      "滴",
+      "滴",
+      "快滿了"
+     ],
+     "who": "mom",
+     "zh": "下個月修。這一句，我聽三年了。",
+     "en": "'I'll fix it next month.' I've heard that for three years."
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "這個針孔，是不是又變小了？",
+     "en": "Has the eye of this needle got smaller again?",
+     "mood": "neutral",
+     "look": "down"
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "上禮拜他說，一切都很好。",
+     "en": "Last week he said everything was fine.",
+     "mood": "neutral"
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "他一講這句，就是不好。",
+     "en": "When he says that, it isn't.",
+     "mood": "sad",
+     "look": "down"
+    },
+    {
+     "k": "beat",
+     "d": 1.2
+    },
+    {
+     "k": "insert",
+     "type": "phone",
+     "title": "來電",
+     "lines": [
+      "未顯示號碼"
+     ]
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "秀琴裁縫。改褲管要等三天喔。",
+     "en": "Xiu-Qin Tailoring. Hems take three days.",
+     "mood": "neutral",
+     "phone": true
+    }
+   ]
+  },
+  {
+   "set": "control",
+   "light": "red",
+   "music": "tense",
+   "cast": {
+    "kai": {
+     "x": 4
+    },
+    "hao": {
+     "x": 2
+    }
+   },
+   "beats": [
+    {
+     "k": "split",
+     "other": "tailor",
+     "who2": "mom"
+    },
+    {
+     "k": "say",
+     "who": "machine",
+     "zh": "媽，是我。",
+     "en": "Mum, it's me.",
+     "mood": "sad",
+     "off": true,
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "阿凱？這支號碼我沒看過。",
+     "en": "Kai? I don't know this number.",
+     "mood": "surprised",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "machine",
+     "zh": "我手機摔壞了，這支是跟別人借的。",
+     "en": "I broke my phone. I borrowed this one.",
+     "mood": "worried",
+     "off": true,
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "上次是沒電，這次是摔壞。它很忙喔。",
+     "en": "Flat battery last time, broken this time. Busy little phone.",
+     "mood": "neutral",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "你感冒了？聲音怎麼黏黏的。",
+     "en": "Have you got a cold? Your voice sounds sticky.",
+     "mood": "worried",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "machine",
+     "zh": "媽，我出事了。",
+     "en": "Mum, something's happened.",
+     "mood": "sad",
+     "off": true,
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "machine",
+     "zh": "我騎車撞到人，他現在在醫院。",
+     "en": "I hit someone on my scooter. He's in hospital.",
+     "mood": "sad",
+     "off": true,
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "那你呢？你有沒有怎樣？骨頭有沒有斷？",
+     "en": "And you? Are you hurt? Anything broken?",
+     "mood": "worried",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "machine",
+     "zh": "我沒事。媽，我好怕。",
+     "en": "I'm all right. Mum, I'm so scared.",
+     "mood": "sad",
+     "off": true,
+     "phone": true
+    },
+    {
+     "k": "move",
+     "who": "kai",
+     "x": 5
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "先喘，再講，最後才哭。它比我會。",
+     "en": "Breathe, then speak, cry last. It does it better than I do.",
+     "mood": "sad"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "媽，掛掉！那個不是我！",
+     "en": "Mum, hang up! That isn't me!",
+     "mood": "worried"
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "她聽不到。這邊的麥克風沒有接線。",
+     "en": "She can't hear you. The mic in here isn't wired to anything.",
+     "mood": "sad"
+    },
+    {
+     "k": "say",
+     "who": "machine",
+     "zh": "對方說三十萬和解，不然就要告我。",
+     "en": "They'll settle for 300,000. Otherwise they'll press charges.",
+     "mood": "worried",
+     "off": true,
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "machine",
+     "zh": "今天就要。媽，妳先不要跟別人講。",
+     "en": "It has to be today. Mum, don't tell anyone yet.",
+     "mood": "worried",
+     "off": true,
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "三十萬。",
+     "en": "Three hundred thousand.",
+     "mood": "worried",
+     "phone": true
+    },
+    {
+     "k": "beat",
+     "d": 1.8,
+     "mood": {
+      "mom": "worried",
+      "kai": "worried"
+     }
+    },
+    {
+     "k": "insert",
+     "type": "passbook",
+     "title": "秀琴的存摺",
+     "lines": [
+      "餘額　三十一萬",
+      "一格一格存的",
+      "封面寫著：阿凱"
+     ],
+     "who": "kai",
+     "zh": "那本存摺，屋頂漏了三年她都捨不得動。",
+     "en": "That passbook. Three years of leaking roof and she never touched it.",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "好，媽在。你不要哭，你一哭我手就抖。",
+     "en": "All right, Mum's here. Don't cry. When you cry my hands shake.",
+     "mood": "worried",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "帳號你唸慢一點，我找一下眼鏡。",
+     "en": "Read the account slowly. Let me find my glasses.",
+     "mood": "worried",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "不要找到。拜託，今天不要找到。",
+     "en": "Don't find them. Please. Not today.",
+     "mood": "worried"
+    },
+    {
+     "k": "beat",
+     "d": 1.5,
+     "mood": {
+      "mom": "worried"
+     }
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "阿凱，媽問你三件事，你慢慢講。",
+     "en": "Kai, Mum has three questions. Take your time.",
+     "mood": "neutral",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "這三十萬，是誰要收？",
+     "en": "Who is collecting this three hundred thousand?",
+     "mood": "firm",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "machine",
+     "zh": "對方的家屬。媽，他們人很好。",
+     "en": "The man's family. Mum, they're really nice people.",
+     "mood": "neutral",
+     "off": true,
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "你現在人在哪裡？",
+     "en": "Where are you right now?",
+     "mood": "firm",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "machine",
+     "zh": "在外面。這裡收訊不好，妳先不要問。",
+     "en": "Outside. The signal's bad here. Don't ask for now.",
+     "mood": "worried",
+     "off": true,
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "和解是好事，為什麼不能給別人知道？",
+     "en": "A settlement is a good thing. Why must nobody know?",
+     "mood": "firm",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "machine",
+     "zh": "媽，妳是不是不相信我？",
+     "en": "Mum. Don't you believe me?",
+     "mood": "sad",
+     "off": true,
+     "phone": true
+    },
+    {
+     "k": "beat",
+     "d": 2.2,
+     "mood": {
+      "mom": "sad"
+     }
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "你上次，也是這樣回答我的。",
+     "en": "Last time, you answered me just like this.",
+     "mood": "sad",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "它連我怎麼敷衍她，都學會了。",
+     "en": "It's even learned how I fob her off.",
+     "mood": "sad",
+     "look": "down"
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "陳老師平常的藉口，今天都用得上。",
+     "en": "Your everyday excuses, Teacher Chen. All of them useful today.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "謝謝你，辛苦了。",
+     "en": "Thank you for your hard work.",
+     "mood": "happy",
+     "off": true
+    },
+    {
+     "k": "beat",
+     "d": 1.2,
+     "mood": {
+      "kai": "sad",
+      "hao": "sad"
+     }
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "好。媽相信你。我去拿存摺。",
+     "en": "All right. Mum believes you. I'll get the passbook.",
+     "mood": "sad",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "按鈕是愛。這顆最好按，她自己會按。",
+     "en": "The button is love. Easiest of all. She presses it herself.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "你小時候跌倒都不哭，今天哭成這樣。",
+     "en": "You never cried when you fell as a boy. And today, all this.",
+     "mood": "sad",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "machine",
+     "zh": "媽，我是長大了，才知道怕。",
+     "en": "Mum, I had to grow up before I learned to be afraid.",
+     "mood": "sad",
+     "off": true,
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "郵局三點半關，我現在走還來得及。",
+     "en": "The post office shuts at half past three. I can still make it.",
+     "mood": "worried",
+     "phone": true
+    },
+    {
+     "k": "insert",
+     "type": "paper",
+     "title": "牆上的鐘",
+     "lines": [
+      "十五點十二分"
+     ],
+     "who": "hao",
+     "zh": "三點十二分。阿水伯那天也是這個時間。",
+     "en": "Twelve past three. Same time as old Shui, that day."
+    },
+    {
+     "k": "move",
+     "who": "kai",
+     "x": 3
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "阿豪，手機借我！一通就好！",
+     "en": "Hao, lend me your phone! One call!",
+     "mood": "worried"
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "我的也在他抽屜裡。這裡只有他有手機。",
+     "en": "Mine's in his drawer too. He's the only one here with a phone.",
+     "mood": "sad"
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "阿凱，媽再問最後一件。",
+     "en": "Kai, one last thing from Mum.",
+     "mood": "neutral",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "你那件制服，我哪一顆扣子縫錯了？",
+     "en": "Your school shirt. Which button did I sew on wrong?",
+     "mood": "neutral",
+     "phone": true
+    },
+    {
+     "k": "beat",
+     "d": 2.0,
+     "mood": {
+      "kai": "surprised"
+     }
+    },
+    {
+     "k": "say",
+     "who": "machine",
+     "zh": "媽，現在不是講扣子的時候。",
+     "en": "Mum, this isn't the time to talk about buttons.",
+     "mood": "worried",
+     "off": true,
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "你講。媽想聽。",
+     "en": "Tell me. Mum wants to hear it.",
+     "mood": "firm",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "妳沒縫錯。是白的用完了。",
+     "en": "You didn't sew it wrong. You'd run out of white ones.",
+     "mood": "sad",
+     "g": "chest",
+     "look": "front"
+    },
+    {
+     "k": "say",
+     "who": "machine",
+     "zh": "……袖口那一顆。媽，我真的沒時間了。",
+     "en": "...The one on the cuff. Mum, I'm really out of time.",
+     "mood": "worried",
+     "off": true,
+     "phone": true
+    },
+    {
+     "k": "beat",
+     "d": 3.0,
+     "mood": {
+      "mom": "sad",
+      "kai": "sad"
+     }
+    },
+    {
+     "k": "insert",
+     "type": "button",
+     "title": "第二顆",
+     "lines": [
+      "紅的",
+      "縫在裡面",
+      "沒有縫錯"
+     ]
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "這樣啊。",
+     "en": "I see.",
+     "mood": "sad",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "那你等我一下。",
+     "en": "Wait for me a moment, then.",
+     "mood": "neutral",
+     "phone": true
+    },
+    {
+     "k": "insert",
+     "type": "phone",
+     "title": "通話結束",
+     "lines": [
+      "四分三十七秒",
+      "對方已掛斷"
+     ]
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "她掛了。阿豪，她掛了！",
+     "en": "She hung up. Hao, she hung up!",
+     "mood": "happy"
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "你媽比那個會計還厲害。",
+     "en": "Your mum's sharper than that accountant.",
+     "mood": "surprised"
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "不好意思，再撥一次。慢慢來，不急。",
+     "en": "Sorry. Dial again, please. Take your time. No hurry.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "beat",
+     "d": 1.0,
+     "mood": {
+      "kai": "worried"
+     }
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "我沒有縫錯。",
+     "en": "I didn't sew it wrong.",
+     "mood": "sad",
+     "look": "down"
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "是白的用完了。",
+     "en": "I'd run out of white ones.",
+     "mood": "sad",
+     "look": "down"
+    },
+    {
+     "k": "insert",
+     "type": "phone",
+     "title": "來電（第二通）",
+     "lines": [
+      "未顯示號碼",
+      "響了十二聲"
+     ]
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "不要吵。我在找一支電話。",
+     "en": "Be quiet. I'm looking for a phone number.",
+     "mood": "firm"
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "一、六……陳秀琴，手不要抖。",
+     "en": "One, six... Chen Xiu-Qin, stop shaking.",
+     "mood": "worried"
+    },
+    {
+     "k": "insert",
+     "type": "phone",
+     "title": "撥號",
+     "lines": [
+      "一",
+      "六",
+      "六",
+      "按錯了",
+      "重來"
+     ]
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "喂，一六五嗎？有人用我兒子的聲音打來。",
+     "en": "Hello, 165? Someone is calling me in my son's voice.",
+     "mood": "worried",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "不是我兒子。可是，是他的聲音。",
+     "en": "It isn't my son. But it is his voice.",
+     "mood": "sad",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "沒有，我沒有匯。只差一點點。",
+     "en": "No. I didn't send anything. I very nearly did.",
+     "mood": "worried",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "妳說掛掉，自己打給他？我打了。",
+     "en": "Hang up and ring him myself, you say? I did.",
+     "mood": "neutral",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "他關機。小姐，那我兒子人在哪裡？",
+     "en": "His phone is off. Miss, then where is my son?",
+     "mood": "sad",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "……好。再打來，我不接，也不回撥。",
+     "en": "...All right. If it rings again I don't answer and I don't call back.",
+     "mood": "neutral",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "謝謝妳。妳講話，比較像我兒子。",
+     "en": "Thank you. You sound more like my son than he did.",
+     "mood": "sad",
+     "phone": true
+    },
+    {
+     "k": "beat",
+     "d": 2.0,
+     "mood": {
+      "mom": "sad",
+      "kai": "sad"
+     }
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "我在這裡。媽，我在這裡。",
+     "en": "I'm here. Mum, I'm right here.",
+     "mood": "sad"
+    },
+    {
+     "k": "insert",
+     "type": "phone",
+     "title": "未接來電",
+     "lines": [
+      "第三通",
+      "第四通",
+      "第五通",
+      "第六通"
+     ]
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "換個說法。說他被警察帶走了。",
+     "en": "Try another version. Say the police have taken him.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "她不是說不接了嗎？",
+     "en": "Didn't she say she wouldn't pick up?",
+     "mood": "worried"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "她會接。她怕萬一，真的是我。",
+     "en": "She will. In case, just in case, it really is me.",
+     "mood": "sad"
+    },
+    {
+     "k": "say",
+     "who": "machine",
+     "zh": "媽，我剛剛騙妳。我其實是被抓了。",
+     "en": "Mum, I lied just now. The truth is I've been arrested.",
+     "mood": "sad",
+     "off": true,
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "machine",
+     "zh": "我的帳戶裡有贓款，他們說我是共犯。",
+     "en": "There's stolen money in my account. They say I'm an accomplice.",
+     "mood": "sad",
+     "off": true,
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "這一句是真的。它拿真的去騙她。",
+     "en": "That part is true. It's using the truth to cheat her.",
+     "mood": "surprised"
+    },
+    {
+     "k": "beat",
+     "d": 1.5,
+     "mood": {
+      "mom": "worried"
+     }
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "你聽好。我不知道你是誰。",
+     "en": "Listen to me. I don't know who you are.",
+     "mood": "firm",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "可是你如果看得到我兒子，幫我轉告。",
+     "en": "But if you can see my son, pass this on for me.",
+     "mood": "firm",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "泡麵不算一餐。",
+     "en": "Instant noodles are not a meal.",
+     "mood": "neutral",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "還有，他要講的時候，店都開著。",
+     "en": "And when he's ready to talk, the shop is open.",
+     "mood": "sad",
+     "phone": true
+    },
+    {
+     "k": "beat",
+     "d": 2.5,
+     "mood": {
+      "kai": "sad",
+      "hao": "sad"
+     }
+    },
+    {
+     "k": "say",
+     "who": "machine",
+     "zh": "媽，是我。媽，是我。媽，是我。",
+     "en": "Mum, it's me. Mum, it's me. Mum, it's me.",
+     "mood": "neutral",
+     "off": true,
+     "phone": true
+    },
+    {
+     "k": "unsplit"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "卡。",
+     "en": "Cut.",
+     "mood": "sad",
+     "look": "down"
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "陳老師，這個字不是你的台詞。",
+     "en": "Teacher Chen, that word is not in your lines.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "move",
+     "who": "kai",
+     "x": 4
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "卡！",
+     "en": "CUT!",
+     "mood": "firm",
+     "look": "front"
+    },
+    {
+     "k": "fall"
+    },
+    {
+     "k": "beat",
+     "d": 2.5,
+     "mood": {
+      "kai": "firm",
+      "hao": "surprised"
+     }
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "……你知道這片佈景多貴嗎？",
+     "en": "...Do you know what that flat cost?",
+     "mood": "neutral",
+     "off": true
+    }
+   ]
+  },
+  {
+   "set": "stage",
+   "light": "spot",
+   "music": "none",
+   "cast": {
+    "kai": {
+     "x": 3
+    },
+    "hao": {
+     "x": 2
+    }
+   },
+   "beats": [
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "佈景倒了我才看到，後面什麼都沒有。",
+     "en": "Only when the set fell did I see there was nothing behind it.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "我怕了這麼久的東西，是一片三夾板。",
+     "en": "The thing I'd feared for so long was a sheet of plywood.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "machine",
+     "zh": "媽，是我。",
+     "en": "Mum, it's me.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "後門那個鎖，很難開——",
+     "en": "The lock on the back door is a pain to—",
+     "mood": "worried"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "往上提一下就開。阿嬤教的。",
+     "en": "Lift it a little and it opens. The old lady taught me.",
+     "mood": "firm"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "阿豪，一起走。",
+     "en": "Hao. Come with me.",
+     "mood": "firm",
+     "g": "open"
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "我欠的比你多。",
+     "en": "I owe more than you do.",
+     "mood": "sad"
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "導演叫我看著你。我有在看。",
+     "en": "He told me to watch you. I'm watching.",
+     "mood": "neutral"
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "你跑得很快，我看得很清楚。",
+     "en": "You ran very fast. I saw it all quite clearly.",
+     "mood": "happy"
+    },
+    {
+     "k": "beat",
+     "d": 1.5,
+     "mood": {
+      "kai": "sad"
+     }
+    },
+    {
+     "k": "exit",
+     "who": "kai",
+     "to": "right"
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "阿豪老師，不好意思，他往哪邊去了？",
+     "en": "Teacher Hao, sorry to trouble you. Which way did he go?",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "不知道。我這個人沒有計畫。",
+     "en": "No idea. I'm a man without a plan.",
+     "mood": "neutral",
+     "look": "front"
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "吃麵。",
+     "en": "Eating my noodles.",
+     "mood": "neutral"
+    }
+   ]
+  },
+  {
+   "set": "tailor",
+   "light": "night",
+   "music": "sad",
+   "cast": {
+    "mom": {
+     "x": 2,
+     "pose": "desk"
+    }
+   },
+   "beats": [
+    {
+     "k": "insert",
+     "type": "phone",
+     "title": "來電（第九通）",
+     "lines": [
+      "未顯示號碼"
+     ]
+    },
+    {
+     "k": "beat",
+     "d": 2.0,
+     "mood": {
+      "mom": "sad"
+     }
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "響吧。我今天不關店。",
+     "en": "Ring all you like. I'm not closing the shop tonight.",
+     "mood": "firm",
+     "look": "front"
+    },
+    {
+     "k": "beat",
+     "d": 2.5,
+     "mood": {
+      "mom": "sad"
+     }
+    }
+   ]
+  }
+ ]
+}

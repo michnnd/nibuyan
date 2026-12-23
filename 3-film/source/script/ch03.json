@@ -1,0 +1,1075 @@
+{
+ "n": 3,
+ "title": "五十萬",
+ "title_en": "Half a Million",
+ "scenes": [
+  {
+   "set": "backstage",
+   "light": "night",
+   "music": "comic",
+   "cast": {
+    "kai": {
+     "x": 3
+    }
+   },
+   "beats": [
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "第三天。我對著鏡子練王檢察官。",
+     "en": "Day three. I practised Prosecutor Wang in the mirror.",
+     "mood": "neutral",
+     "look": "front"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "這裡是地檢署，我姓王。",
+     "en": "This is the Prosecutors Office. My name is Wang.",
+     "mood": "firm",
+     "mask": "lawyer"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "這裡是地檢署……不好意思，我姓王。",
+     "en": "This is the Prosecutors Office... sorry, um, my name is Wang.",
+     "mood": "worried",
+     "mask": "lawyer"
+    },
+    {
+     "k": "enter",
+     "who": "yun",
+     "x": 4,
+     "from": "right"
+    },
+    {
+     "k": "say",
+     "who": "yun",
+     "zh": "檢察官不會說不好意思啦。",
+     "en": "Prosecutors don't say sorry.",
+     "mood": "happy"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "我講話沒有不好意思，會怪怪的。",
+     "en": "I don't sound right without a sorry in there somewhere.",
+     "mood": "worried"
+    },
+    {
+     "k": "say",
+     "who": "yun",
+     "zh": "喉糖給你。我第一次也是抖到不行。",
+     "en": "Here, a lozenge. I shook like mad my first time too.",
+     "mood": "happy",
+     "g": "open"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "後來呢？就不抖了嗎？",
+     "en": "And after? The shaking stops?",
+     "mood": "neutral"
+    },
+    {
+     "k": "beat",
+     "d": 1.2,
+     "mood": {
+      "yun": "neutral"
+     }
+    },
+    {
+     "k": "say",
+     "who": "yun",
+     "zh": "後來……快了快了。你會習慣的。",
+     "en": "After... soon, soon. You get used to it.",
+     "mood": "happy",
+     "look": "down"
+    },
+    {
+     "k": "exit",
+     "who": "yun",
+     "to": "right"
+    },
+    {
+     "k": "beat",
+     "d": 1.5,
+     "mood": {
+      "kai": "worried"
+     }
+    }
+   ]
+  },
+  {
+   "set": "booths",
+   "light": "red",
+   "music": "tense",
+   "cast": {
+    "kai": {
+     "x": 3
+    },
+    "hao": {
+     "x": 4
+    }
+   },
+   "beats": [
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "陳老師，今晚你第一次上線。",
+     "en": "Teacher Chen, tonight is your first live call.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "導演，我可以先演包裹那本嗎？",
+     "en": "Director, could I start with the parcel script?",
+     "mood": "worried",
+     "look": "front"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "十二塊的那個。",
+     "en": "The twelve-dollar one.",
+     "mood": "worried"
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "你的聲音適合大戲。不急，深呼吸。",
+     "en": "Your voice is made for bigger plays. No hurry. Breathe.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "insert",
+     "type": "paper",
+     "title": "今晚的名單　第八號",
+     "lines": [
+      "李水木　七十歲",
+      "獨居",
+      "郵局定存　五十萬"
+     ],
+     "who": "hao",
+     "zh": "李水木，七十歲。一個人住。",
+     "en": "Li Shui-mu, seventy. Lives alone."
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "名單怎麼連他一個人住都知道？",
+     "en": "How does the list even know he lives alone?",
+     "mood": "worried"
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "不要問名單。問了你會睡不著。",
+     "en": "Don't ask about the list. You won't sleep.",
+     "mood": "neutral",
+     "look": "down"
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "面具戴好。照劇本唸，唸完就下班。",
+     "en": "Mask up. Read the script. Read it through and you go home.",
+     "mood": "neutral"
+    },
+    {
+     "k": "beat",
+     "d": 2,
+     "mood": {
+      "kai": "worried"
+     }
+    },
+    {
+     "k": "split",
+     "other": "living2",
+     "who2": "shui"
+    },
+    {
+     "k": "say",
+     "who": "shui",
+     "zh": "喂？請問找哪一位？",
+     "en": "Hello? Who are you looking for?",
+     "mood": "neutral",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "李水木先生嗎？這裡是地檢署，我姓王。",
+     "en": "Mr. Li Shui-mu? This is the Prosecutors Office. My name is Wang.",
+     "mood": "firm",
+     "mask": "lawyer",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "shui",
+     "zh": "地檢署？我、我沒有做壞事啊。",
+     "en": "Prosecutors? I... I haven't done anything wrong.",
+     "mood": "surprised",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "您的帳戶涉及一件洗錢案。",
+     "en": "Your account is connected to a money-laundering case.",
+     "mood": "firm",
+     "mask": "lawyer",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "shui",
+     "zh": "洗錢？我的錢都放郵局，沒洗過啊。",
+     "en": "Laundering? My money's at the post office. Never been washed.",
+     "mood": "worried",
+     "phone": true
+    },
+    {
+     "k": "beat",
+     "d": 1.5,
+     "mood": {
+      "kai": "surprised",
+      "hao": "happy"
+     }
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "不是那個洗……李先生，這件事要保密。",
+     "en": "Not that kind of... Mr. Li, this must stay confidential.",
+     "mood": "neutral",
+     "mask": "lawyer",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "偵查不公開，連家人都不能講。",
+     "en": "The investigation is sealed. You can't even tell family.",
+     "mood": "firm",
+     "mask": "lawyer",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "shui",
+     "zh": "家人喔。沒關係，我也沒有人可以講。",
+     "en": "Family. That's all right. I've nobody to tell anyway.",
+     "mood": "neutral",
+     "phone": true
+    },
+    {
+     "k": "beat",
+     "d": 2,
+     "mood": {
+      "kai": "worried"
+     }
+    },
+    {
+     "k": "say",
+     "who": "shui",
+     "zh": "我太太走三年了。兒子在國外，很忙。",
+     "en": "My wife passed three years ago. My son's abroad. Busy.",
+     "mood": "neutral",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "……為了證明清白，存款要轉到監管帳戶。",
+     "en": "...To clear your name, your savings must go to a supervised account.",
+     "mood": "neutral",
+     "mask": "lawyer",
+     "phone": true,
+     "look": "down"
+    },
+    {
+     "k": "say",
+     "who": "shui",
+     "zh": "檢察官，你等我一下，我拿老花眼鏡。",
+     "en": "Prosecutor, one moment. Let me get my reading glasses.",
+     "mood": "neutral",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "shui",
+     "zh": "歹勢啦，我動作慢，耽誤你時間。",
+     "en": "So sorry. I'm slow. I'm wasting your time.",
+     "mood": "worried",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "不會。您慢慢來，不急。",
+     "en": "Not at all. Take your time. No hurry.",
+     "mood": "neutral",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "你講話越來越像導演了。",
+     "en": "You're starting to sound like the director.",
+     "mood": "neutral"
+    },
+    {
+     "k": "beat",
+     "d": 1.5,
+     "mood": {
+      "kai": "worried"
+     }
+    },
+    {
+     "k": "say",
+     "who": "shui",
+     "zh": "找到了。眼鏡掛在雨傘上。",
+     "en": "Found them. They were hanging on the umbrella.",
+     "mood": "happy",
+     "phone": true
+    },
+    {
+     "k": "insert",
+     "type": "umbrella",
+     "title": "阿珠的傘",
+     "lines": [
+      "黑色　男用",
+      "歪了一根傘骨",
+      "摺得很整齊"
+     ],
+     "who": "shui",
+     "zh": "那支傘是我太太阿珠的。黑的，很大支。",
+     "en": "That umbrella was my wife A-Zhu's. Black. A big one."
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "……她拿男用的傘？",
+     "en": "...She carried a man's umbrella?",
+     "mood": "neutral",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "欸，劇本裡面沒有雨傘！",
+     "en": "Hey! There's no umbrella in the script!",
+     "mood": "surprised"
+    },
+    {
+     "k": "say",
+     "who": "shui",
+     "zh": "她說大支的，才遮得到兩個人。",
+     "en": "She said only a big one covers two people.",
+     "mood": "happy",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "shui",
+     "zh": "出太陽也帶。她說帶著，就不會下雨。",
+     "en": "Took it out on sunny days too. 'Carry it, and it won't rain.'",
+     "mood": "happy",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "shui",
+     "zh": "她走的那天早上，把傘摺得好好的。",
+     "en": "The morning she died, she'd folded it up just so.",
+     "mood": "neutral",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "shui",
+     "zh": "那是她摺的。三年了，我捨不得打開。",
+     "en": "Her folds. Three years, and I can't bring myself to open it.",
+     "mood": "sad",
+     "phone": true
+    },
+    {
+     "k": "beat",
+     "d": 2.5,
+     "mood": {
+      "kai": "sad",
+      "hao": "sad"
+     }
+    },
+    {
+     "k": "say",
+     "who": "shui",
+     "zh": "下雨我就淋雨。鄰居說我頭殼壞去。",
+     "en": "When it rains I get wet. The neighbours say I've lost my mind.",
+     "mood": "happy",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "不會。我覺得不會。",
+     "en": "No. I don't think so at all.",
+     "mood": "sad",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "shui",
+     "zh": "唉唷，我怎麼跟檢察官講這個。歹勢。",
+     "en": "Listen to me, telling a prosecutor all this. Forgive me.",
+     "mood": "worried",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "shui",
+     "zh": "你們辦案很辛苦吧？你吃飽沒？",
+     "en": "Hard work, these cases? Have you eaten?",
+     "mood": "neutral",
+     "phone": true
+    },
+    {
+     "k": "beat",
+     "d": 2,
+     "mood": {
+      "kai": "sad"
+     }
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "……吃了。",
+     "en": "...I have.",
+     "mood": "sad",
+     "phone": true,
+     "look": "down"
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "很好，陳老師。讓他講。然後回第四頁。",
+     "en": "Good, Teacher Chen. Let him talk. Then back to page four.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "beat",
+     "d": 1.5,
+     "mood": {
+      "kai": "worried"
+     }
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "李先生。監管帳戶的號碼，您抄一下。",
+     "en": "Mr. Li. Please write down the supervised account number.",
+     "mood": "neutral",
+     "mask": "lawyer",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "shui",
+     "zh": "好，好。我抄在日曆上，字寫大一點。",
+     "en": "Yes, yes. I'll write it on the calendar, nice and big.",
+     "mood": "neutral",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "shui",
+     "zh": "五十萬是阿珠存的。",
+     "en": "The five hundred thousand, A-Zhu saved that.",
+     "mood": "neutral",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "shui",
+     "zh": "她說留著，老了才不用求人。",
+     "en": "She said keep it, so we'd never have to beg when we're old.",
+     "mood": "neutral",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "shui",
+     "zh": "檢察官，我要不要先問我兒子？",
+     "en": "Prosecutor, shouldn't I ask my son first?",
+     "mood": "worried",
+     "phone": true
+    },
+    {
+     "k": "beat",
+     "d": 2,
+     "mood": {
+      "kai": "surprised",
+      "hao": "worried"
+     }
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "……可以的話，我也希望您問。",
+     "en": "...If it were possible, I'd want you to ask him.",
+     "mood": "worried",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "陳老師。偵查不公開。",
+     "en": "Teacher Chen. The investigation is sealed.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "可是……偵查不公開。",
+     "en": "But... the investigation is sealed.",
+     "mood": "sad",
+     "mask": "lawyer",
+     "phone": true,
+     "look": "down"
+    },
+    {
+     "k": "say",
+     "who": "shui",
+     "zh": "也對。他那邊現在半夜，不要吵他。",
+     "en": "True. It's the middle of the night over there. Let him sleep.",
+     "mood": "neutral",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "shui",
+     "zh": "郵局的小姐人很好，每次都問東問西。",
+     "en": "The girl at the post office is so kind. Always asking me things.",
+     "mood": "happy",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "……她如果問，請說是家裡要用。",
+     "en": "...If she asks, please say it's for the family.",
+     "mood": "sad",
+     "mask": "lawyer",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "shui",
+     "zh": "要我騙她喔？她會擔心我啦。",
+     "en": "Lie to her? But she worries about me.",
+     "mood": "worried",
+     "phone": true
+    },
+    {
+     "k": "beat",
+     "d": 2,
+     "mood": {
+      "kai": "sad"
+     }
+    },
+    {
+     "k": "say",
+     "who": "shui",
+     "zh": "好啦，為了辦案。我再跟她說對不起。",
+     "en": "All right. For the case. I'll tell her sorry afterwards.",
+     "mood": "neutral",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "李先生，我……",
+     "en": "Mr. Li, I...",
+     "mood": "worried",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "第四頁，陳老師。",
+     "en": "Page four, Teacher Chen.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "beat",
+     "d": 2,
+     "mood": {
+      "kai": "sad"
+     }
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "……案子結束，錢會全數歸還。",
+     "en": "...When the case is closed, every dollar will be returned.",
+     "mood": "sad",
+     "mask": "lawyer",
+     "phone": true,
+     "look": "down"
+    },
+    {
+     "k": "say",
+     "who": "shui",
+     "zh": "我相信你。你的聲音，像做好事的人。",
+     "en": "I believe you. Your voice... it's the voice of someone who does good.",
+     "mood": "happy",
+     "phone": true
+    },
+    {
+     "k": "beat",
+     "d": 2.5,
+     "mood": {
+      "kai": "sad"
+     }
+    },
+    {
+     "k": "say",
+     "who": "shui",
+     "zh": "郵局三點半關門，我現在騎車去。",
+     "en": "Post office shuts at half past three. I'll ride over now.",
+     "mood": "neutral",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "shui",
+     "zh": "案子辦完，你來我家喝茶。我很會泡。",
+     "en": "When it's over, come for tea. I make a good pot.",
+     "mood": "happy",
+     "phone": true
+    },
+    {
+     "k": "beat",
+     "d": 1.5,
+     "mood": {
+      "kai": "sad"
+     }
+    },
+    {
+     "k": "say",
+     "who": "shui",
+     "zh": "王檢察官，謝謝你聽我講這麼久。",
+     "en": "Prosecutor Wang, thank you for listening to me so long.",
+     "mood": "happy",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "shui",
+     "zh": "很久沒有人，讓我把話講完了。",
+     "en": "It's been a long time since anyone let me finish.",
+     "mood": "neutral",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "shui",
+     "zh": "雨傘我帶著。帶著，就不會下雨。",
+     "en": "I'll take the umbrella. Carry it, and it won't rain.",
+     "mood": "happy",
+     "phone": true
+    },
+    {
+     "k": "unsplit"
+    },
+    {
+     "k": "beat",
+     "d": 3.5,
+     "mood": {
+      "kai": "sad",
+      "hao": "neutral"
+     }
+    },
+    {
+     "k": "insert",
+     "type": "phone",
+     "title": "入帳通知",
+     "lines": [
+      "新臺幣　五十萬元",
+      "十五點十二分"
+     ]
+    },
+    {
+     "k": "insert",
+     "type": "bell",
+     "title": "開演鈴",
+     "lines": [
+      "噹、噹、叩",
+      "（罐頭掌聲）"
+     ]
+    },
+    {
+     "k": "beat",
+     "d": 2.5,
+     "mood": {
+      "kai": "sad"
+     }
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "第一場就五十萬。破紀錄了。",
+     "en": "Half a million on your first night. That's a record.",
+     "mood": "neutral",
+     "look": "down"
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "陳老師，辛苦了。你讓他很安心。",
+     "en": "Well done, Teacher Chen. You made him feel safe.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "獎金一成。今晚加菜，雞腿便當。",
+     "en": "Ten per cent bonus. And a treat tonight: chicken-leg dinners.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "他說，我的聲音像做好事的人。",
+     "en": "He said my voice sounds like someone who does good.",
+     "mood": "sad",
+     "look": "front"
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "是啊。所以我才請你來。加油喔。",
+     "en": "It does. That's why I hired you. Keep it up.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "beat",
+     "d": 3,
+     "mood": {
+      "kai": "sad"
+     }
+    }
+   ]
+  },
+  {
+   "set": "living2",
+   "light": "warm",
+   "music": "sad",
+   "cast": {
+    "shui": {
+     "x": 2,
+     "pose": "chair"
+    }
+   },
+   "beats": [
+    {
+     "k": "beat",
+     "d": 2
+    },
+    {
+     "k": "say",
+     "who": "shui",
+     "zh": "阿珠。我回來了。今天沒有下雨。",
+     "en": "A-Zhu. I'm home. No rain today.",
+     "mood": "happy",
+     "look": "right"
+    },
+    {
+     "k": "say",
+     "who": "shui",
+     "zh": "有一個檢察官打來。人很客氣。",
+     "en": "A prosecutor rang. Such a polite young man.",
+     "mood": "happy"
+    },
+    {
+     "k": "say",
+     "who": "shui",
+     "zh": "他還聽我講妳的事。講好久。",
+     "en": "He even listened to me talk about you. For ages.",
+     "mood": "happy"
+    },
+    {
+     "k": "insert",
+     "type": "umbrella",
+     "title": "門邊",
+     "lines": [
+      "傘放回原位",
+      "沒有打開"
+     ]
+    },
+    {
+     "k": "say",
+     "who": "shui",
+     "zh": "錢我先借給國家。妳不要罵我喔。",
+     "en": "I've lent the money to the government for a bit. Don't scold me.",
+     "mood": "worried"
+    },
+    {
+     "k": "say",
+     "who": "shui",
+     "zh": "他說辦完會還。我有抄在日曆上。",
+     "en": "He said it comes back when it's over. I wrote it on the calendar.",
+     "mood": "neutral"
+    },
+    {
+     "k": "beat",
+     "d": 2
+    },
+    {
+     "k": "say",
+     "who": "shui",
+     "zh": "明天我去買茶葉。買好一點的。",
+     "en": "Tomorrow I'll buy tea. The good kind.",
+     "mood": "happy"
+    },
+    {
+     "k": "say",
+     "who": "shui",
+     "zh": "人家檢察官要來，不能太寒酸。",
+     "en": "A prosecutor is coming. We can't look shabby.",
+     "mood": "happy",
+     "look": "front"
+    },
+    {
+     "k": "say",
+     "who": "shui",
+     "zh": "茶杯要洗兩個。很久沒洗兩個了。",
+     "en": "Two cups to wash. It's been a while since I washed two.",
+     "mood": "neutral",
+     "look": "down"
+    },
+    {
+     "k": "beat",
+     "d": 3.5
+    }
+   ]
+  },
+  {
+   "set": "dorm",
+   "light": "cold",
+   "music": "none",
+   "cast": {
+    "yun": {
+     "x": 2,
+     "pose": "desk"
+    },
+    "kai": {
+     "x": 4
+    }
+   },
+   "beats": [
+    {
+     "k": "insert",
+     "type": "noodles",
+     "title": "獎金晚餐",
+     "lines": [
+      "雞腿便當　三個",
+      "沒有泡麵"
+     ]
+    },
+    {
+     "k": "enter",
+     "who": "hao",
+     "x": 5,
+     "from": "right"
+    },
+    {
+     "k": "say",
+     "who": "yun",
+     "zh": "雞腿耶！凱哥你才第三天，好厲害！",
+     "en": "Chicken legs! Kai, it's only your third day. You're amazing!",
+     "mood": "happy",
+     "g": "open"
+    },
+    {
+     "k": "beat",
+     "d": 2,
+     "mood": {
+      "kai": "sad"
+     }
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "小芸。妳先吃。",
+     "en": "Yun. You go ahead and eat.",
+     "mood": "neutral"
+    },
+    {
+     "k": "say",
+     "who": "yun",
+     "zh": "你怎麼不吃？涼了皮會軟掉。",
+     "en": "Why aren't you eating? The skin goes soft when it's cold.",
+     "mood": "worried"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "他問我吃飽沒。",
+     "en": "He asked if I'd eaten.",
+     "mood": "sad",
+     "look": "down"
+    },
+    {
+     "k": "say",
+     "who": "yun",
+     "zh": "誰問你？",
+     "en": "Who asked?",
+     "mood": "surprised"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "我拿了他五十萬。他問我吃飽沒。",
+     "en": "I took his half million. And he asked me if I'd eaten.",
+     "mood": "sad"
+    },
+    {
+     "k": "beat",
+     "d": 2.5,
+     "mood": {
+      "yun": "sad",
+      "hao": "sad"
+     }
+    },
+    {
+     "k": "say",
+     "who": "yun",
+     "zh": "……我第一次，三天吃不下。",
+     "en": "...My first time, I couldn't eat for three days.",
+     "mood": "sad",
+     "look": "down"
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "我第一次吐了。後來就學會加蛋。",
+     "en": "I threw up, my first time. Then I learned to add an egg.",
+     "mood": "neutral"
+    },
+    {
+     "k": "beat",
+     "d": 1.5
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "外面是不是在下雨？",
+     "en": "Is it raining outside?",
+     "mood": "worried"
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "沒有啊。今天大太陽。",
+     "en": "No. Blazing sun today.",
+     "mood": "neutral"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "那就好。",
+     "en": "Good. That's good.",
+     "mood": "neutral"
+    },
+    {
+     "k": "beat",
+     "d": 1.5,
+     "mood": {
+      "kai": "sad"
+     }
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "他有帶傘。",
+     "en": "He took the umbrella.",
+     "mood": "sad",
+     "look": "down"
+    },
+    {
+     "k": "beat",
+     "d": 3
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "檢察官不會在電話裡收錢。",
+     "en": "A prosecutor never takes money over the phone.",
+     "mood": "neutral",
+     "look": "front"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "世界上也沒有監管帳戶這種東西。",
+     "en": "And there is no such thing as a supervised account.",
+     "mood": "neutral",
+     "look": "front"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "那天我就知道。我還是唸完了。",
+     "en": "I knew that then. I read it through anyway.",
+     "mood": "sad",
+     "look": "front"
+    },
+    {
+     "k": "beat",
+     "d": 1.5
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "便當我沒有吃。雞腿是阿豪吃的。",
+     "en": "I didn't eat the dinner. Hao had my chicken leg.",
+     "mood": "neutral",
+     "look": "front"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "他一邊吃，一邊罵我。",
+     "en": "He swore at me the whole time he ate it.",
+     "mood": "neutral",
+     "look": "front"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "三點十二分。我到現在都記得。",
+     "en": "Twelve past three. I still remember.",
+     "mood": "sad",
+     "look": "down"
+    },
+    {
+     "k": "beat",
+     "d": 2
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1052 @@
+{
+ "n": 6,
+ "title": "三秒鐘",
+ "title_en": "Three Seconds",
+ "scenes": [
+  {
+   "set": "booths",
+   "light": "cold",
+   "music": "sneaky",
+   "cast": {
+    "kai": {
+     "x": 2
+    },
+    "hao": {
+     "x": 4
+    }
+   },
+   "beats": [
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "沈警官，接完阿嬤那通電話以後，",
+     "en": "Officer Shen, after that call with the old lady,",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "我每唸一句台詞，耳朵裡都有人喊卡。",
+     "en": "every line I read, someone in my ear shouted 'Cut!'",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "你今天怎麼了？檢察官唸得像在唸悼詞。",
+     "en": "What's with you today? Your prosecutor sounds like a eulogy.",
+     "mood": "happy"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "我喉嚨卡卡的。",
+     "en": "Something's stuck in my throat.",
+     "mood": "worried"
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "卡卡的？泡麵湯喝一口，什麼都通。",
+     "en": "Stuck? One sip of noodle soup clears anything.",
+     "mood": "happy"
+    },
+    {
+     "k": "insert",
+     "type": "noodles",
+     "title": "阿豪的早餐",
+     "lines": [
+      "連續第四十一碗",
+      "牛肉在包裝上"
+     ],
+     "who": "hao",
+     "zh": "牛肉只印在包裝上，跟我們的薪水一樣。",
+     "en": "The beef is only printed on the lid. Same as our salary."
+    },
+    {
+     "k": "enter",
+     "who": "yun",
+     "x": 5,
+     "from": "right"
+    },
+    {
+     "k": "say",
+     "who": "yun",
+     "zh": "導演叫大家集合。他說有新同事。",
+     "en": "The director wants everyone. He says there's a new colleague.",
+     "mood": "worried"
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "新同事？太好了，終於有人比我菜。",
+     "en": "A new colleague? Great. Finally someone below me.",
+     "mood": "happy"
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "各位早，辛苦了。",
+     "en": "Good morning, everyone. Thank you for your hard work.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "今天介紹一位新演員。它不用休息。",
+     "en": "Meet our new actor today. It does not need to rest.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "insert",
+     "type": "paper",
+     "title": "新進演員資料",
+     "lines": [
+      "姓名：無",
+      "薪水：零",
+      "喉嚨：不會啞",
+      "良心：未安裝"
+     ],
+     "who": "kai",
+     "zh": "一台機器，比阿豪的泡麵箱還小。",
+     "en": "A machine. Smaller than Hao's carton of noodles.",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "只要三秒鐘的聲音，它就學會一個人。",
+     "en": "Three seconds of a voice, and it has learned a person.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "請每一位，對它唸一句：媽，是我。",
+     "en": "Each of you, please read it one line: 'Mum, it's me.'",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "就這句？這句我熟，我演過兩百次。",
+     "en": "That one? I know it. I've played it two hundred times.",
+     "mood": "happy"
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "這次不要演。用你自己的。",
+     "en": "Don't act this time. Use your own.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "move",
+     "who": "hao",
+     "x": 3
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "媽，是我。",
+     "en": "Mum, it's me.",
+     "mood": "neutral",
+     "look": "front"
+    },
+    {
+     "k": "beat",
+     "d": 1.5,
+     "mood": {
+      "hao": "sad"
+     }
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "我媽三年不接我電話了。",
+     "en": "My mum hasn't picked up my calls in three years.",
+     "mood": "sad"
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "換它打，搞不好她會接。",
+     "en": "If that thing calls, she might actually answer.",
+     "mood": "happy"
+    },
+    {
+     "k": "move",
+     "who": "hao",
+     "x": 1
+    },
+    {
+     "k": "move",
+     "who": "yun",
+     "x": 3
+    },
+    {
+     "k": "say",
+     "who": "yun",
+     "zh": "媽，是我。",
+     "en": "Mum, it's me.",
+     "mood": "sad",
+     "look": "front"
+    },
+    {
+     "k": "beat",
+     "d": 1.2,
+     "mood": {
+      "yun": "sad"
+     }
+    },
+    {
+     "k": "say",
+     "who": "yun",
+     "zh": "我每個禮拜都傳訊息，說我在國外很好。",
+     "en": "Every week I text her that I'm doing great abroad.",
+     "mood": "sad"
+    },
+    {
+     "k": "say",
+     "who": "yun",
+     "zh": "字是他們打的。現在連聲音也不用我了。",
+     "en": "They type the words. Now they don't need my voice either.",
+     "mood": "sad"
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "小芸老師，妳媽媽聽到會很高興的。",
+     "en": "Teacher Yun, your mother will be so happy to hear you.",
+     "mood": "happy",
+     "off": true
+    },
+    {
+     "k": "beat",
+     "d": 1.5,
+     "mood": {
+      "yun": "worried",
+      "kai": "worried"
+     }
+    },
+    {
+     "k": "move",
+     "who": "yun",
+     "x": 5
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "陳老師，換你。",
+     "en": "Teacher Chen. Your turn.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "move",
+     "who": "kai",
+     "x": 3
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "媽您好，是我，很高興為您服務。",
+     "en": "Hello Mum, it's me, how may I help you today?",
+     "mood": "happy",
+     "mask": "service"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "媽，是我，這裡是地檢署。",
+     "en": "Mum, it's me. This is the prosecutor's office.",
+     "mood": "firm",
+     "mask": "lawyer"
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "他在拖時間。這招我教的。",
+     "en": "He's stalling. I taught him that.",
+     "mood": "happy"
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "陳老師。",
+     "en": "Teacher Chen.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "beat",
+     "d": 1.5,
+     "mood": {
+      "kai": "worried"
+     }
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "用你自己的聲音。你還記得是哪一個嗎？",
+     "en": "Use your own voice. Do you still remember which one it is?",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "beat",
+     "d": 2.0,
+     "mood": {
+      "kai": "sad"
+     }
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "……媽，是我。",
+     "en": "...Mum, it's me.",
+     "mood": "sad",
+     "look": "front"
+    },
+    {
+     "k": "insert",
+     "type": "paper",
+     "title": "錄音中",
+     "lines": [
+      "一",
+      "二",
+      "三"
+     ]
+    },
+    {
+     "k": "say",
+     "who": "machine",
+     "zh": "媽，是我。",
+     "en": "Mum, it's me.",
+     "mood": "sad",
+     "off": true
+    },
+    {
+     "k": "beat",
+     "d": 1.5,
+     "mood": {
+      "kai": "surprised",
+      "hao": "surprised",
+      "yun": "worried"
+     }
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "哇靠。連你吸鼻子的聲音都有。",
+     "en": "Whoa. It even has your little sniff.",
+     "mood": "surprised"
+    },
+    {
+     "k": "say",
+     "who": "machine",
+     "zh": "媽，我一切都很好，妳不用擔心。",
+     "en": "Mum, everything is fine. Don't you worry.",
+     "mood": "happy",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "這一句我沒有唸。",
+     "en": "I never read that line.",
+     "mood": "worried"
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "不用唸。它現在會自己說了。",
+     "en": "You don't need to. It can say things by itself now.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "而且說得比你孝順。",
+     "en": "And it sounds like a better son than you.",
+     "mood": "neutral"
+    },
+    {
+     "k": "beat",
+     "d": 1.0
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "導演，它什麼都會說，那我們要幹嘛？",
+     "en": "Director, if it can say everything, what are we for?",
+     "mood": "worried"
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "阿豪老師問得好。劇團永遠需要人。",
+     "en": "Good question, Teacher Hao. A troupe always needs people.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "海外的舞台，就很缺人。",
+     "en": "The overseas stage, for one, is very short of people.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "beat",
+     "d": 1.8,
+     "mood": {
+      "yun": "worried",
+      "hao": "worried"
+     }
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "陳老師留下。下午有場大戲，你當提詞。",
+     "en": "Teacher Chen, stay. There's a big show this afternoon. You'll prompt.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "exit",
+     "who": "yun",
+     "to": "right"
+    },
+    {
+     "k": "exit",
+     "who": "hao",
+     "to": "left"
+    }
+   ]
+  },
+  {
+   "set": "backstage",
+   "light": "night",
+   "music": "none",
+   "cast": {
+    "hao": {
+     "x": 2
+    },
+    "yun": {
+     "x": 4
+    }
+   },
+   "beats": [
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "吃麵。",
+     "en": "Eat your noodles.",
+     "mood": "neutral"
+    },
+    {
+     "k": "say",
+     "who": "yun",
+     "zh": "海外舞台。他上次也是這樣跟我說的。",
+     "en": "The overseas stage. That's what he told me last time.",
+     "mood": "worried"
+    },
+    {
+     "k": "say",
+     "who": "yun",
+     "zh": "聽說那邊的門，是從外面鎖的。",
+     "en": "I hear the doors over there lock from the outside.",
+     "mood": "sad"
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "我欠的那筆，本來再唸半年就還清。",
+     "en": "My debt. Six more months of reading and I'd have been clear.",
+     "mood": "neutral"
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "現在機器唸，債還是我的。很公平吧？",
+     "en": "Now the machine reads and I keep the debt. Fair, right?",
+     "mood": "happy"
+    },
+    {
+     "k": "enter",
+     "who": "kai",
+     "x": 3,
+     "from": "right"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "昨天有個阿嬤，把我整本劇本都改了。",
+     "en": "Yesterday an old lady rewrote my entire script.",
+     "mood": "neutral"
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "被觀眾改劇本？你有沒有專業啊？",
+     "en": "Rewritten by the audience? Where's your professionalism?",
+     "mood": "surprised"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "她還教我三招。停，查，問。",
+     "en": "She taught me three moves, too. Stop. Look it up. Ask.",
+     "mood": "neutral"
+    },
+    {
+     "k": "say",
+     "who": "yun",
+     "zh": "問誰？",
+     "en": "Ask who?",
+     "mood": "neutral"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "……一六五。",
+     "en": "...One-six-five.",
+     "mood": "worried"
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "你在詐騙集團後台，背反詐騙專線？",
+     "en": "You're reciting the anti-fraud hotline. Backstage. At a scam ring.",
+     "mood": "surprised"
+    },
+    {
+     "k": "say",
+     "who": "hao",
+     "zh": "小聲一點，面具會聽到。",
+     "en": "Keep it down. The masks have ears.",
+     "mood": "worried"
+    },
+    {
+     "k": "beat",
+     "d": 1.2
+    },
+    {
+     "k": "say",
+     "who": "yun",
+     "zh": "那你敢打嗎？",
+     "en": "So would you dare call it?",
+     "mood": "firm"
+    },
+    {
+     "k": "beat",
+     "d": 2.2,
+     "mood": {
+      "kai": "sad"
+     }
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "我不敢。",
+     "en": "No. I wouldn't.",
+     "mood": "sad",
+     "look": "down"
+    },
+    {
+     "k": "say",
+     "who": "yun",
+     "zh": "至少這句是真的。這裡很久沒聽到了。",
+     "en": "At least that one's true. Haven't heard a true one here in ages.",
+     "mood": "neutral"
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "陳老師，不好意思，三點了。",
+     "en": "Teacher Chen, so sorry. It's three o'clock.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "exit",
+     "who": "kai",
+     "to": "right"
+    },
+    {
+     "k": "beat",
+     "d": 1.0,
+     "mood": {
+      "hao": "worried",
+      "yun": "worried"
+     }
+    }
+   ]
+  },
+  {
+   "set": "control",
+   "light": "red",
+   "music": "tense",
+   "cast": {
+    "kai": {
+     "x": 4
+    }
+   },
+   "beats": [
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "這位觀眾叫志豪，是公司的會計。",
+     "en": "This audience member is Zhi-Hao. A company accountant.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "等一下他要跟五位主管開視訊會議。",
+     "en": "In a moment he joins a video meeting with five executives.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "五位都是我們的。臉是，聲音也是。",
+     "en": "All five are ours. The faces, and the voices.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "那我要提什麼詞？",
+     "en": "Then what do I prompt?",
+     "mood": "worried"
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "都不用。你只要看，看你以前有多慢。",
+     "en": "Nothing. Just watch, and see how slow you used to be.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "split",
+     "other": "office",
+     "who2": "zhihao"
+    },
+    {
+     "k": "chat",
+     "title": "緊急會議（6人）",
+     "msgs": [
+      [
+       "them",
+       "林總：大家都到了嗎"
+      ],
+      [
+       "them",
+       "財務長：到"
+      ],
+      [
+       "them",
+       "法務長：到"
+      ],
+      [
+       "me",
+       "志豪：到"
+      ]
+     ],
+     "who": "zhihao",
+     "zh": "禮拜五下午四點，開緊急會議？",
+     "en": "An emergency meeting, four o'clock on a Friday?"
+    },
+    {
+     "k": "say",
+     "who": "machine",
+     "zh": "志豪，這是機密併購，只有我們六個人知道。",
+     "en": "Zhi-Hao, this is a secret acquisition. Only the six of us know.",
+     "mood": "firm",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "zhihao",
+     "zh": "林總，妳今天聲音好清楚，平常都斷斷續續。",
+     "en": "Ms Lin, you sound so clear today. Usually you keep cutting out.",
+     "mood": "surprised"
+    },
+    {
+     "k": "say",
+     "who": "machine",
+     "zh": "五點以前，匯兩千五百萬到這個帳戶。",
+     "en": "Before five, wire twenty-five million to this account.",
+     "mood": "firm",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "這顆是「急」。",
+     "en": "That's the 'hurry' button.",
+     "mood": "neutral",
+     "look": "front"
+    },
+    {
+     "k": "say",
+     "who": "zhihao",
+     "zh": "兩千五百萬？這要跑簽呈，還要兩顆章。",
+     "en": "Twenty-five million? That needs a sign-off and two stamps.",
+     "mood": "worried"
+    },
+    {
+     "k": "say",
+     "who": "machine",
+     "zh": "來不及了。案子丟了，是你要負責嗎？",
+     "en": "No time. If we lose the deal, will you answer for it?",
+     "mood": "firm",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "再來是「怕」。",
+     "en": "And now 'fear'.",
+     "mood": "worried",
+     "look": "front"
+    },
+    {
+     "k": "say",
+     "who": "zhihao",
+     "zh": "財務長，您也同意嗎？",
+     "en": "Sir, does the CFO agree as well?",
+     "mood": "worried"
+    },
+    {
+     "k": "say",
+     "who": "machine",
+     "zh": "同意。志豪，大家都在看你。",
+     "en": "Agreed. Zhi-Hao, everyone is looking at you.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "insert",
+     "type": "phone",
+     "title": "會議畫面",
+     "lines": [
+      "林總：點頭",
+      "財務長：點頭",
+      "法務長：點頭",
+      "人資長：點頭",
+      "全部在同一秒"
+     ],
+     "who": "zhihao",
+     "zh": "五個人一起點頭。我們公司哪有這麼團結？",
+     "en": "Five people nodding together. Since when is this company so united?"
+    },
+    {
+     "k": "say",
+     "who": "zhihao",
+     "zh": "好……我開網銀。帳號再唸一次。",
+     "en": "All right... opening the bank page. Read me the account again.",
+     "mood": "worried"
+    },
+    {
+     "k": "beat",
+     "d": 1.5,
+     "mood": {
+      "kai": "worried",
+      "zhihao": "worried"
+     }
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "不要按。拜託，不要按。",
+     "en": "Don't press it. Please. Don't press it.",
+     "mood": "worried"
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "陳老師，你在跟誰說話？",
+     "en": "Teacher Chen, who are you talking to?",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "我在……加油。幫機器加油。",
+     "en": "I'm... cheering. Cheering for the machine.",
+     "mood": "worried"
+    },
+    {
+     "k": "beat",
+     "d": 1.0
+    },
+    {
+     "k": "say",
+     "who": "zhihao",
+     "zh": "等一下。林總，妳今天沒有唸我的領帶。",
+     "en": "Hold on. Ms Lin, you haven't said a word about my tie today.",
+     "mood": "neutral",
+     "g": "chest"
+    },
+    {
+     "k": "say",
+     "who": "machine",
+     "zh": "……你的領帶很好看。",
+     "en": "...Your tie looks very nice.",
+     "mood": "happy",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "zhihao",
+     "zh": "妳每次開會都說它醜。說了六年。",
+     "en": "You call it ugly at every meeting. For six years.",
+     "mood": "firm"
+    },
+    {
+     "k": "say",
+     "who": "machine",
+     "zh": "志豪，時間不多了，請你專心。",
+     "en": "Zhi-Hao, we're short on time. Please focus.",
+     "mood": "firm",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "zhihao",
+     "zh": "公司規定，超過一千萬要回撥確認。",
+     "en": "Company rule: anything over ten million gets a call-back.",
+     "mood": "firm"
+    },
+    {
+     "k": "say",
+     "who": "zhihao",
+     "zh": "這一條，是林總妳自己訂的。",
+     "en": "You wrote that rule yourself, Ms Lin.",
+     "mood": "firm",
+     "g": "point"
+    },
+    {
+     "k": "say",
+     "who": "machine",
+     "zh": "這次例外。這是機密，不要打給任何人。",
+     "en": "This is an exception. It's secret. Do not call anyone.",
+     "mood": "firm",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "zhihao",
+     "zh": "上次一封包裹簡訊，差點騙走我的卡號。",
+     "en": "Last time a parcel text nearly got my card number.",
+     "mood": "neutral"
+    },
+    {
+     "k": "say",
+     "who": "zhihao",
+     "zh": "從此我只打我本來就有的電話。",
+     "en": "Since then I only call the numbers I already have.",
+     "mood": "firm"
+    },
+    {
+     "k": "insert",
+     "type": "phone",
+     "title": "通訊錄",
+     "lines": [
+      "林總（手機）",
+      "撥號中……"
+     ]
+    },
+    {
+     "k": "say",
+     "who": "zhihao",
+     "zh": "林總？妳在哪裡？……牙醫？",
+     "en": "Ms Lin? Where are you? ...The dentist?",
+     "mood": "surprised",
+     "phone": true
+    },
+    {
+     "k": "say",
+     "who": "zhihao",
+     "zh": "妳嘴巴張著？那螢幕上講話的是誰？",
+     "en": "Your mouth is wide open? Then who's talking on my screen?",
+     "mood": "surprised",
+     "phone": true
+    },
+    {
+     "k": "beat",
+     "d": 1.5,
+     "mood": {
+      "kai": "happy",
+      "zhihao": "firm"
+     }
+    },
+    {
+     "k": "say",
+     "who": "zhihao",
+     "zh": "各位，真的林總在洗牙。散會。",
+     "en": "Everyone, the real Ms Lin is having her teeth cleaned. Adjourned.",
+     "mood": "firm"
+    },
+    {
+     "k": "say",
+     "who": "machine",
+     "zh": "大家都在看你。大家都在看你。",
+     "en": "Everyone is looking at you. Everyone is looking at you.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "zhihao",
+     "zh": "我截圖了。先報資安，再打一六五。",
+     "en": "Screenshots taken. IT security first, then I'm calling 165.",
+     "mood": "firm"
+    },
+    {
+     "k": "say",
+     "who": "zhihao",
+     "zh": "還有，我的領帶不醜。",
+     "en": "Also, my tie is not ugly.",
+     "mood": "firm",
+     "g": "chest"
+    },
+    {
+     "k": "unsplit"
+    },
+    {
+     "k": "beat",
+     "d": 1.2,
+     "mood": {
+      "kai": "happy"
+     }
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "……卡。",
+     "en": "...Cut.",
+     "mood": "happy",
+     "look": "front"
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "陳老師，你剛剛說什麼？",
+     "en": "Teacher Chen, what did you just say?",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "我說，卡住了。機器卡住了。",
+     "en": "I said it's stuck. The machine got stuck.",
+     "mood": "worried"
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "機器不會卡。人才會。",
+     "en": "Machines don't get stuck. People do.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "沒關係。十個裡有一個會回撥，",
+     "en": "Never mind. One in ten will call back.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "我們就去找另外九個。",
+     "en": "So we go and find the other nine.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "beat",
+     "d": 1.5,
+     "mood": {
+      "kai": "sad"
+     }
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "那天下午，戲院的鈴沒有響。",
+     "en": "That afternoon the theatre bell did not ring.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "我第一次覺得，安靜很好聽。",
+     "en": "For the first time, I thought silence sounded lovely.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "回去休息吧。明天有一本新劇本。",
+     "en": "Go and rest. Tomorrow there's a new script.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "新的？我們不是只有十本嗎？",
+     "en": "A new one? Don't we only have ten?",
+     "mood": "surprised"
+    },
+    {
+     "k": "say",
+     "who": "director",
+     "zh": "第十一本。這一本不用你唸，它自己來。",
+     "en": "The eleventh. You needn't read this one. It will do it itself.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "beat",
+     "d": 2.0,
+     "mood": {
+      "kai": "worried"
+     }
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "我還以為，不用我唸，是好消息。",
+     "en": "And I thought not having to read was good news.",
+     "mood": "sad",
+     "off": true
+    }
+   ]
+  }
+ ]
+}

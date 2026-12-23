@@ -1,0 +1,785 @@
+{
+ "n": 10,
+ "title": "散場",
+ "title_en": "Curtain",
+ "scenes": [
+  {
+   "set": "stage",
+   "light": "dawn",
+   "music": "none",
+   "cast": {},
+   "beats": [
+    {
+     "k": "insert",
+     "type": "paper",
+     "title": "判決",
+     "lines": [
+      "陳凱　有罪",
+      "自首　減輕其刑",
+      "應賠償被害人"
+     ],
+     "who": "kai",
+     "zh": "法官沒有說沒事。沈警官沒有騙我。",
+     "en": "The judge did not say it was nothing. Officer Shen hadn't lied.",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "我進去了一陣子。出來那天沒有下雨。",
+     "en": "I was inside for a while. The day I came out, it didn't rain.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "chat",
+     "title": "媽",
+     "msgs": [
+      [
+       "me",
+       "媽，是我"
+      ],
+      [
+       "me",
+       "這次字是我自己打的"
+      ],
+      [
+       "them",
+       "妳小學哪一年換的牙"
+      ],
+      [
+       "me",
+       "二年級。妳還考我喔"
+      ]
+     ],
+     "off": true,
+     "who": "kai",
+     "zh": "小芸回家了。她媽媽現在都先考試。",
+     "en": "Xiao-Yun went home. Her mother sets an exam first these days."
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "阿豪還在裡面。他寫信來，只有一行。",
+     "en": "Hao is still inside. He wrote me a letter. One line.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "insert",
+     "type": "paper",
+     "title": "阿豪的信",
+     "lines": [
+      "這裡三餐都是飯。",
+      "我有點想念麵。",
+      "不要告訴別人。"
+     ]
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "導演判得比我們都重。",
+     "en": "The director got a heavier sentence than any of us.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "聽說宣判那天，他跟法官說不好意思。",
+     "en": "I hear that on the day, he told the judge he was terribly sorry.",
+     "mood": "neutral",
+     "off": true
+    }
+   ]
+  },
+  {
+   "set": "tailor",
+   "light": "warm",
+   "music": "warm",
+   "cast": {
+    "mom": {
+     "x": 2,
+     "pose": "desk"
+    }
+   },
+   "beats": [
+    {
+     "k": "enter",
+     "who": "kai",
+     "x": 4,
+     "from": "right"
+    },
+    {
+     "k": "insert",
+     "type": "bucket",
+     "title": "裁縫店的水桶",
+     "lines": [
+      "乾的",
+      "屋頂修好了",
+      "現在拿來種蔥"
+     ],
+     "who": "mom",
+     "zh": "下個月修。你講了三年，修了一個下午。",
+     "en": "'Next month.' Three years of saying it, one afternoon of doing it."
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "劇場肯用我了。拉布幕，月薪兩萬八。",
+     "en": "A theatre has taken me on. Pulling curtains. 28,000 a month.",
+     "mood": "neutral"
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "誰付你薪水？",
+     "en": "Who pays your salary?",
+     "mood": "neutral"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "劇團。有統編，有勞保，沒有要我密碼。",
+     "en": "The company. Tax number, labour insurance, and nobody asked for my PIN.",
+     "mood": "happy"
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "嗯。衣服拿來，領口那顆鬆了。",
+     "en": "Mm. Give me the shirt. The collar button's loose.",
+     "mood": "neutral"
+    },
+    {
+     "k": "move",
+     "who": "kai",
+     "x": 3
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "這個針孔。",
+     "en": "This needle.",
+     "mood": "worried",
+     "look": "down"
+    },
+    {
+     "k": "beat",
+     "d": 2.0,
+     "mood": {
+      "mom": "worried"
+     }
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "我來穿。",
+     "en": "Let me thread it.",
+     "mood": "neutral"
+    },
+    {
+     "k": "beat",
+     "d": 2.5,
+     "mood": {
+      "kai": "neutral",
+      "mom": "sad"
+     }
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "針孔沒有變小。是我眼睛。",
+     "en": "The eye of the needle never got smaller. It's my eyes.",
+     "mood": "sad"
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "以後線都你穿。",
+     "en": "You thread them from now on.",
+     "mood": "neutral"
+    },
+    {
+     "k": "insert",
+     "type": "button",
+     "title": "領口",
+     "lines": [
+      "白扣子",
+      "縫好了"
+     ]
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "白的我買了一整盒。夠用到你六十歲。",
+     "en": "I bought a whole box of white ones. Enough till you're sixty.",
+     "mood": "neutral"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "那妳手上怎麼還有一顆紅的？",
+     "en": "Then why is there still a red one in your hand?",
+     "mood": "surprised"
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "這次不是用完。這次是我要的。",
+     "en": "This time I haven't run out. This time I want to.",
+     "mood": "firm"
+    },
+    {
+     "k": "insert",
+     "type": "button",
+     "title": "第二顆",
+     "lines": [
+      "紅的",
+      "縫在外面"
+     ]
+    },
+    {
+     "k": "beat",
+     "d": 2.0,
+     "mood": {
+      "kai": "sad",
+      "mom": "neutral"
+     }
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "以後你打電話來，我都先問扣子。",
+     "en": "From now on when you ring, I ask about the button first.",
+     "mood": "neutral"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "每一次？",
+     "en": "Every time?",
+     "mood": "surprised"
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "每一次。答對了，我再開始罵你。",
+     "en": "Every time. Get it right, and then I start scolding you.",
+     "mood": "happy"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "媽，那本存摺妳要收好。",
+     "en": "Mum, keep that passbook somewhere safe.",
+     "mood": "worried"
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "換地方藏了。你不要問，我也不會講。",
+     "en": "I've moved it. Don't ask. I won't tell.",
+     "mood": "neutral"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "連我也不講？",
+     "en": "Not even me?",
+     "mood": "surprised"
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "你的聲音，現在太多人會了。",
+     "en": "Too many people can do your voice these days.",
+     "mood": "neutral"
+    },
+    {
+     "k": "beat",
+     "d": 1.5,
+     "mood": {
+      "kai": "sad",
+      "mom": "happy"
+     }
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "吃飯。",
+     "en": "Dinner.",
+     "mood": "firm"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "妳煮什麼？",
+     "en": "What did you make?",
+     "mood": "neutral"
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "泡麵。",
+     "en": "Instant noodles.",
+     "mood": "neutral"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "妳不是說泡麵不算——",
+     "en": "Didn't you say instant noodles are not a—",
+     "mood": "surprised"
+    },
+    {
+     "k": "say",
+     "who": "mom",
+     "zh": "加蛋，加青菜，兩個人吃。這樣算。",
+     "en": "With an egg, with greens, and two people eating. That counts.",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "set": "street",
+   "light": "day",
+   "music": "sad",
+   "cast": {
+    "shui": {
+     "x": 2
+    }
+   },
+   "beats": [
+    {
+     "k": "enter",
+     "who": "kai",
+     "x": 4,
+     "from": "right"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "每個月五號，我去還錢。",
+     "en": "On the fifth of every month, I go and pay.",
+     "mood": "neutral",
+     "off": true
+    },
+    {
+     "k": "insert",
+     "type": "passbook",
+     "title": "還款紀錄",
+     "lines": [
+      "第七個月　八千",
+      "累計　五萬六",
+      "還有　四十四萬四"
+     ]
+    },
+    {
+     "k": "say",
+     "who": "shui",
+     "zh": "我點一下。你不要誤會，我現在都點。",
+     "en": "I'll count it. Don't take it wrong. I count everything now.",
+     "mood": "neutral"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "應該的。",
+     "en": "As you should.",
+     "mood": "sad"
+    },
+    {
+     "k": "beat",
+     "d": 1.8
+    },
+    {
+     "k": "say",
+     "who": "shui",
+     "zh": "要下雨了。",
+     "en": "It's going to rain.",
+     "mood": "neutral",
+     "look": "front"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "李伯伯，你的傘——",
+     "en": "Mr Li, your umbrella—",
+     "mood": "worried"
+    },
+    {
+     "k": "say",
+     "who": "shui",
+     "zh": "你拿。",
+     "en": "You carry it.",
+     "mood": "neutral"
+    },
+    {
+     "k": "beat",
+     "d": 2.5,
+     "mood": {
+      "kai": "surprised"
+     }
+    },
+    {
+     "k": "move",
+     "who": "kai",
+     "x": 3
+    },
+    {
+     "k": "insert",
+     "type": "umbrella",
+     "title": "阿珠的傘",
+     "lines": [
+      "黑色　很大支",
+      "歪了一根傘骨",
+      "沒有打開"
+     ],
+     "who": "shui",
+     "zh": "不要開。拿著就好。歪的那根不要碰。",
+     "en": "Don't open it. Just hold it. And leave the bent rib alone."
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "我送你到巷口。",
+     "en": "I'll walk you to the corner.",
+     "mood": "neutral"
+    },
+    {
+     "k": "say",
+     "who": "shui",
+     "zh": "到巷口就好。",
+     "en": "To the corner. No further.",
+     "mood": "firm"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "那茶……",
+     "en": "And the tea...",
+     "mood": "worried"
+    },
+    {
+     "k": "say",
+     "who": "shui",
+     "zh": "茶還沒有。",
+     "en": "Not tea. Not yet.",
+     "mood": "neutral"
+    },
+    {
+     "k": "beat",
+     "d": 2.0,
+     "mood": {
+      "kai": "sad"
+     }
+    },
+    {
+     "k": "say",
+     "who": "shui",
+     "zh": "你吃飽沒？",
+     "en": "Have you eaten?",
+     "mood": "neutral"
+    },
+    {
+     "k": "beat",
+     "d": 1.5,
+     "mood": {
+      "kai": "neutral"
+     }
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "……還沒。",
+     "en": "...Not yet.",
+     "mood": "sad"
+    },
+    {
+     "k": "say",
+     "who": "shui",
+     "zh": "嗯。這次有停一下。",
+     "en": "Mm. This time you stopped for a second.",
+     "mood": "neutral"
+    },
+    {
+     "k": "say",
+     "who": "shui",
+     "zh": "回去吃。下個月五號。",
+     "en": "Go home and eat. The fifth of next month.",
+     "mood": "neutral"
+    },
+    {
+     "k": "exit",
+     "who": "shui",
+     "to": "left"
+    },
+    {
+     "k": "beat",
+     "d": 2.0,
+     "mood": {
+      "kai": "sad"
+     }
+    }
+   ]
+  },
+  {
+   "set": "auditorium",
+   "light": "warm",
+   "music": "hope",
+   "cast": {
+    "granny": {
+     "x": 2
+    }
+   },
+   "beats": [
+    {
+     "k": "insert",
+     "type": "bell",
+     "title": "月光戲院　開演鈴",
+     "lines": [
+      "噹",
+      "噹",
+      "叩"
+     ],
+     "who": "granny",
+     "zh": "第三下還是啞的。不修，那是它的聲音。",
+     "en": "Third stroke's still dull. I won't fix it. That's its voice."
+    },
+    {
+     "k": "say",
+     "who": "granny",
+     "zh": "今天免錢，不對號，愛坐哪就坐哪。",
+     "en": "Free today, no seat numbers, sit wherever you like.",
+     "mood": "happy",
+     "look": "front"
+    },
+    {
+     "k": "say",
+     "who": "granny",
+     "zh": "手機不用關。有怪電話，開擴音大家聽。",
+     "en": "Leave your phones on. Odd call? Speaker on, we'll all listen.",
+     "mood": "happy",
+     "look": "front"
+    },
+    {
+     "k": "say",
+     "who": "guo",
+     "zh": "阿嬤，我跟我兒子講了。",
+     "en": "Granny, I told my son.",
+     "mood": "happy",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "guo",
+     "zh": "他說他也被騙過。兩次。都沒跟我講。",
+     "en": "He says he's been cheated too. Twice. And never told me.",
+     "mood": "surprised",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "lan",
+     "zh": "我先生說，招牌的錢算了，人沒事就好。",
+     "en": "My husband says forget the signboard money, so long as I'm all right.",
+     "mood": "happy",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "zhihao",
+     "zh": "林總現在開會，都先罵我的領帶。",
+     "en": "Ms Lin opens every meeting now by insulting my tie.",
+     "mood": "happy",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "zhihao",
+     "zh": "沒罵，我就不匯。這是我們的暗號。",
+     "en": "No insult, no transfer. It's our password.",
+     "mood": "happy",
+     "off": true
+    },
+    {
+     "k": "enter",
+     "who": "shui",
+     "x": 5,
+     "from": "right"
+    },
+    {
+     "k": "say",
+     "who": "granny",
+     "zh": "阿水，傘可以放門口，沒有人會拿。",
+     "en": "Shui, you can leave the umbrella at the door. Nobody will take it.",
+     "mood": "neutral"
+    },
+    {
+     "k": "say",
+     "who": "shui",
+     "zh": "我帶進來。放我旁邊那個位子。",
+     "en": "I'll bring it in. It goes on the seat beside mine.",
+     "mood": "neutral"
+    },
+    {
+     "k": "say",
+     "who": "granny",
+     "zh": "好。那個位子，今天不賣。",
+     "en": "Fine. That seat isn't for sale today.",
+     "mood": "happy"
+    },
+    {
+     "k": "exit",
+     "who": "shui",
+     "to": "left"
+    },
+    {
+     "k": "enter",
+     "who": "shen",
+     "x": 4,
+     "from": "right"
+    },
+    {
+     "k": "say",
+     "who": "granny",
+     "zh": "警官，今天辦案還是看戲？",
+     "en": "Officer. Working today, or watching?",
+     "mood": "neutral"
+    },
+    {
+     "k": "say",
+     "who": "shen",
+     "zh": "看戲。我自己買……喔，今天免錢。",
+     "en": "Watching. I bought my own... oh. It's free today.",
+     "mood": "happy"
+    },
+    {
+     "k": "say",
+     "who": "shen",
+     "zh": "拉布幕的那個，有準時嗎？",
+     "en": "The one on the curtain. Is he on time?",
+     "mood": "neutral"
+    },
+    {
+     "k": "say",
+     "who": "granny",
+     "zh": "早到一個小時。在後台吃便當，雞腿的。",
+     "en": "An hour early. Eating a lunchbox backstage. Chicken leg.",
+     "mood": "happy"
+    },
+    {
+     "k": "move",
+     "who": "granny",
+     "x": 1
+    },
+    {
+     "k": "say",
+     "who": "granny",
+     "zh": "好，燈要暗了。開演不能走動喔。",
+     "en": "Right, lights going down. No moving about once it starts.",
+     "mood": "firm",
+     "look": "front"
+    }
+   ]
+  },
+  {
+   "set": "stage",
+   "light": "spot",
+   "music": "none",
+   "cast": {},
+   "beats": [
+    {
+     "k": "enter",
+     "who": "kai",
+     "x": 3,
+     "from": "left"
+    },
+    {
+     "k": "beat",
+     "d": 2.0,
+     "mood": {
+      "kai": "neutral"
+     }
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "開演前，我先講一件事。很短。",
+     "en": "Before we start, one thing. It's short.",
+     "mood": "neutral",
+     "look": "front"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "那十本劇本，警察都收走了。",
+     "en": "The police took away all ten scripts.",
+     "mood": "neutral",
+     "look": "front"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "還會有人寫新的。寫得比我們好。",
+     "en": "Someone will write new ones. Better than ours were.",
+     "mood": "neutral",
+     "look": "front"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "電話響的時候，你手上也有一本。",
+     "en": "When the phone rings, there's a script in your hand as well.",
+     "mood": "neutral",
+     "look": "front"
+    },
+    {
+     "k": "insert",
+     "type": "script",
+     "title": "第十一本",
+     "lines": [
+      "（翻開）",
+      "一個字都沒有"
+     ]
+    },
+    {
+     "k": "beat",
+     "d": 1.5,
+     "mood": {
+      "kai": "happy"
+     }
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "這一本，你自己寫。",
+     "en": "This one, you write yourself.",
+     "mood": "happy",
+     "look": "front",
+     "g": "open"
+    },
+    {
+     "k": "beat",
+     "d": 2.5,
+     "mood": {
+      "kai": "neutral"
+     }
+    },
+    {
+     "k": "insert",
+     "type": "script",
+     "title": "",
+     "lines": [
+      "　"
+     ]
+    },
+    {
+     "k": "beat",
+     "d": 3.0
+    }
+   ]
+  }
+ ]
+}

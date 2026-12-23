@@ -1,0 +1,363 @@
+{
+ "n": 0,
+ "title": "序幕",
+ "title_en": "Prologue",
+ "scenes": [
+  {
+   "set": "stage",
+   "light": "dawn",
+   "music": "none",
+   "cast": {
+    "granny": {
+     "x": 3
+    }
+   },
+   "beats": [
+    {
+     "k": "beat",
+     "d": 2.5
+    },
+    {
+     "k": "say",
+     "who": "granny",
+     "zh": "四十年了，掃最多的還是瓜子殼。",
+     "en": "Forty years, and it's still mostly melon-seed shells.",
+     "mood": "neutral",
+     "look": "down"
+    },
+    {
+     "k": "say",
+     "who": "granny",
+     "zh": "戲院關了，瓜子殼倒是沒有少。",
+     "en": "The theatre closed. The shells didn't get the notice.",
+     "mood": "neutral"
+    },
+    {
+     "k": "move",
+     "who": "granny",
+     "x": 4
+    },
+    {
+     "k": "say",
+     "who": "granny",
+     "zh": "咦。今天掃到的不是瓜子。",
+     "en": "Hm. That's not a shell.",
+     "mood": "surprised",
+     "look": "down"
+    },
+    {
+     "k": "insert",
+     "type": "script",
+     "title": "地上的劇本",
+     "lines": [
+      "第一本　老師帶你飛",
+      "第二本　包裹卡關",
+      "……",
+      "第十本　幫你追回來"
+     ],
+     "who": "granny",
+     "zh": "一本、兩本……十本。誰把戲丟一地？",
+     "en": "One, two... ten. Who leaves ten plays on the floor?",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "granny",
+     "zh": "投資、包裹、談戀愛、媽是我……",
+     "en": "Investments, parcels, romance, 'Mum, it's me'...",
+     "mood": "neutral",
+     "look": "down"
+    },
+    {
+     "k": "say",
+     "who": "granny",
+     "zh": "這些戲我都接過電話。沒有一齣好看。",
+     "en": "I've had every one of these by phone. Not a good play among them.",
+     "mood": "firm"
+    },
+    {
+     "k": "say",
+     "who": "granny",
+     "zh": "字印得很漂亮，一個錯字都沒有。",
+     "en": "Nicely printed. Not one typo.",
+     "mood": "neutral",
+     "look": "down"
+    },
+    {
+     "k": "say",
+     "who": "granny",
+     "zh": "現在連壞人都這麼認真。",
+     "en": "Even the crooks are hard workers these days.",
+     "mood": "neutral"
+    },
+    {
+     "k": "beat",
+     "d": 1.2
+    },
+    {
+     "k": "insert",
+     "type": "script",
+     "title": "第十一本",
+     "lines": [
+      "（封面空白）"
+     ],
+     "who": "granny",
+     "zh": "還有第十一本。封面怎麼是空的？",
+     "en": "And an eleventh. Why is the cover blank?",
+     "off": true
+    },
+    {
+     "k": "say",
+     "who": "granny",
+     "zh": "沒寫名字的戲，最麻煩。",
+     "en": "A play with no name on it. Those are the worst.",
+     "mood": "worried"
+    },
+    {
+     "k": "beat",
+     "d": 2
+    }
+   ]
+  },
+  {
+   "set": "auditorium",
+   "light": "dawn",
+   "music": "sad",
+   "cast": {
+    "shen": {
+     "x": 4
+    },
+    "kai": {
+     "x": 3
+    }
+   },
+   "beats": [
+    {
+     "k": "beat",
+     "d": 2,
+     "mood": {
+      "kai": "worried"
+     }
+    },
+    {
+     "k": "say",
+     "who": "shen",
+     "zh": "陳先生。你電話裡說，要報案。",
+     "en": "Mr. Chen. On the phone you said you wanted to report something.",
+     "mood": "neutral"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "對。我要檢舉一個劇團。",
+     "en": "Yes. I want to report a theatre troupe.",
+     "mood": "worried"
+    },
+    {
+     "k": "say",
+     "who": "shen",
+     "zh": "劇團。我們這裡不收劇評喔。",
+     "en": "A troupe. We don't take theatre reviews, you know.",
+     "mood": "neutral"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "他們演得很好。所以才要檢舉。",
+     "en": "They're very good. That's why I'm reporting them.",
+     "mood": "worried"
+    },
+    {
+     "k": "beat",
+     "d": 1.5
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "我也在裡面。",
+     "en": "I was in it.",
+     "mood": "sad",
+     "look": "down"
+    },
+    {
+     "k": "beat",
+     "d": 2,
+     "mood": {
+      "shen": "neutral"
+     }
+    },
+    {
+     "k": "say",
+     "who": "shen",
+     "zh": "所以你是演員？",
+     "en": "You're an actor?",
+     "mood": "neutral"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "我是工作人員。穿黑衣服、拉布幕的。",
+     "en": "Crew. Black shirt. I pull the curtain.",
+     "mood": "neutral",
+     "g": "chest"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "後來，每一個角色都是我唸的。",
+     "en": "Then, later, I read every part.",
+     "mood": "sad"
+    },
+    {
+     "k": "say",
+     "who": "shen",
+     "zh": "為什麼約在這裡，不去派出所？",
+     "en": "Why here, and not the station?",
+     "mood": "neutral"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "因為事情是在這裡發生的。",
+     "en": "Because this is where it happened.",
+     "mood": "neutral"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "而且我怕一進派出所，就講不出來。",
+     "en": "And I was afraid at the station I'd lose my nerve.",
+     "mood": "worried"
+    },
+    {
+     "k": "say",
+     "who": "shen",
+     "zh": "在這裡講的，一樣算數。",
+     "en": "What you say here counts just the same.",
+     "mood": "firm"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "我知道。我就是要它算數。",
+     "en": "I know. I want it to count.",
+     "mood": "firm"
+    },
+    {
+     "k": "insert",
+     "type": "phone",
+     "title": "錄音中",
+     "lines": [
+      "００：００：０１"
+     ]
+    },
+    {
+     "k": "say",
+     "who": "shen",
+     "zh": "先講清楚。你說的每一句，對你自己都不利。",
+     "en": "To be clear: everything you tell me can go against you.",
+     "mood": "firm"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "我知道。朋友都叫我閉嘴。",
+     "en": "I know. My friends all told me to keep quiet.",
+     "mood": "neutral"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "我已經閉嘴很久了。",
+     "en": "I've kept quiet for a long time.",
+     "mood": "sad",
+     "look": "down"
+    },
+    {
+     "k": "beat",
+     "d": 1.5
+    },
+    {
+     "k": "say",
+     "who": "shen",
+     "zh": "你吃早餐了沒？",
+     "en": "Have you had breakfast?",
+     "mood": "neutral"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "……還沒。",
+     "en": "...Not yet.",
+     "mood": "surprised"
+    },
+    {
+     "k": "say",
+     "who": "shen",
+     "zh": "講完我請你。講不完，換你請。",
+     "en": "Finish, and I'm buying. Don't finish, and you are.",
+     "mood": "neutral"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "那我可能要請很多頓。",
+     "en": "Then I may owe you a lot of breakfasts.",
+     "mood": "neutral"
+    },
+    {
+     "k": "beat",
+     "d": 1
+    },
+    {
+     "k": "say",
+     "who": "shen",
+     "zh": "好。從頭講，慢慢講。",
+     "en": "All right. From the beginning. Take your time.",
+     "mood": "neutral",
+     "g": "open"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "要從一張徵人啟事講起。",
+     "en": "It starts with a job ad.",
+     "mood": "neutral",
+     "look": "front"
+    },
+    {
+     "k": "say",
+     "who": "kai",
+     "zh": "不對。要從一顆扣子講起。",
+     "en": "No. It starts with a button.",
+     "mood": "neutral",
+     "look": "front",
+     "g": "chest"
+    },
+    {
+     "k": "say",
+     "who": "shen",
+     "zh": "扣子。好，我有的是時間。",
+     "en": "A button. Fine. I've got time.",
+     "mood": "neutral"
+    },
+    {
+     "k": "insert",
+     "type": "button",
+     "title": "第二顆",
+     "lines": [
+      "紅的",
+      "縫在裡面"
+     ],
+     "who": "kai",
+     "zh": "小學三年級，我媽的白扣子用完了。",
+     "en": "Third grade. My mother ran out of white buttons."
+    },
+    {
+     "k": "beat",
+     "d": 2
+    }
+   ]
+  }
+ ]
+}
